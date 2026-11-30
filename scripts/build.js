@@ -969,6 +969,15 @@ if (fs.existsSync(path.resolve('data/dropped.json'))) {
   fs.copyFileSync(path.resolve('data/dropped.json'), path.join(DIST, 'data/dropped.json'));
 }
 
+// search-engine site verification files (Google Search Console, Bing Webmaster, ...)
+// drop any new verification file into verify/ and it lands at the site root
+const VERIFY_DIR = path.resolve('verify');
+if (fs.existsSync(VERIFY_DIR)) {
+  for (const f of fs.readdirSync(VERIFY_DIR)) {
+    fs.copyFileSync(path.join(VERIFY_DIR, f), path.join(DIST, f));
+  }
+}
+
 fs.writeFileSync(path.join(DIST, '.nojekyll'), '');
 
 console.log(`built ${entries.length} entries · ${titles.size} titles · ${months.length} months · ${pagesIndex.length} pages → dist/`);
