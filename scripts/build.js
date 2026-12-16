@@ -95,6 +95,17 @@ const pagesIndex = []; // for sitemap: {url, lastmod, priority}
 /* ------------------------------------------------------------------ */
 /* normalize                                                           */
 /* ------------------------------------------------------------------ */
+// Every date and time on the site is China time (UTC+8). When an episode's exact
+// air instant is known (TVMaze airstamp stored as ep.air_at) it is converted to
+// its China date + HH:mm; date-only episodes keep TMDB's air_date as before.
+const CN_MS = 8 * 3600 * 1000;
+function cnDateTime(airAt) {
+  const ms = Date.parse(airAt || '');
+  if (!Number.isFinite(ms)) return null;
+  const iso = new Date(ms + CN_MS).toISOString();
+  return { date: iso.slice(0, 10), time: iso.slice(11, 16) };
+}
+
 const entries = [];
 const titles = new Map(); // key -> title object
 
@@ -104,23 +115,34 @@ for (const show of RAW.shows || []) {
   const titleAlt = show.original_name && show.original_name !== title ? show.original_name : '';
   const url = `title/${key}-${slugify(show.original_name || show.name)}/`;
   const platform = show.networks?.[0]?.name || 'TV';
+  const eps = (show.episodes || []).map((ep) => {
+    const cn = cnDateTime(ep.air_at);
+    return {
+      ...ep,
+      date: cn ? cn.date : ep.air_date,
+      time: cn ? cn.time : '',
+      premiere: !!ep.premiere,
+      finale: !!ep.finale,
+    };
+  }).filter((ep) => ep.date)
+    .sort((a, b) => a.date.localeCompare(b.date) || a.season - b.season || a.episode - b.episode);
   titles.set(key, {
     key, type: 'tv', id: show.id, title, original: show.original_name, titleAlt,
     poster: show.poster, backdrop: show.backdrop, overview: show.overview,
     vote: show.vote, genres: show.genres || [], platform,
     networks: (show.networks || []).map((n) => n.name),
-    status: show.status, first: show.first_air_date, url,
-    episodes: [...show.episodes].sort((a, b) => a.air_date.localeCompare(b.air_date) || a.season - b.season || a.episode - b.episode),
+    status: show.status, first: show.first_air_date, url, seasons: show.seasons || 0,
+    episodes: eps,
     homepage: show.homepage,
   });
   // one entry per episode group per date — binge drops collapse into one card
   const byDateMap = new Map();
-  for (const ep of show.episodes) {
-    if (!byDateMap.has(ep.air_date)) byDateMap.set(ep.air_date, []);
-    byDateMap.get(ep.air_date).push(ep);
+  for (const ep of eps) {
+    if (!byDateMap.has(ep.date)) byDateMap.set(ep.date, []);
+    byDateMap.get(ep.date).push(ep);
   }
-  for (const [date, eps] of byDateMap) {
-    const sorted = eps.sort((a, b) => a.season - b.season || a.episode - b.episode);
+  for (const [date, epsOfDay] of byDateMap) {
+    const sorted = epsOfDay.sort((a, b) => a.season - b.season || a.episode - b.episode);
     entries.push({
       id: `${key}-${date}`,
       type: 'tv', key,
@@ -128,6 +150,11 @@ for (const show of RAW.shows || []) {
       sub: epRangeLabel(sorted),
       epTitle: sorted.length > 1 ? `本日上线 ${sorted.length} 集` : (sorted[0].name || ''),
       date,
+      time: sorted[0].time || '',
+      airAt: sorted[0].air_at || '',
+      premiere: sorted.some((e) => e.premiere),
+      finale: sorted.some((e) => e.finale),
+      runtime: sorted[0].runtime || null,
       platform,
       poster: show.poster,
       overview: sorted[0].overview || show.overview,
@@ -148,21 +175,26 @@ for (const movie of RAW.movies || []) {
     key, type: 'movie', id: movie.id, title, original: movie.original_title, titleAlt,
     poster: movie.poster, backdrop: movie.backdrop, overview: movie.overview,
     vote: movie.vote, genres: genreNames, platform: '院线',
-    status: '院线上映', first: movie.release_date, url,
-    episodes: [{ season: 0, episode: 0, name: '院线上映', air_date: movie.release_date, overview: movie.overview }],
+    status: '院线上映', first: movie.release_date, url, seasons: 0,
+    episodes: [{ season: 0, episode: 0, name: '院线上映', date: movie.release_date, time: '', overview: movie.overview }],
     homepage: '',
   });
   entries.push({
     id: key, type: 'movie', key,
     title, titleAlt, sub: '院线上映', epTitle: '',
-    date: movie.release_date, platform: '院线',
+    date: movie.release_date, time: '', airAt: '',
+    premiere: false, finale: false, runtime: null,
+    platform: '院线',
     poster: movie.poster, overview: movie.overview,
     url, vote: movie.vote, genres: genreNames,
     season: 0, episode: 0,
   });
 }
 
-entries.sort((a, b) => a.date.localeCompare(b.date) || a.type.localeCompare(b.type) || (b.vote || 0) - (a.vote || 0));
+entries.sort((a, b) => a.date.localeCompare(b.date)
+  || (a.time || '99:99').localeCompare(b.time || '99:99')
+  || a.type.localeCompare(b.type)
+  || (b.vote || 0) - (a.vote || 0));
 
 const byDate = new Map();
 for (const e of entries) {
@@ -180,6 +212,8 @@ const NAV = [
   [`calendar/${monthOf(TODAY)}/`, '月历', 'calendar'],
   ['tv/', '剧集', 'tv'],
   ['movie/', '电影', 'movie'],
+  ['follow/', '追剧', 'follow'],
+  ['search/', '搜索', 'search'],
   ['subscribe/', '订阅', 'subscribe'],
   ['about/', '关于', 'about'],
 ];
@@ -189,6 +223,8 @@ function activeKey(url = '') {
   if (url.startsWith('calendar') || url.startsWith('day')) return 'calendar';
   if (url.startsWith('tv/')) return 'tv';
   if (url.startsWith('movie/')) return 'movie';
+  if (url.startsWith('follow')) return 'follow';
+  if (url.startsWith('search')) return 'search';
   if (url.startsWith('subscribe') || url.startsWith('ics')) return 'subscribe';
   if (url.startsWith('about')) return 'about';
   return '';
@@ -203,7 +239,8 @@ const ogDefault = () => {
 function layout({ title, desc, url, root = './', body, cls = '', jsonld = null, image = '', type = 'website' }) {
   const fullTitle = title ? `${title} · ${CONFIG.name}` : `${CONFIG.name} · ${CONFIG.tagline}`;
   const canonical = SITE_URL ? `<link rel="canonical" href="${SITE_URL}/${url}">` : '';
-  const ogImg = image || ogDefault();
+  const cover = path.resolve('assets/og-cover.png');
+  const ogImg = image || (SITE_URL && fs.existsSync(cover) ? `${SITE_URL}/assets/og-cover.png` : ogDefault());
   const active = activeKey(url);
   return `<!doctype html>
 <html lang="${CONFIG.lang}">
@@ -213,7 +250,9 @@ function layout({ title, desc, url, root = './', body, cls = '', jsonld = null, 
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(desc)}">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
-<meta name="theme-color" content="#f7f8fb">
+<meta name="theme-color" content="#f7f8fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1218" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
 <meta property="og:type" content="${type}">
 <meta property="og:site_name" content="${esc(CONFIG.name)}">
 <meta property="og:locale" content="zh_CN">
@@ -229,27 +268,29 @@ ${ogImg ? `<meta name="twitter:image" content="${esc(ogImg)}">` : ''}
 ${canonical}
 <link rel="stylesheet" href="${root}assets/styles.css?v=${ASSET_VER}">
 <link rel="alternate" type="application/rss+xml" title="${esc(CONFIG.name)}" href="${root}feed.xml">
+<link rel="manifest" href="${root}manifest.webmanifest">
 <link rel="icon" href="${root}assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="${root}assets/favicon.svg">
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ''}
 </head>
 <body class="${cls}">
+<a class="skip-link" href="#main">跳到正文</a>
 <header class="site-head">
   <div class="wrap head-inner">
     <a class="brand" href="${root}index.html"><span class="logo"></span>${esc(CONFIG.name)}</a>
-    <nav class="nav">
-      ${NAV.map(([href, label, key]) => `<a href="${root}${href}"${key === active ? ' class="is-on"' : ''}>${label}</a>`).join('')}
+    <nav class="nav" aria-label="主导航">
+      ${NAV.map(([href, label, key]) => `<a href="${root}${href}"${key === active ? ' class="is-on" aria-current="page"' : ''}>${label}</a>`).join('')}
     </nav>
   </div>
 </header>
-<main class="wrap">
+<main class="wrap" id="main">
 ${body}
 </main>
 <footer class="site-foot">
   <div class="wrap foot-grid${promoOn ? '' : ' solo'}">
     <div class="foot-col">
       <p class="foot-brand"><span class="logo"></span>${esc(CONFIG.name)}</p>
-      <p class="foot-note">数据定时更新，最近构建 <time datetime="${esc(RAW.generated_at)}">${esc(stampInTZ(TZ, new Date(RAW.generated_at)))}</time> 北京时间${RAW.demo ? ' · <strong>演示数据</strong>' : ''}</p>
-      <p class="foot-note">日期按作品播出 / 上映当地日期记录，晚间档通常对应北京时间次日上午。</p>
+      <p class="foot-note">数据定时更新，最近构建 <time datetime="${esc(RAW.generated_at)}">${esc(stampInTZ(TZ, new Date(RAW.generated_at)))}</time>${RAW.demo ? ' · <strong>演示数据</strong>' : ''}</p>
       <p class="foot-note">${esc(CONFIG.attribution.tmdbZh)} <a href="https://www.themoviedb.org/" rel="noopener nofollow" target="_blank">TMDB</a></p>
     </div>
     ${promoOn ? `<div class="foot-col foot-promo">
@@ -278,21 +319,32 @@ function badge(e) {
   return `<span class="badge">${esc(e.sub)}</span>`;
 }
 
+// 首播 / 季终 pills — derived from episode numbers at fetch time
+function statusTags(e) {
+  let out = '';
+  if (e.premiere) out += '<span class="tag pre">首播</span>';
+  if (e.finale) out += '<span class="tag fin">季终</span>';
+  return out;
+}
+
 function card(e, root, { showDate = false } = {}) {
-  const followed = false;
-  return `<article class="card" data-item data-type="${e.type}" data-key="${e.key}" data-title="${esc((e.title + ' ' + (e.titleAlt || '') + ' ' + (e.epTitle || '')).toLowerCase())}">
+  const epLine = e.type === 'movie'
+    ? '院线上映'
+    : `${e.time ? `<span class="time">${e.time}</span> · ` : ''}${esc(e.epTitle || e.sub)}`;
+  return `<article class="card" data-item data-type="${e.type}" data-key="${e.key}" data-genres="${esc((e.genres || []).join(','))}" data-vote="${e.vote || 0}" data-title="${esc((e.title + ' ' + (e.titleAlt || '') + ' ' + (e.epTitle || '')).toLowerCase())}">
+  <button class="star" data-follow="${e.key}" title="收藏" aria-label="收藏" aria-pressed="false">☆</button>
   <a class="poster ${e.poster ? '' : 'empty'}" href="${root}${e.url}" aria-label="${esc(e.title)}">
     ${posterBlock(e, root)}
     ${badge(e)}
   </a>
   <div class="card-body">
     <h3><a href="${root}${e.url}">${esc(e.title)}</a></h3>
-    ${e.epTitle ? `<p class="ep-title">${esc(e.epTitle)}</p>` : `<p class="ep-title muted">${e.type === 'movie' ? '院线上映' : ''}</p>`}
+    <p class="ep-title${e.epTitle || e.type === 'movie' ? '' : ' muted'}">${epLine}</p>
     <div class="meta">
       ${showDate ? `<span class="tag date">${fmtShort(e.date)} ${weekdayOf(e.date)}</span>` : ''}
+      ${statusTags(e)}
       <span class="tag net">${esc(e.platform)}</span>
       ${e.vote ? `<span class="tag rate">★ ${Number(e.vote).toFixed(1)}</span>` : ''}
-      <button class="star" data-follow="${e.key}" title="收藏" aria-label="收藏">☆</button>
     </div>
   </div>
 </article>`;
@@ -301,7 +353,8 @@ function card(e, root, { showDate = false } = {}) {
 function titleCard(t, root) {
   const next = entries.find((e) => e.key === t.key && e.date >= TODAY);
   const line2 = t.titleAlt || t.genres.slice(0, 3).join(' · ');
-  return `<article class="card" data-item data-type="${t.type}" data-key="${t.key}" data-title="${esc((t.title + ' ' + (t.titleAlt || '')).toLowerCase())}">
+  return `<article class="card" data-item data-type="${t.type}" data-key="${t.key}" data-genres="${esc((t.genres || []).join(','))}" data-vote="${t.vote || 0}" data-next="${next ? next.date : '9999'}" data-name="${esc((t.title + ' ' + (t.titleAlt || '')).toLowerCase())}" data-title="${esc((t.title + ' ' + (t.titleAlt || '')).toLowerCase())}">
+  <button class="star" data-follow="${t.key}" title="收藏" aria-label="收藏" aria-pressed="false">☆</button>
   <a class="poster${t.poster ? '' : ' empty'}" href="${root}${t.url}" aria-label="${esc(t.title)}">
     ${posterBlock(t, root)}
     ${t.type === 'movie' ? '<span class="badge movie">电影</span>' : ''}
@@ -311,9 +364,9 @@ function titleCard(t, root) {
     <p class="ep-title${line2 ? '' : ' muted'}">${esc(line2)}</p>
     <div class="meta">
       ${next ? `<span class="tag date">${fmtShort(next.date)} ${weekdayOf(next.date)}</span>` : '<span class="tag">暂无排期</span>'}
+      ${next ? statusTags(next) : ''}
       <span class="tag net">${esc(t.platform)}</span>
       ${t.vote ? `<span class="tag rate">★ ${Number(t.vote).toFixed(1)}</span>` : ''}
-      <button class="star" data-follow="${t.key}" title="收藏" aria-label="收藏">☆</button>
     </div>
   </div>
 </article>`;
@@ -382,13 +435,21 @@ function daySection(date, root, { showDate = true } = {}) {
 </section>`;
 }
 
-function filterBar({ types = ['tv', 'movie'] } = {}) {
+function filterBar({ types = ['tv', 'movie'], genres = [], sort = false } = {}) {
   const label = { all: '全部', tv: '剧集', movie: '电影', follow: '只看收藏' };
   const keys = ['all', ...types, 'follow'];
   return `<div class="filters" data-filterable>
   <div class="chips" role="group" aria-label="筛选">
     ${keys.map((k, i) => `<button class="chip${i === 0 ? ' is-on' : ''}" data-filter-value="${k}">${label[k]}</button>`).join('')}
   </div>
+  ${genres.length ? `<div class="chips genre-chips" role="group" aria-label="类型">
+    ${genres.map((g) => `<button class="chip" data-genre-value="${esc(g)}">${esc(g)}</button>`).join('')}
+  </div>` : ''}
+  ${sort ? `<label class="sort"><span class="sr-only">排序方式</span><select data-sort aria-label="排序方式">
+    <option value="date">按播出时间</option>
+    <option value="vote">按评分</option>
+    <option value="name">按名称</option>
+  </select></label>` : ''}
   <div class="search">
     <input type="search" placeholder="搜索剧名 / 电影 / 集名" data-search aria-label="搜索">
   </div>
@@ -418,12 +479,13 @@ function buildIndex() {
 <section class="hero">
   <p class="kicker">${esc(CONFIG.tagline)}</p>
   <h1>今天看什么</h1>
-  <p class="hero-date">${fmtCN(TODAY)} · ${weekdayOf(TODAY)} · 北京时间</p>
+  <p class="hero-date">${fmtCN(TODAY)} · ${weekdayOf(TODAY)}</p>
+  <p class="hero-cta"><a class="btn" href="subscribe/">订阅日历</a> <a class="btn ghost" href="ics/all.ics" download>下载整站 .ics</a></p>
   <div class="stats">
     <div class="stat"><strong>${tvToday}</strong><span>今日剧集</span></div>
     <div class="stat"><strong>${mvToday}</strong><span>今日上映</span></div>
-    <div class="stat"><strong>${totalTv}</strong><span>在播剧集</span></div>
-    <div class="stat"><strong>${totalMv}</strong><span>新片</span></div>
+    <div class="stat"><strong>${totalTv}</strong><span>收录剧集</span></div>
+    <div class="stat"><strong>${totalMv}</strong><span>收录电影</span></div>
   </div>
 </section>
 
@@ -470,16 +532,17 @@ function buildMonths() {
       const list = byDate.get(iso) || [];
       const isToday = iso === TODAY;
       const items = list.slice(0, 3).map((e) => `<li><a href="../../${e.url}" class="mini ${e.type}"><span class="mini-t">${esc(e.title)}</span><em>${esc(e.sub)}</em></a></li>`).join('');
-      // only days with entries have a day page — don't link empty days
-      const dayCell = list.length
-        ? `<a class="cell-d" href="../../day/${iso}/">${d}</a>`
-        : `<span class="cell-d">${d}</span>`;
-      cells += `<div class="cell${isToday ? ' is-today' : ''}${list.length ? '' : ' is-empty'}">
-  ${dayCell}
+      const cellInner = `<span class="cell-d">${d}</span>
   <ul class="mini-list">${items}</ul>
   ${list.length ? `<span class="cell-count">${list.length}</span>` : ''}
-  ${list.length > 3 ? `<span class="more">+${list.length - 3}</span>` : ''}
-</div>`;
+  ${list.length > 3 ? `<span class="more">+${list.length - 3}</span>` : ''}`;
+      // days with entries get a stretched link to the day page; inner title links sit above it
+      cells += list.length
+        ? `<div class="cell${isToday ? ' is-today' : ''}">
+  <a class="cell-hit" href="../../day/${iso}/" aria-label="${fmtCN(iso)} 当天全部条目"></a>
+  ${cellInner}
+</div>`
+        : `<div class="cell is-empty${isToday ? ' is-today' : ''}"><span class="cell-d">${d}</span></div>`;
     }
 
     const body = `
@@ -564,8 +627,7 @@ function buildTitles() {
       ...(t.titleAlt ? { alternateName: t.titleAlt } : {}),
       ...(t.overview ? { description: t.overview.slice(0, 300) } : {}),
       ...(absImg(t) ? { image: absImg(t) } : {}),
-      ...(isMovie ? { dateCreated: t.first } : { startDate: t.first }),
-      ...(t.vote ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: Number(t.vote).toFixed(1), bestRating: '10', ratingCount: 1 } } : {}),
+      ...(isMovie ? { datePublished: t.first } : { startDate: t.first }),
     }, {
       '@context': 'https://schema.org', '@type': 'BreadcrumbList',
       itemListElement: [
@@ -574,6 +636,13 @@ function buildTitles() {
         { '@type': 'ListItem', position: 3, name: t.title },
       ],
     }];
+    const shareUrl = SITE_URL ? `${SITE_URL}/${t.url}` : t.url;
+    const related = [...titles.values()]
+      .filter((x) => x.key !== t.key && x.type === t.type && x.genres.some((g) => t.genres.includes(g)))
+      .map((x) => ({ x, shared: x.genres.filter((g) => t.genres.includes(g)).length }))
+      .sort((a, b) => b.shared - a.shared || (b.x.vote || 0) - (a.x.vote || 0))
+      .slice(0, 4)
+      .map(({ x }) => x);
 
     const body = `
 <section class="title-hero">
@@ -586,12 +655,14 @@ function buildTitles() {
       ${t.vote ? `<span class="tag rate">★ ${Number(t.vote).toFixed(1)}</span>` : ''}
       ${t.genres.map((g) => `<span class="tag">${esc(g)}</span>`).join('')}
       <span class="tag net">${esc(t.platform)}</span>
-      ${t.status ? `<span class="tag">${esc(t.status)}</span>` : ''}
+      ${!isMovie && t.seasons ? `<span class="tag">共 ${t.seasons} 季</span>` : ''}
+      ${t.status && !isMovie ? `<span class="tag">${esc(t.status)}</span>` : ''}
     </div>
     <p class="overview">${esc(t.overview || '暂无简介。')}</p>
     <div class="actions">
       <button class="star-btn" data-follow="${t.key}">☆ 收藏</button>
       <a class="btn" href="../../ics/${t.key}.ics" download>下载日历 (.ics)</a>
+      <button class="btn ghost" data-share data-url="${esc(shareUrl)}" data-title="${esc(t.title)}">分享</button>
       ${t.homepage ? `<a class="btn ghost" href="${esc(t.homepage)}" target="_blank" rel="noopener nofollow">TMDB 页面</a>` : ''}
     </div>
   </div>
@@ -602,13 +673,16 @@ function buildTitles() {
   ${list.map((e) => `<div class="row" data-item data-type="${e.type}" data-title="${esc((e.title + ' ' + (e.epTitle || '')).toLowerCase())}">
     <a class="row-date" href="../../day/${e.date}/">${fmtShort(e.date)}<em>${weekdayOf(e.date)}</em></a>
     <div class="row-main">
-      <span class="row-sub">${esc(e.type === 'movie' ? '院线上映' : e.sub)}</span>
+      <span class="row-sub">${esc(e.type === 'movie' ? '院线上映' : e.sub)}${e.time ? ` · ${e.time}` : ''}</span>
       <span class="row-ep">${esc(e.type === 'movie' ? '' : e.epTitle)}</span>
     </div>
+    <span class="row-tags">${statusTags(e)}</span>
     <span class="row-rel">${relDay(e.date)}</span>
   </div>`).join('')}
 </div>
-${next ? `<p class="next-hint">${next.date >= TODAY ? '下一次：' : '最近一次：'}${fmtCN(next.date)}（${weekdayOf(next.date)}）</p>` : ''}`;
+${next ? `<p class="next-hint">${next.date >= TODAY ? '下一次：' : '最近一次：'}${fmtCN(next.date)}（${weekdayOf(next.date)}${next.time ? ' ' + next.time : ''}）</p>` : ''}
+${related.length ? `<h2 class="section-title">更多${isMovie ? '电影' : '剧集'}</h2>
+<div class="cards">${related.map((x) => titleCard(x, '../../')).join('')}</div>` : ''}`;
 
     writePage(t.url, layout({
       title: `${t.title}${isMovie ? '' : ' 播出时间表'}`,
@@ -633,13 +707,19 @@ function buildTypeIndex(type) {
     ? `共 ${list.length} 部在播与即将开播的剧集，按下一次播出时间排列，点进任意一部可看完整时间表。`
     : `共 ${list.length} 部正在上映与即将上映的电影，按上映时间排列，点进任意一部可看上映信息。`;
 
+  // genre chips from the data itself — only genres shared by 2+ titles are useful
+  const genreCounts = new Map();
+  for (const t of list) for (const g of t.genres || []) genreCounts.set(g, (genreCounts.get(g) || 0) + 1);
+  const genres = [...genreCounts.entries()].filter(([, n]) => n >= 2)
+    .sort((a, b) => b[1] - a[1]).slice(0, 10).map(([g]) => g);
+
   const body = `
 <section class="page-head">
   <h1>${heading}</h1>
   <p class="muted">${lead}</p>
 </section>
-${filterBar({ types: [type] })}
-<div class="cards" data-filterable>
+${filterBar({ types: [type], genres, sort: true })}
+<div class="cards" data-filterable data-sortable>
   ${list.map((t) => titleCard(t, '../')).join('')}
 </div>
 ${compareLine()}
@@ -736,6 +816,43 @@ function buildSubscribe() {
   pagesIndex.push({ url: 'subscribe/', lastmod: RAW.generated_at.slice(0, 10), priority: '0.6' });
 }
 
+// my follows — client-rendered from localStorage + data/entries.json
+function buildFollow() {
+  const body = `
+<section class="page-head">
+  <h1>我的追剧</h1>
+  <p class="muted">收藏的剧集与电影集中在这里，按时间排好。收藏只保存在当前浏览器，无需登录。</p>
+</section>
+<div class="panel follow-panel" data-follow-app>
+  <p class="empty-hint" data-follow-loading>正在读取收藏…</p>
+</div>
+<noscript><p class="muted">需要开启 JavaScript 才能查看本地收藏。</p></noscript>`;
+  writePage('follow/', layout({
+    title: '我的追剧', desc: '查看收藏的剧集与电影排期，导出个人日历。', url: 'follow/', root: '../', body, cls: 'page-follow',
+  }));
+  pagesIndex.push({ url: 'follow/', lastmod: RAW.generated_at.slice(0, 10), priority: '0.5' });
+}
+
+// site-wide search — client-rendered from data/search.json
+function buildSearch() {
+  const body = `
+<section class="page-head">
+  <h1>搜索</h1>
+  <p class="muted">输入剧名、电影名或平台，支持中英文名。</p>
+</section>
+<div class="search-page" data-search-page>
+  <div class="search-box">
+    <input type="search" placeholder="搜索剧集 / 电影 / 平台" data-search-global aria-label="全站搜索" autocomplete="off">
+  </div>
+  <p class="hint" data-search-hint>共收录 ${titles.size} 部作品</p>
+  <div class="list" data-search-results></div>
+</div>`;
+  writePage('search/', layout({
+    title: '搜索', desc: '搜索站内剧集与电影，查看播出时间表与上映日期。', url: 'search/', root: '../', body, cls: 'page-search',
+  }));
+  pagesIndex.push({ url: 'search/', lastmod: RAW.generated_at.slice(0, 10), priority: '0.5' });
+}
+
 // about
 function buildAbout() {
   const body = `
@@ -749,9 +866,7 @@ function buildAbout() {
   <h2>数据来源</h2>
   <p>剧集与电影元数据、海报来自 <a href="https://www.themoviedb.org/" target="_blank" rel="noopener nofollow">TMDB</a>：剧集取每集首播日期，电影取院线上映日期。播出排期另参考 <a href="https://www.tvmaze.com/" target="_blank" rel="noopener nofollow">TVMaze</a> 的美国电视节目表作补充与交叉校验，条目收录仍以 TMDB 数据为准。海报版权归各制片方与发行方所有。</p>
   <h2>更新方式</h2>
-  <p>GitHub Actions 定时任务每天运行多次（北京时间 00:15 / 04:15 / 08:15 / 12:15 / 16:15 / 20:15），拉取最新排期后重新生成整站。</p>
-  <h2>日期与时区</h2>
-  <p>页面上的「今天」按北京时间计算；条目日期为作品播出 / 上映当地日期。晚间档（当地 20:00–22:00）通常对应北京时间次日上午。</p>
+  <p>GitHub Actions 定时任务每天运行多次，拉取最新排期后重新生成整站。</p>
   <h2>收录范围</h2>
   <p>剧集收录在播与即将开播的常规剧集，特别篇（Season 0）不收录；电影收录院线上映条目，流媒体独播片不在日历内。脱口秀、新闻、肥皂剧与竞猜类节目默认排除。</p>
   <h2>标题语言</h2>
@@ -791,16 +906,33 @@ function foldLine(line) {
 }
 const DTSTAMP = new Date(RAW.generated_at).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
 
+function icsUtc(ms) {
+  return new Date(ms).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z');
+}
+
 function icsEvent(e, host) {
   const summary = e.type === 'movie' ? `[电影] ${e.title}` : `[剧] ${e.title} ${e.sub}${e.epTitle ? ' ' + e.epTitle : ''}`;
+  // exact air instant known → timed event (UTC; calendar clients render it in the
+  // viewer's zone, which is China time for our audience). Otherwise all-day China date.
+  const startMs = Date.parse(e.airAt || '');
+  const timed = Number.isFinite(startMs);
+  const minutes = Number(e.runtime) > 0 ? Number(e.runtime) : 60;
+  const when = timed
+    ? [
+        `DTSTART:${icsUtc(startMs)}`,
+        `DTEND:${icsUtc(startMs + minutes * 60000)}`,
+      ]
+    : [
+        `DTSTART;VALUE=DATE:${icsDate(e.date)}`,
+        // RFC 5545: DTEND is exclusive for all-day events → next day, or calendars
+        // that require DTEND render the event as zero-length
+        `DTEND;VALUE=DATE:${icsDate(addDays(e.date, 1))}`,
+      ];
   return [
     'BEGIN:VEVENT',
     `UID:${e.id}@${host}`,
     `DTSTAMP:${DTSTAMP}`,
-    `DTSTART;VALUE=DATE:${icsDate(e.date)}`,
-    // RFC 5545: DTEND is exclusive for all-day events → next day, or calendars
-    // that require DTEND render the event as zero-length
-    `DTEND;VALUE=DATE:${icsDate(addDays(e.date, 1))}`,
+    ...when,
     `SUMMARY:${icsEscape(summary)}`,
     `DESCRIPTION:${icsEscape(`${e.platform}｜${e.overview || ''}`.slice(0, 300))}`,
     `CATEGORIES:${e.type === 'movie' ? '电影' : '剧集'}`,
@@ -925,7 +1057,10 @@ function buildChangedList() {
 function buildData() {
   const slim = entries.map((e) => ({
     id: e.id, type: e.type, key: e.key, title: e.title, title_alt: e.titleAlt || '', sub: e.sub, ep: e.epTitle,
-    date: e.date, platform: e.platform, poster: e.localPoster || e.poster || '', url: e.url,
+    date: e.date, time: e.time || '', air_at: e.airAt || '',
+    premiere: !!e.premiere, finale: !!e.finale,
+    platform: e.platform, poster: e.localPoster || e.poster || '', url: e.url,
+    vote: e.vote || 0, genres: e.genres || [],
   }));
   fs.mkdirSync(path.join(DIST, 'data'), { recursive: true });
   fs.writeFileSync(path.join(DIST, 'data/entries.json'), JSON.stringify({
@@ -934,6 +1069,18 @@ function buildData() {
     count: slim.length,
     entries: slim,
   }));
+
+  // compact index for the site-wide search page
+  const search = [...titles.values()].map((t) => {
+    const next = entries.find((e) => e.key === t.key && e.date >= TODAY);
+    return {
+      t: t.title, a: t.titleAlt || '', u: t.url, k: t.key, y: t.type,
+      p: t.platform, v: t.vote || 0, g: (t.genres || []).join(' '),
+      d: next ? next.date : '', w: next ? (next.time || '') : '',
+      l: t.overview ? t.overview.slice(0, 60) : '',
+    };
+  });
+  fs.writeFileSync(path.join(DIST, 'data/search.json'), JSON.stringify(search));
 }
 
 function copyAssets() {
@@ -945,6 +1092,26 @@ function copyAssets() {
   }
 }
 
+function buildPwa() {
+  const manifest = {
+    name: `${CONFIG.name} · ${CONFIG.tagline}`,
+    short_name: CONFIG.name,
+    description: CONFIG.description,
+    lang: CONFIG.lang,
+    start_url: './',
+    scope: './',
+    display: 'standalone',
+    background_color: '#f7f8fb',
+    theme_color: '#c26a00',
+    icons: [
+      { src: './assets/favicon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' },
+    ],
+  };
+  fs.writeFileSync(path.join(DIST, 'manifest.webmanifest'), JSON.stringify(manifest));
+  const sw = path.resolve('assets/sw.js');
+  if (fs.existsSync(sw)) fs.copyFileSync(sw, path.join(DIST, 'sw.js'));
+}
+
 function build404() {
   // GitHub Pages serves 404.html from arbitrary depths — external CSS/JS with
   // relative paths would 404 too, so this page stays fully self-contained
@@ -953,6 +1120,7 @@ function build404() {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>页面不存在 · ${esc(CONFIG.name)}</title>
 <meta name="robots" content="noindex">
 <style>
@@ -962,12 +1130,18 @@ h1{font-size:22px;font-weight:500;margin:16px 0 8px}
 p{color:#5f5e5a;margin:0 0 24px}
 a{display:inline-block;padding:10px 24px;border:1px solid #d3d1c7;border-radius:10px;color:inherit;text-decoration:none}
 a:hover{border-color:#888780}
+@media (prefers-color-scheme: dark){
+body{background:#0f1218;color:#e8ecf3}
+p{color:#8a96a8}
+a{border-color:#364155}
+a:hover{border-color:#8a96a8}
+}
 </style>
 </head>
 <body>
 <div class="box">
   <h1>页面不存在</h1>
-  <p>可能是排期窗口已滚动，旧日期页面会被回收。</p>
+  <p>链接可能输错了，或者页面已被移动。可以回首页看看今天的排期。</p>
   <a href="/">回到首页</a>
 </div>
 </body>
@@ -994,11 +1168,14 @@ buildTypeIndex('tv');
 buildTypeIndex('movie');
 buildPlatforms();
 buildSubscribe();
+buildFollow();
+buildSearch();
 buildAbout();
 buildIcs();
 buildFeed();
 buildSitemap();
 buildData();
+buildPwa();
 build404();
 
 // IndexNow ownership verification file — must live at https://<host>/<key>.txt

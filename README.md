@@ -15,10 +15,20 @@ scripts/snapshot-seed.js 一次性恢复工具：从线上 sitemap 抓取全部�
 scripts/indexnow.js      部署后向 IndexNow（Bing 等）提交本轮变更页（分批，上限 1 万/批）
 scripts/serve.js         本地预览（dist 或 dist-demo 静态服务）
 dist/                    静态站 + 永久页面归档（纳入 git，增量累积，勿手动删）
-assets/                  styles.css / app.js / favicon.svg
+assets/                  styles.css / app.js / sw.js / favicon.svg / og-cover.png
 .github/workflows/       deploy.yml 定时增量构建部署 + dist 回写；keepalive.yml 防 60 天停用
 site.config.json         站点名、窗口长度、归属声明
 ```
+
+## 页面与功能
+
+- **统一中国时间**：抓取时从 TVMaze 排期保留精确的 UTC 时刻（`airstamp` → `air_at`），构建时统一换算为 UTC+8 的日期与 `HH:mm`；没有时刻的条目（如电影、流媒体未公布时间的新集）只显示日期。全站不标注时区、不加额外提醒。
+- **首播 / 季终标记**：抓取时按季内集号判断首播集（E01）与季终集（当季最后一集），卡片、详情页与日历列表显示「首播」「季终」标签。
+- **我的追剧** `/follow/`：收藏存于 `localStorage`，页面读取 `data/entries.json` 渲染个人排期（即将播出 / 已播出），支持导出个人 `.ics`、导出/导入收藏码。
+- **全站搜索** `/search/`：读取 `data/search.json`，按中英文名、平台、类型检索，支持 `?q=` 参数。
+- **详情页**：同类型推荐、分享（系统分享或复制链接）、季数信息；列表页支持类型 chips 与按播出时间 / 评分 / 名称排序。
+- **外观与体验**：暗色模式（`prefers-color-scheme`）、移动端首屏压缩、星标置于海报右上角、月历整格可点、跳转正文链接、订阅入口置于首页。
+- **PWA**：`manifest.webmanifest` + `sw.js`，支持添加到主屏幕与离线回退（network-first，缓存异常不影响线上更新）。
 
 ## 永久链接归档
 
@@ -65,9 +75,9 @@ node scripts/build.js
 ## 抓取策略
 
 - 剧集候选：`/tv/on_the_air`（未来 7 天）+ `/tv/airing_today` + `/tv/popular` + 不限电视网的 `discover/tv`（按播出日期窗口、美区美语，10 页）+ 按美国主要电视网（ABC/CBS/NBC/Fox/HBO/Netflix/Apple TV+/Hulu/Paramount+ with Showtime 等 31 个 network id）逐个 `discover/tv` 补充长尾。网络清单仅为补充——窗口内美剧由全局 discover 兜底，不依赖清单完整性。
-- **TVMaze 补充源**（`site.config.json` → `tvmaze.enabled`，`TVMAZE_OFF=1` 可关）：对窗口内每天发一次 `/schedule?country=US`，覆盖全部美国线性频道，无电视网枚举问题。TVMaze **只提供排期证据，不产生独立条目**：通过 IMDb id 反查回 TMDB（`/find?external_source=imdb_id` + 详情页 `append_to_response=external_ids`），同一部剧最多只有一个 TMDB id 条目——已收录的剧做日期交叉校验（TMDB 日期为准，冲突记录进诊断）；TMDB 漏收的剧经完整管线（类型/国家/语言过滤照常）补录。TVMaze 排期中的重播因与 TMDB 首播日期对不上而被自然过滤，"已 Ended"重播剧会因窗口内无首播集自动落选。
+- **TVMaze 补充源**（`site.config.json` → `tvmaze.enabled`，`TVMAZE_OFF=1` 可关）：对窗口内每天发一次 `/schedule?country=US`，覆盖全部美国线性频道，无电视网枚举问题。TVMaze **只提供排期证据，不产生独立条目**：通过 IMDb id 反查回 TMDB（`/find?external_source=imdb_id` + 详情页 `append_to_response=external_ids`），同一部剧最多只有一个 TMDB id 条目——已收录的剧做日期交叉校验（TMDB 日期为准，冲突记录进诊断）；TMDB 漏收的剧经完整管线（类型/国家/语言过滤照常）补录。TVMaze 排期中的重播因与 TMDB 首播日期对不上而被自然过滤，"已 Ended"重播剧会因窗口内无首播集自动落选。日期一致时把 TVMaze 的精确播出时刻（`airstamp`）写入该集 `air_at`，供构建端换算中国时间。
 - 只保留美国出品、英语原声的剧集；脱口秀、新闻、肥皂剧、竞猜节目（`genreBlock`）直接排除；窗口内占用超过 `maxDaysPerWindow`（默认 18）个不同日期的每日栏目剧也排除（按占用日期数而非集数判断，全季 binge 上线不受影响）。
-- 逐剧取 `/tv/{id}` 与相关季度的 `/tv/{id}/season/{n}`。对非 discover 命中的剧，先用 `next_episode_to_air` / `last_episode_to_air` 预筛，避免为停播剧浪费请求；由窗口 discover 直接命中的剧**跳过预筛**——TMDB 的集指针常有滞后，不能以此否决已确认在窗口内播出的剧。季选择保留最近 3 季 + 集指针引用的季，并容忍新季缺失 `season.air_date`。窗口内（默认 今天-3 ~ 今天+42）的集保留，同一天同一部剧的多集合并成一张卡片（`S01E01–E08`）。
+- 逐剧取 `/tv/{id}` 与相关季度的 `/tv/{id}/season/{n}`。对非 discover 命中的剧，先用 `next_episode_to_air` / `last_episode_to_air` 预筛，避免为停播剧浪费请求；由窗口 discover 直接命中的剧**跳过预筛**——TMDB 的集指针常有滞后，不能以此否决已确认在窗口内播出的剧。季选择保留最近 3 季 + 集指针引用的季，并容忍新季缺失 `season.air_date`。窗口内（默认 今天-3 ~ 今天+42）的集保留，同一天同一部剧的多集合并成一张卡片（`S01E01–E08`）；每集同时记录 `premiere`（E01）与 `finale`（当季最后一集）。窗口日期按中国时间计算，晚间美剧换算后可能落在次日的日页。
 - 电影：`/discover/movie`（region=US，release_type=2|3）+ `/movie/now_playing` + `/movie/upcoming`。
 - 请求串行、约 4 req/s（TVMaze 客户端约 2 req/s，各自独立限速），命中 429 按 `Retry-After` 退避；响应缓存默认 6 小时（CI 环境变量设为 2 小时），`actions/cache` 复用 `.cache/tmdb` 与 `.cache/tvmaze`，避免同一时段重复抓取。
 

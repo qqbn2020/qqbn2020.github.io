@@ -210,13 +210,19 @@ async function collectShows(candidates, imdbIndex = new Map()) {
       const episodes = [];
       for (const s of seasons) {
         const data = await api(`/tv/${c.id}/season/${s.season_number}`);
-        for (const ep of data.episodes || []) {
+        const seasonEps = data.episodes || [];
+        const lastEpNo = seasonEps.reduce((m, x) => Math.max(m, x.episode_number || 0), 0);
+        for (const ep of seasonEps) {
           if (!inWindow(ep.air_date)) continue;
           episodes.push({
             season: ep.season_number,
             episode: ep.episode_number,
             name: ep.name && ep.name.trim().toUpperCase() !== 'TBA' ? ep.name : '',
             air_date: ep.air_date,
+            // exact UTC instant, filled in later from TVMaze's schedule (airstamp)
+            air_at: null,
+            premiere: ep.episode_number === 1,
+            finale: lastEpNo > 0 && ep.episode_number === lastEpNo,
             overview: ep.overview || '',
             still: img(ep.still_path, 'w300'),
             runtime: ep.runtime || null,
@@ -300,6 +306,8 @@ async function tvmazeScheduleGroups() {
           air_date: ev.airdate,
           runtime: ev.runtime || null,
           airtime: ev.airtime || null,
+          // full UTC instant with offset, e.g. "2026-12-16T21:00:00-05:00"
+          airstamp: ev.airstamp || null,
         });
       }
     }
@@ -341,12 +349,26 @@ function reconcileTvmaze(shows, groups, imdbIndex) {
       if (existing) {
         // schedule date equals canonical airdate → cross-validated; differs → rerun
         // or a source disagreement; TMDB wins either way
-        if (existing.air_date === ev.air_date) rep.validated++;
-        else rep.conflicts.push({ name: rec.show.name, imdb, season: ev.season, episode: ev.episode, tmdb: existing.air_date, tvmaze: ev.air_date });
+        if (existing.air_date === ev.air_date) {
+          rep.validated++;
+          // TVMaze carries the exact air time (airstamp); keep it so the site can
+          // show the episode in China time without guessing.
+          if (ev.airstamp && !existing.air_at) existing.air_at = ev.airstamp;
+        } else rep.conflicts.push({ name: rec.show.name, imdb, season: ev.season, episode: ev.episode, tmdb: existing.air_date, tvmaze: ev.air_date });
       } else {
         // nothing aired on that date per TMDB — TMDB hasn't caught up; adopt
         // TVMaze's episode. TMDB dates for kept shows remain untouched.
-        rec.show.episodes.push({ ...ev, overview: '', still: '', vote: null, source: 'tvmaze' });
+        rec.show.episodes.push({
+          season: ev.season,
+          episode: ev.episode,
+          name: ev.name,
+          air_date: ev.air_date,
+          air_at: ev.airstamp || null,
+          premiere: ev.episode === 1,
+          finale: false,
+          runtime: ev.runtime || null,
+          overview: '', still: '', vote: null, source: 'tvmaze',
+        });
         rep.added.push({ name: rec.show.name, season: ev.season, episode: ev.episode, date: ev.air_date });
       }
     }
@@ -462,12 +484,20 @@ function demoRaw() {
     vote: extra.vote ?? 7.6, popularity: extra.popularity ?? 100,
     genres: extra.genres || ['剧情'], networks: net ? [{ id: 1, name: net }] : [],
     homepage: '', seasons: 3,
-    episodes: episodes.map(([s, e, d, n]) => ({ season: s, episode: e, name: n, air_date: d, overview: '', still: '', runtime: 45, vote: null })),
+    // air_at is a real UTC instant: 02:00Z = 10:00 China time the same morning,
+    // i.e. a 21:00 US Eastern broadcast the evening before (UTC-5 in December).
+    episodes: episodes.map(([s, e, d, n, flag]) => ({
+      season: s, episode: e, name: n, air_date: d,
+      air_at: `${d}T02:00:00Z`,
+      premiere: e === 1,
+      finale: flag === 'finale',
+      overview: '', still: '', runtime: 45, vote: null,
+    })),
   });
   const shows = [
-    mk(1001, 'The Night Shift', 'NBC', [[9, 8, day(-1), 'Signal Lost'], [9, 9, day(2), 'Cold Open'], [9, 10, day(9), 'Blue Hour']], { genres: ['剧情', '悬疑'] }),
+    mk(1001, 'The Night Shift', 'NBC', [[9, 8, day(-1), 'Signal Lost'], [9, 9, day(2), 'Cold Open'], [9, 10, day(9), 'Blue Hour', 'finale']], { genres: ['剧情', '悬疑'] }),
     mk(1002, 'Harbor Lights', 'HBO', [[2, 1, day(0), 'Pilot'], [2, 2, day(7), 'The Ferry']], { genres: ['剧情'] }),
-    mk(1003, 'Kitchen Wars', 'Fox', [[5, 12, day(1), 'Finale Night'], [5, 13, day(8), 'Reunion']], { genres: ['真人秀'] }),
+    mk(1003, 'Kitchen Wars', 'Fox', [[5, 12, day(1), 'Finale Night', 'finale'], [5, 13, day(8), 'Reunion']], { genres: ['真人秀'] }),
     mk(1004, 'Neon Precinct', 'CBS', [[1, 3, day(3), 'Third Rail'], [1, 4, day(10), 'Underpass']], { genres: ['犯罪'] }),
     mk(1005, 'Deep Field', 'Netflix', [[3, 1, day(5), 'Launch Window']], { genres: ['科幻'] }),
     mk(1006, 'The Long Table', 'Hulu', [[4, 6, day(6), 'Harvest']], { genres: ['剧情'] }),
