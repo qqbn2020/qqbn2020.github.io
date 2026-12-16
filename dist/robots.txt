@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qqbn2020.github.io/sitemap.xml

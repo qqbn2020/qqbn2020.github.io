@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Mysteries Unearthed with Danny Trejo
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-277573-2027-01-07@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:[剧] Mysteries Unearthed with Danny Trejo S03E01 第 1 集
+DESCRIPTION:History｜From dangerous explosives and deadly curses that put 
+ everyday people at risk\, to treasures found in the unlikeliest of ways\, 
+ each episode digs into the people\, the places and historical significance
+  of these discoveries. And sometimes just being in the right place at the 
+ right time can make 
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-277573-2027-01-14@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:[剧] Mysteries Unearthed with Danny Trejo S03E02 第 2 集
+DESCRIPTION:History｜From dangerous explosives and deadly curses that put 
+ everyday people at risk\, to treasures found in the unlikeliest of ways\, 
+ each episode digs into the people\, the places and historical significance
+  of these discoveries. And sometimes just being in the right place at the 
+ right time can make 
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-277573-2027-01-21@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:[剧] Mysteries Unearthed with Danny Trejo S03E03 第 3 集
+DESCRIPTION:History｜From dangerous explosives and deadly curses that put 
+ everyday people at risk\, to treasures found in the unlikeliest of ways\, 
+ each episode digs into the people\, the places and historical significance
+  of these discoveries. And sometimes just being in the right place at the 
+ right time can make 
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

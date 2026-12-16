@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Ozark Law
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-280685-2026-12-16@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:[剧] Ozark Law S03E07 第 7 集
+DESCRIPTION:A&E｜For nine months of the year\, the peaceful towns around c
+ entral Missouri’s Lake of the Ozarks are home to just a few thousand res
+ idents. However\, when summer arrives\, millions of tourists flock to the 
+ area\, seeking fun on the water and vibrant nightlife in the bars. This su
+ rge transforms the sere
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

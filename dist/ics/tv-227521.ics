@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 丹·艾克罗伊德讲述奇闻异事
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-227521-2026-12-18@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[剧] 丹·艾克罗伊德讲述奇闻异事 S04E11 第 11 集
+DESCRIPTION:History｜每一集都如同打开了一个充满奇闻趣事
+ 的柜子，揭示人类历史上最离奇却真实的故事，并通过
+ 动态重现、引人入胜的图片和引人入胜的档案资料，将
+ 这些故事鲜活地呈现在观众面前。从波士顿大洪水，到
+ 一位男子被闪电击中不止一次、两次，而是七次却幸存
+ 下来，这些看似荒诞的故事都真实发生过，我们的专家
+ 团队将深入挖掘历史记录，向您讲述这些故事的来龙去
+ 脉。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-227521-2027-01-01@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[剧] 丹·艾克罗伊德讲述奇闻异事 S04E12 Treacherous Tre
+ ks
+DESCRIPTION:History｜每一集都如同打开了一个充满奇闻趣事
+ 的柜子，揭示人类历史上最离奇却真实的故事，并通过
+ 动态重现、引人入胜的图片和引人入胜的档案资料，将
+ 这些故事鲜活地呈现在观众面前。从波士顿大洪水，到
+ 一位男子被闪电击中不止一次、两次，而是七次却幸存
+ 下来，这些看似荒诞的故事都真实发生过，我们的专家
+ 团队将深入挖掘历史记录，向您讲述这些故事的来龙去
+ 脉。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-227521-2027-01-08@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:[剧] 丹·艾克罗伊德讲述奇闻异事 S04E13 Shockingly Clos
+ e Calls
+DESCRIPTION:History｜每一集都如同打开了一个充满奇闻趣事
+ 的柜子，揭示人类历史上最离奇却真实的故事，并通过
+ 动态重现、引人入胜的图片和引人入胜的档案资料，将
+ 这些故事鲜活地呈现在观众面前。从波士顿大洪水，到
+ 一位男子被闪电击中不止一次、两次，而是七次却幸存
+ 下来，这些看似荒诞的故事都真实发生过，我们的专家
+ 团队将深入挖掘历史记录，向您讲述这些故事的来龙去
+ 脉。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-227521-2027-01-15@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[剧] 丹·艾克罗伊德讲述奇闻异事 S04E14 Madd Money
+DESCRIPTION:History｜每一集都如同打开了一个充满奇闻趣事
+ 的柜子，揭示人类历史上最离奇却真实的故事，并通过
+ 动态重现、引人入胜的图片和引人入胜的档案资料，将
+ 这些故事鲜活地呈现在观众面前。从波士顿大洪水，到
+ 一位男子被闪电击中不止一次、两次，而是七次却幸存
+ 下来，这些看似荒诞的故事都真实发生过，我们的专家
+ 团队将深入挖掘历史记录，向您讲述这些故事的来龙去
+ 脉。
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

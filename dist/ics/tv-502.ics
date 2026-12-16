@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 芝麻街
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-502-2026-12-14@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:[剧] 芝麻街 S56E17 第 17 集
+DESCRIPTION:PBS｜《芝麻街》于1969年10月10日，在美国的国家
+ 教育电视台上（National Educational Television）首次播出，并
+ 于当年底，转到公共电视台（Public Broadcasting Service）播
+ 出。它是迄今为止，获得艾美奖奖项最多的一个儿童节
+ 目（71项）。这个节目综合运用了木偶、动画和真人表演
+ 等各种表现手法向儿童教授基础阅读、算术、颜色的名
+ 称、字母和数字等基本知识，有时还教一些基本的生活
+ 常识，例如，怎样安全过马路、讲卫生的重要性等等。
+ 其中许多的滑稽短剧和小栏目都已成为其他电视节目竞
+ 相模仿的典范。
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

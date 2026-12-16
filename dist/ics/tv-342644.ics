@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · My Favorite Murder
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-342644-2026-12-17@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:[剧] My Favorite Murder S01E03 第 3 集
+DESCRIPTION:HBO｜Karen Kilgariff and Georgia Hardstark take their wildly p
+ opular podcast on tour across the United States\, blending true crime\, co
+ medy\, and deeply personal storytelling from their passionate community of
+  Murderinos.
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-342644-2026-12-24@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:[剧] My Favorite Murder S01E04 第 4 集
+DESCRIPTION:HBO｜Karen Kilgariff and Georgia Hardstark take their wildly p
+ opular podcast on tour across the United States\, blending true crime\, co
+ medy\, and deeply personal storytelling from their passionate community of
+  Murderinos.
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

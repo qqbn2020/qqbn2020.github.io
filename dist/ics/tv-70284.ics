@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Mama June: Family Crisis
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-70284-2027-01-01@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[剧] Mama June: Family Crisis S09E01 第 1 集
+DESCRIPTION:WE tv｜June Shannon ('Mama June') gained fame as the mother of
+  young beauty-pageant contestant 'Honey Boo Boo' (Alana Thompson) on vario
+ us reality shows. With that notoriety came jokes from comedians and people
+  on social media about her weight. Ending her marriage to Sugar Bear and f
+ acing health issu
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-70284-2027-01-08@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:[剧] Mama June: Family Crisis S09E02 第 2 集
+DESCRIPTION:WE tv｜June Shannon ('Mama June') gained fame as the mother of
+  young beauty-pageant contestant 'Honey Boo Boo' (Alana Thompson) on vario
+ us reality shows. With that notoriety came jokes from comedians and people
+  on social media about her weight. Ending her marriage to Sugar Bear and f
+ acing health issu
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-70284-2027-01-15@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[剧] Mama June: Family Crisis S09E03 第 3 集
+DESCRIPTION:WE tv｜June Shannon ('Mama June') gained fame as the mother of
+  young beauty-pageant contestant 'Honey Boo Boo' (Alana Thompson) on vario
+ us reality shows. With that notoriety came jokes from comedians and people
+  on social media about her weight. Ending her marriage to Sugar Bear and f
+ acing health issu
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-70284-2027-01-22@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:[剧] Mama June: Family Crisis S09E04 第 4 集
+DESCRIPTION:WE tv｜June Shannon ('Mama June') gained fame as the mother of
+  young beauty-pageant contestant 'Honey Boo Boo' (Alana Thompson) on vario
+ us reality shows. With that notoriety came jokes from comedians and people
+  on social media about her weight. Ending her marriage to Sugar Bear and f
+ acing health issu
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

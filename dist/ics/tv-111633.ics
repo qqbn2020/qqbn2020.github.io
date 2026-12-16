@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Secrets in the Ice
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-111633-2026-12-16@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:[剧] Secrets in the Ice S05E10 第 10 集
+DESCRIPTION:Discovery｜Mysterious frozen lakes filled with bones\, mummifi
+ ed bodies hanging from inside a glacier\, and a 30\,000-year-old virus fro
+ zen in ice brought back to life in a laboratory. In an all new Science Cha
+ nnel series\, SECRETS IN THE ICE\, experts and scientists are exposing dar
+ k secrets\, forgotten t
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

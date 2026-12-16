@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 松果人生
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:mv-1645468@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[电影] 松果人生
+DESCRIPTION:院线｜讲述了简和赫布·康恩的故事，他们是开
+ 拓性的攀岩者和洞穴探险家，以自己的方式充分地活出
+ 了精彩人生。他们拒绝传统的生活方式，转而追求冒险
+ 与乐趣。康恩夫妇的故事展现了他们诸多著名发现的遗
+ 产，以及他们对于简单而充实生活的哲学。
+CATEGORIES:电影
+END:VEVENT
+END:VCALENDAR

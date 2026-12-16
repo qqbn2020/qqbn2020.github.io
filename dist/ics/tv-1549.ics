@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · WWE SmackDown
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-1549-2026-12-18@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[剧] WWE SmackDown S28E51 第 51 集
+DESCRIPTION:FOX｜继Raw大受好评之后新的节目品牌就是现在WWE
+ 第2大节目SmackDown， SmackDown!的内容发展在早期是与Raw相
+ 互呼应的，选手们也穿插在这2个节目中，直到2002年WWE采
+ 取了“总经理制”之后，Raw与SmackDown!才有明显的区隔，
+ 不但有自己所属的选手，更有各自的冠军腰带，如今Smack
+ down已是WWE的另一个旗舰栏目。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-1549-2026-12-25@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:[剧] WWE SmackDown S28E52 第 52 集
+DESCRIPTION:FOX｜继Raw大受好评之后新的节目品牌就是现在WWE
+ 第2大节目SmackDown， SmackDown!的内容发展在早期是与Raw相
+ 互呼应的，选手们也穿插在这2个节目中，直到2002年WWE采
+ 取了“总经理制”之后，Raw与SmackDown!才有明显的区隔，
+ 不但有自己所属的选手，更有各自的冠军腰带，如今Smack
+ down已是WWE的另一个旗舰栏目。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-1549-2027-01-01@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[剧] WWE SmackDown S29E01 第 1 集
+DESCRIPTION:FOX｜继Raw大受好评之后新的节目品牌就是现在WWE
+ 第2大节目SmackDown， SmackDown!的内容发展在早期是与Raw相
+ 互呼应的，选手们也穿插在这2个节目中，直到2002年WWE采
+ 取了“总经理制”之后，Raw与SmackDown!才有明显的区隔，
+ 不但有自己所属的选手，更有各自的冠军腰带，如今Smack
+ down已是WWE的另一个旗舰栏目。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-1549-2027-01-08@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:[剧] WWE SmackDown S29E02 第 2 集
+DESCRIPTION:FOX｜继Raw大受好评之后新的节目品牌就是现在WWE
+ 第2大节目SmackDown， SmackDown!的内容发展在早期是与Raw相
+ 互呼应的，选手们也穿插在这2个节目中，直到2002年WWE采
+ 取了“总经理制”之后，Raw与SmackDown!才有明显的区隔，
+ 不但有自己所属的选手，更有各自的冠军腰带，如今Smack
+ down已是WWE的另一个旗舰栏目。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-1549-2027-01-15@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[剧] WWE SmackDown S29E03 第 3 集
+DESCRIPTION:FOX｜继Raw大受好评之后新的节目品牌就是现在WWE
+ 第2大节目SmackDown， SmackDown!的内容发展在早期是与Raw相
+ 互呼应的，选手们也穿插在这2个节目中，直到2002年WWE采
+ 取了“总经理制”之后，Raw与SmackDown!才有明显的区隔，
+ 不但有自己所属的选手，更有各自的冠军腰带，如今Smack
+ down已是WWE的另一个旗舰栏目。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-1549-2027-01-22@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:[剧] WWE SmackDown S29E04 第 4 集
+DESCRIPTION:FOX｜继Raw大受好评之后新的节目品牌就是现在WWE
+ 第2大节目SmackDown， SmackDown!的内容发展在早期是与Raw相
+ 互呼应的，选手们也穿插在这2个节目中，直到2002年WWE采
+ 取了“总经理制”之后，Raw与SmackDown!才有明显的区隔，
+ 不但有自己所属的选手，更有各自的冠军腰带，如今Smack
+ down已是WWE的另一个旗舰栏目。
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

@@ -6,7 +6,9 @@ node_modules/
 .env.local
 
 # build artifacts
-dist/
+# dist/ is git-tracked: it holds the permanent page archive. Its transient
+# data/ subdir is still ignored by the data/ rule below.
+dist-demo/
 data/
 .cache/
 *.log
@@ -14,3 +16,6 @@ data/
 # OS
 .DS_Store
 Thumbs.db
+
+# local workspace / agent notes — not part of the project
+.workbuddy/

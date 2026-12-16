@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 鬼屋欢乐送
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-126027-2027-01-21@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:[剧] 鬼屋欢乐送 S06E05 伍德斯通迷幻
+DESCRIPTION:CBS｜改编自英国BBC同名喜剧剧集《鬼屋欢乐送》
+ 。萨曼莎和杰伊继承了一座破旧庄园，决定将其改建为
+ 民宿，却发现这里住着一群来自不同时代的鬼魂。一次
+ 意外后，萨曼莎获得了看见并听见鬼魂的能力，一段人
+ 鬼共处的生活就此展开。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-126027-2027-01-25@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:[剧] 鬼屋欢乐送 S06E06 第一百集
+DESCRIPTION:CBS｜改编自英国BBC同名喜剧剧集《鬼屋欢乐送》
+ 。萨曼莎和杰伊继承了一座破旧庄园，决定将其改建为
+ 民宿，却发现这里住着一群来自不同时代的鬼魂。一次
+ 意外后，萨曼莎获得了看见并听见鬼魂的能力，一段人
+ 鬼共处的生活就此展开。
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

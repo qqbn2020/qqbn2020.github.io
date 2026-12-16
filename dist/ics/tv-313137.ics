@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · The Golden Life
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-313137-2026-12-15@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[剧] The Golden Life S01E09 第 9 集
+DESCRIPTION:E!｜Bound by decades of shared history\, fallouts and friendsh
+ ip\, this fan-favorite group of New Yorkers are starting fresh together in
+  the Sunshine State. In this new ‘golden’ era of life\, the longtime f
+ riends are thriving in and around Palm Beach with fabulous second homes an
+ d a bustling social scen
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-313137-2026-12-22@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:[剧] The Golden Life S01E10 第 10 集
+DESCRIPTION:E!｜Bound by decades of shared history\, fallouts and friendsh
+ ip\, this fan-favorite group of New Yorkers are starting fresh together in
+  the Sunshine State. In this new ‘golden’ era of life\, the longtime f
+ riends are thriving in and around Palm Beach with fabulous second homes an
+ d a bustling social scen
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

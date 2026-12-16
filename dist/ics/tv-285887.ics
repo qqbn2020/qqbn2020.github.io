@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Bloodaxe
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-285887-2027-01-20@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:[剧] Bloodaxe S01E01–E08 本日上线 8 集
+DESCRIPTION:Prime Video｜In 927 AD\, Norway's ailing King Harald Fairhair 
+ must name a successor\, and his sons go to war. Erik Bloodaxe\, the ruthle
+ ss heir sworn to the pagan ways\, faces his brother Haakon\, raised Christ
+ ian in England and returning with a fleet at his back. With his wife Gunnh
+ ild beside him\, Erik f
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

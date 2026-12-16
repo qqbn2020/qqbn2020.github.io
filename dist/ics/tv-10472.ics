@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Austin City Limits
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-10472-2027-01-09@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:[剧] Austin City Limits S52E11 第 11 集
+DESCRIPTION:PBS｜Now the longest-running music series in American televisi
+ on history\, ACL showcases popular music legends and innovators from every
+  genre.
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-10472-2027-01-16@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:[剧] Austin City Limits S52E12 第 12 集
+DESCRIPTION:PBS｜Now the longest-running music series in American televisi
+ on history\, ACL showcases popular music legends and innovators from every
+  genre.
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-10472-2027-01-23@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:[剧] Austin City Limits S52E13 第 13 集
+DESCRIPTION:PBS｜Now the longest-running music series in American televisi
+ on history\, ACL showcases popular music legends and innovators from every
+  genre.
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

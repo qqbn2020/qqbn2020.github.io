@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · The Floor
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-231730-2026-12-16@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:[剧] The Floor S06E12 第 12 集
+DESCRIPTION:FOX｜A spectacular battle of the brains quiz show in which 100
+  contestants stand on 100 squares on a massive game show floor\, competing
+  for a whopping $250\,000 prize.
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

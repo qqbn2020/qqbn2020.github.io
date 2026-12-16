@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · The Circle
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-339503-2026-12-15@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[剧] The Circle S01E13 第 13 集
+DESCRIPTION:Hulu｜This social experiment brings together everyday players 
+ and celebrities to compete side by side in a game of popularity where iden
+ tity is ever-changing\, and anyone can be anyone. Filmed in real time\, th
+ e series gives viewers exclusive access as twists and player ratings unfol
+ d\, with audience vo
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-339503-2026-12-16@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:[剧] The Circle S01E14 第 14 集
+DESCRIPTION:Hulu｜This social experiment brings together everyday players 
+ and celebrities to compete side by side in a game of popularity where iden
+ tity is ever-changing\, and anyone can be anyone. Filmed in real time\, th
+ e series gives viewers exclusive access as twists and player ratings unfol
+ d\, with audience vo
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-339503-2026-12-17@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:[剧] The Circle S01E15 第 15 集
+DESCRIPTION:Hulu｜This social experiment brings together everyday players 
+ and celebrities to compete side by side in a game of popularity where iden
+ tity is ever-changing\, and anyone can be anyone. Filmed in real time\, th
+ e series gives viewers exclusive access as twists and player ratings unfol
+ d\, with audience vo
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 新婚夫妇
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-322267-2027-01-15@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[剧] 新婚夫妇 S01E07 第 7 集
+DESCRIPTION:NBC｜《新婚夫妇》讲述的是一个“晚年爱情故事
+ ，一位自由奔放的女子和一位拘谨刻板的教授在一段旋
+ 风般的恋爱后冲动地步入婚姻殿堂”。环球电视公司负
+ 责制作。勒纳撰写了试播集剧本，并将与杰米·李·柯蒂
+ 斯、埃里克·坦南鲍姆、金·坦南鲍姆、斯科特·施瓦茨
+ 以及狮门电视公司共同担任执行制片人。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-322267-2027-01-22@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:[剧] 新婚夫妇 S01E08 第 8 集
+DESCRIPTION:NBC｜《新婚夫妇》讲述的是一个“晚年爱情故事
+ ，一位自由奔放的女子和一位拘谨刻板的教授在一段旋
+ 风般的恋爱后冲动地步入婚姻殿堂”。环球电视公司负
+ 责制作。勒纳撰写了试播集剧本，并将与杰米·李·柯蒂
+ 斯、埃里克·坦南鲍姆、金·坦南鲍姆、斯科特·施瓦茨
+ 以及狮门电视公司共同担任执行制片人。
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

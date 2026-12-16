@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 愤怒的小鸟3
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:mv-1300926@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:[电影] 愤怒的小鸟3
+DESCRIPTION:院线｜不会飞的鸟儿们世世代代生活在鸟岛，过
+ 着平静的生活。脾气火爆、长着一对招牌粗眉毛的胖红
+ ，如今已经和心爱的炫舞银结为夫妻，还当上了三个孩
+ 子的爸爸！然而，养育孩子可没那么容易。面对好奇心
+ 旺盛、正值高中年纪的儿子格莱德，以及正处于青春叛
+ 逆期的女儿琼，胖红常常感到头疼不已。偏偏这时候，
+ 炫舞银决定重返职场，照顾家中年幼的小儿子奥利的重
+ 任便落在了胖红一个人身上。面对毫无经验的育儿生活
+ ，胖红不得不手忙脚乱地应对各种挑战。 可就在这时，
+ 鸟岛有史以来最大的危机降临了……
+CATEGORIES:电影
+END:VEVENT
+END:VCALENDAR

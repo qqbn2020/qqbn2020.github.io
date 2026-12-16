@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · TNA iMPACT!
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-4638-2026-12-17@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:[剧] TNA iMPACT! S23E51 第 51 集
+DESCRIPTION:Spike｜TNA iMPACT offers a unique style of wrestling that feat
+ ures a blend of the traditional with high-flying athleticism and cutting e
+ dge action. TNA's roster includes the biggest names in wrestling today\, a
+ nd the hottest new stars in the sport.
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-4638-2026-12-24@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:[剧] TNA iMPACT! S23E52 第 52 集
+DESCRIPTION:Spike｜TNA iMPACT offers a unique style of wrestling that feat
+ ures a blend of the traditional with high-flying athleticism and cutting e
+ dge action. TNA's roster includes the biggest names in wrestling today\, a
+ nd the hottest new stars in the sport.
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-4638-2026-12-31@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[剧] TNA iMPACT! S23E53 第 53 集
+DESCRIPTION:Spike｜TNA iMPACT offers a unique style of wrestling that feat
+ ures a blend of the traditional with high-flying athleticism and cutting e
+ dge action. TNA's roster includes the biggest names in wrestling today\, a
+ nd the hottest new stars in the sport.
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-4638-2027-01-07@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:[剧] TNA iMPACT! S24E01 第 1 集
+DESCRIPTION:Spike｜TNA iMPACT offers a unique style of wrestling that feat
+ ures a blend of the traditional with high-flying athleticism and cutting e
+ dge action. TNA's roster includes the biggest names in wrestling today\, a
+ nd the hottest new stars in the sport.
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-4638-2027-01-14@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:[剧] TNA iMPACT! S24E02 第 2 集
+DESCRIPTION:Spike｜TNA iMPACT offers a unique style of wrestling that feat
+ ures a blend of the traditional with high-flying athleticism and cutting e
+ dge action. TNA's roster includes the biggest names in wrestling today\, a
+ nd the hottest new stars in the sport.
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-4638-2027-01-21@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:[剧] TNA iMPACT! S24E03 第 3 集
+DESCRIPTION:Spike｜TNA iMPACT offers a unique style of wrestling that feat
+ ures a blend of the traditional with high-flying athleticism and cutting e
+ dge action. TNA's roster includes the biggest names in wrestling today\, a
+ nd the hottest new stars in the sport.
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Raising the Cannons
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-342511-2026-12-18@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[剧] Raising the Cannons S01E01 第 1 集
+DESCRIPTION:Netflix｜Nick Cannon has spent decades entertaining the world.
+  Now he’s letting cameras into the one role that matters most to him: fa
+ therhood.
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

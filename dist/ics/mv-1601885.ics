@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 寒夜灯柱
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:mv-1601885@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:[电影] 寒夜灯柱
+DESCRIPTION:院线｜在未来的某个冬天，中国北方一个几近荒
+ 废的影视城，母胎solo的影视城保洁员老查生性孤僻， 只
+ 有一只流浪猫和他相依为命。影视城濒临倒闭，他得到
+ 一个VR设备抵工资，老查来到虚拟世界，对他来说，仿佛
+ 打开了新世界的大门。
+CATEGORIES:电影
+END:VEVENT
+END:VCALENDAR

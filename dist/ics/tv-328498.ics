@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · The Bald and the Beautiful with Trixie and Kat
+ ya
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-328498-2026-12-15@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[剧] The Bald and the Beautiful with Trixie and Katya S07E49 第 4
+ 9 集
+DESCRIPTION:TV｜The Bald and the Beautiful with Trixie and Katya features 
+ a pair of grizzled gay ghouls sitting on chairs\, holding microphones\, an
+ d discussing their fabulous lives in Tinseltown (featuring occasional fora
+ ys into movies\, television shows\, and air-conditioning). The New York Ti
+ mes called them model
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-328498-2026-12-22@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:[剧] The Bald and the Beautiful with Trixie and Katya S07E50 第 5
+ 0 集
+DESCRIPTION:TV｜The Bald and the Beautiful with Trixie and Katya features 
+ a pair of grizzled gay ghouls sitting on chairs\, holding microphones\, an
+ d discussing their fabulous lives in Tinseltown (featuring occasional fora
+ ys into movies\, television shows\, and air-conditioning). The New York Ti
+ mes called them model
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-328498-2026-12-29@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:[剧] The Bald and the Beautiful with Trixie and Katya S07E51 第 5
+ 1 集
+DESCRIPTION:TV｜The Bald and the Beautiful with Trixie and Katya features 
+ a pair of grizzled gay ghouls sitting on chairs\, holding microphones\, an
+ d discussing their fabulous lives in Tinseltown (featuring occasional fora
+ ys into movies\, television shows\, and air-conditioning). The New York Ti
+ mes called them model
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-328498-2027-01-05@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[剧] The Bald and the Beautiful with Trixie and Katya S07E52 第 5
+ 2 集
+DESCRIPTION:TV｜The Bald and the Beautiful with Trixie and Katya features 
+ a pair of grizzled gay ghouls sitting on chairs\, holding microphones\, an
+ d discussing their fabulous lives in Tinseltown (featuring occasional fora
+ ys into movies\, television shows\, and air-conditioning). The New York Ti
+ mes called them model
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

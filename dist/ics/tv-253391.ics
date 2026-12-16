@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 治安官之乡
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-253391-2026-12-18@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[剧] 治安官之乡 S02E08 第 8 集
+DESCRIPTION:CBS｜《烈焰国度》衍生剧。直率的治安官米奇・
+ 福克斯驻守埃奇沃特小镇，巡逻侦办罪案，同时兼顾家
+ 庭难题。她既要面对有前科、私种大麻的父亲韦斯，也
+ 要守护宣誓捍卫的社区，应对持续升级的犯罪危机。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-253391-2027-01-08@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:[剧] 治安官之乡 S02E09 第 9 集
+DESCRIPTION:CBS｜《烈焰国度》衍生剧。直率的治安官米奇・
+ 福克斯驻守埃奇沃特小镇，巡逻侦办罪案，同时兼顾家
+ 庭难题。她既要面对有前科、私种大麻的父亲韦斯，也
+ 要守护宣誓捍卫的社区，应对持续升级的犯罪危机。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-253391-2027-01-15@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[剧] 治安官之乡 S02E10 The County Line
+DESCRIPTION:CBS｜《烈焰国度》衍生剧。直率的治安官米奇・
+ 福克斯驻守埃奇沃特小镇，巡逻侦办罪案，同时兼顾家
+ 庭难题。她既要面对有前科、私种大麻的父亲韦斯，也
+ 要守护宣誓捍卫的社区，应对持续升级的犯罪危机。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-253391-2027-01-22@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:[剧] 治安官之乡 S02E11 Dead to Rights
+DESCRIPTION:CBS｜《烈焰国度》衍生剧。直率的治安官米奇・
+ 福克斯驻守埃奇沃特小镇，巡逻侦办罪案，同时兼顾家
+ 庭难题。她既要面对有前科、私种大麻的父亲韦斯，也
+ 要守护宣誓捍卫的社区，应对持续升级的犯罪危机。
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 变装皇后鲁保罗幕后：好风骚
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-38409-2027-01-08@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:[剧] 变装皇后鲁保罗幕后：好风骚 S18E01 第 1 集
+DESCRIPTION:MTV｜　　进入所有区域都可以看到你在t台上看
+ 不到的戏剧，后台的恶作剧，斗殴，挣扎，眼泪和秘密
+ 。看看RuPaul的拉力赛幕后发生了什么当皇后们让他们的
+ 塔克呼吸。。。让他们的情绪流动。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-38409-2027-01-15@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[剧] 变装皇后鲁保罗幕后：好风骚 S18E02 第 2 集
+DESCRIPTION:MTV｜　　进入所有区域都可以看到你在t台上看
+ 不到的戏剧，后台的恶作剧，斗殴，挣扎，眼泪和秘密
+ 。看看RuPaul的拉力赛幕后发生了什么当皇后们让他们的
+ 塔克呼吸。。。让他们的情绪流动。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-38409-2027-01-22@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:[剧] 变装皇后鲁保罗幕后：好风骚 S18E03 第 3 集
+DESCRIPTION:MTV｜　　进入所有区域都可以看到你在t台上看
+ 不到的戏剧，后台的恶作剧，斗殴，挣扎，眼泪和秘密
+ 。看看RuPaul的拉力赛幕后发生了什么当皇后们让他们的
+ 塔克呼吸。。。让他们的情绪流动。
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

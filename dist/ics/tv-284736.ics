@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 警察世家：波士顿
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-284736-2026-12-18@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[剧] 警察世家：波士顿 S02E08 第 8 集
+DESCRIPTION:CBS｜《警察世家：波士顿》是由CBS制作的制作的
+ 剧集，讲述前纽约警局探员丹尼·里根在一起涉及其小儿
+ 子肖恩的案件后，转而加入波士顿警局。他与莉娜·西尔
+ 弗搭档——她出身当地著名警察世家，是家中长女，也
+ 是前途无量的“明日之星”。她的祖父彼得斯牧师是波
+ 士顿一所历史悠久的浸信会教堂里颇具声望的宗教领袖
+ ；他同时是波士顿地区检察官梅·西尔弗的父亲，以及警
+ 局总监莎拉·西尔弗（最初称为阿什莉）和新晋巡警乔纳
+ ·西尔弗（最初称为艾萨克）的外祖父。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-284736-2027-01-15@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[剧] 警察世家：波士顿 S02E09 第 9 集
+DESCRIPTION:CBS｜《警察世家：波士顿》是由CBS制作的制作的
+ 剧集，讲述前纽约警局探员丹尼·里根在一起涉及其小儿
+ 子肖恩的案件后，转而加入波士顿警局。他与莉娜·西尔
+ 弗搭档——她出身当地著名警察世家，是家中长女，也
+ 是前途无量的“明日之星”。她的祖父彼得斯牧师是波
+ 士顿一所历史悠久的浸信会教堂里颇具声望的宗教领袖
+ ；他同时是波士顿地区检察官梅·西尔弗的父亲，以及警
+ 局总监莎拉·西尔弗（最初称为阿什莉）和新晋巡警乔纳
+ ·西尔弗（最初称为艾萨克）的外祖父。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-284736-2027-01-22@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:[剧] 警察世家：波士顿 S02E10 Objects of Utility
+DESCRIPTION:CBS｜《警察世家：波士顿》是由CBS制作的制作的
+ 剧集，讲述前纽约警局探员丹尼·里根在一起涉及其小儿
+ 子肖恩的案件后，转而加入波士顿警局。他与莉娜·西尔
+ 弗搭档——她出身当地著名警察世家，是家中长女，也
+ 是前途无量的“明日之星”。她的祖父彼得斯牧师是波
+ 士顿一所历史悠久的浸信会教堂里颇具声望的宗教领袖
+ ；他同时是波士顿地区检察官梅·西尔弗的父亲，以及警
+ 局总监莎拉·西尔弗（最初称为阿什莉）和新晋巡警乔纳
+ ·西尔弗（最初称为艾萨克）的外祖父。
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

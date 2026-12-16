@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 菜鸟老警
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-79744-2027-01-06@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:[剧] 菜鸟老警 S09E01 第 1 集
+DESCRIPTION:ABC｜　　Alexi Hawley执笔﹑Liz Friedlander导演的ABC警
+ 察剧《菜鸟老警 The Rookie》过去被直接预订成剧，由《灵
+ 书妙探 Castle》男主Nathan Fillion主演。《菜鸟老警》根据
+ 真人真事改编，Nathan Fillion饰演主角John Nolan，他是洛杉
+ 矶警局里最老的菜鸟警察。John离开了舒适的小城镇，来
+ 到洛杉矶追求自己的警察梦；此刻他身边的其他菜鸟都
+ 是二十出头，被上司认为只是遇上中年危机的主角，得
+ 跟年轻的同伴一样应付这个危险﹑滑稽﹑不可预测的世
+ 界。《黑暗物质 Dark Matter》主演Melissa O’Neil饰演女主 - 
+ 洛杉矶菜鸟
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-79744-2027-01-13@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:[剧] 菜鸟老警 S09E02
+DESCRIPTION:ABC｜　　Alexi Hawley执笔﹑Liz Friedlander导演的ABC警
+ 察剧《菜鸟老警 The Rookie》过去被直接预订成剧，由《灵
+ 书妙探 Castle》男主Nathan Fillion主演。《菜鸟老警》根据
+ 真人真事改编，Nathan Fillion饰演主角John Nolan，他是洛杉
+ 矶警局里最老的菜鸟警察。John离开了舒适的小城镇，来
+ 到洛杉矶追求自己的警察梦；此刻他身边的其他菜鸟都
+ 是二十出头，被上司认为只是遇上中年危机的主角，得
+ 跟年轻的同伴一样应付这个危险﹑滑稽﹑不可预测的世
+ 界。《黑暗物质 Dark Matter》主演Melissa O’Neil饰演女主 - 
+ 洛杉矶菜鸟
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

@@ -10,21 +10,39 @@
 scripts/tmdb.js      TMDB v4 客户端（串行限速、429 退避、响应缓存）
 scripts/tvmaze.js    TVMaze 客户端（排期补充源，限 20 请求/10 秒）
 scripts/fetch.js     抓取 US 剧集剧集播出日期 + 美国院线电影 → data/raw.json
-scripts/build.js     归一化 + 预渲染整站 → dist/
-scripts/indexnow.js  部署后向 IndexNow（Bing 等）提交 sitemap URL
-scripts/serve.js     本地预览（dist 静态服务）
-assets/              styles.css / app.js / favicon.svg
-.github/workflows/   deploy.yml 定时构建部署；keepalive.yml 防 60 天停用
-site.config.json     站点名、窗口长度、归属声明
+scripts/build.js         归一化 + 预渲染整站 → dist/（增量：保留已有页面）
+scripts/snapshot-seed.js 一次性恢复工具：从线上 sitemap 抓取全部页面填充 dist/
+scripts/indexnow.js      部署后向 IndexNow（Bing 等）提交本轮变更页（分批，上限 1 万/批）
+scripts/serve.js         本地预览（dist 或 dist-demo 静态服务）
+dist/                    静态站 + 永久页面归档（纳入 git，增量累积，勿手动删）
+assets/                  styles.css / app.js / favicon.svg
+.github/workflows/       deploy.yml 定时增量构建部署 + dist 回写；keepalive.yml 防 60 天停用
+site.config.json         站点名、窗口长度、归属声明
 ```
+
+## 永久链接归档
+
+详情页、每日页、月历页等 URL 一旦发布就**永久可访问**，不会随抓取窗口滚动而失效。
+
+原理：`dist/` 本身纳入 git 并**增量构建**——每次构建不再清空它，新页面覆盖同名、新 URL 追加，旧页面原样保留；`deploy.yml` 把 `dist/` 变更提交回仓库，下次 CI checkout 便带着全部历史页。
+
+- **sitemap 与归档解耦**：`sitemap.xml` 只列当前窗口的近期页（几百条，不会随归档无限增长）；历史页文件仍在 `dist/`、URL 照常可访问，只是不进 sitemap。这样规避了单文件 5 万 URL / 50 MB 的协议上限。
+- **IndexNow 增量提交**：`build.js` 对比构建前后的页面哈希，把真正变更的 URL 写入 `data/changed.txt`；`indexnow.js` 优先读它（回退 sitemap），按每批 1 万条分批提交，不再静默截断尾部。每次构建部署后都提交，不漏变更。
+- **图片本地化不可省**：TMDB 图片 CDN 在中国大陆访问不稳定（实测直连超时），且历史页 HTML 固化的是 `img/xxx.jpg` 本地路径，删掉会导致历史页图片失效。`build.js` 构建时镜像海报到 `dist/img/`，失败才回退远程 URL。
+- demo 构建输出到 `dist-demo/`（gitignored），绝不污染归档；本地预览用 `node scripts/serve.js 8080 dist-demo`。
+- 全局文件（首页 / feed / all.ics 等）每次构建更新为最新版本；历史详情页、按日/按月页面原样保留。
+- `dist/` 会持续增长（主要是图片，约每次几百 KB），这是永久链接的代价。仓库体积需留意。
+- 首次接入（或归档丢失后重建）：`node scripts/snapshot-seed.js` 从当前线上站抓取种子填充 `dist/`；按 URL 下载，可重复运行、断点续传。
+
+注意：更早（接入归档之前）就已经滚出窗口、线上已不存在的页面无法追回——永久链接从此刻的线上快照开始生效。
 
 ## 本地开发
 
 ```powershell
-# 不需要网络、不需要 key 的版式预览
+# 不需要网络、不需要 key 的版式预览（写入 dist-demo，不影响归档 dist/）
 node scripts/fetch.js --demo
 node scripts/build.js
-node scripts/serve.js 8080   # http://localhost:8080
+node scripts/serve.js 8080 dist-demo   # http://localhost:8080
 
 # 走真实数据（需要能访问 api.themoviedb.org 的网络）
 # 在 .env 里填 TMDB_TOKEN=...

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · WWE Main Event
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-46707-2026-12-16@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:[剧] WWE Main Event S15E51 第 51 集
+DESCRIPTION:YouTube｜WWE Main Event is an American professional wrestling 
+ program produced by WWE. Currently\, episodes typically consist of two or 
+ three prerecorded matches that are filmed before Raw and Smackdown.
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

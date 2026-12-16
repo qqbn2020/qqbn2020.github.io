@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · On Patrol: Live
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-204646-2026-12-18@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[剧] On Patrol: Live S05E41 第 41 集
+DESCRIPTION:Reelz｜"On Patrol: Live" follows police officers and sheriff's
+  deputies from diverse agencies in different cities across the country for
+  three hours. Program hosts Dan Abrams\, retired Tulsa Police Department S
+ gt. Sean "Sticks" Larkin and Deputy Sheriff Curtis Wilson provide minute-b
+ y-minute perspecti
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-204646-2026-12-19@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:[剧] On Patrol: Live S05E42 第 42 集
+DESCRIPTION:Reelz｜"On Patrol: Live" follows police officers and sheriff's
+  deputies from diverse agencies in different cities across the country for
+  three hours. Program hosts Dan Abrams\, retired Tulsa Police Department S
+ gt. Sean "Sticks" Larkin and Deputy Sheriff Curtis Wilson provide minute-b
+ y-minute perspecti
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

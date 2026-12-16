@@ -1,0 +1,74 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 纽约娇妻
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-14808-2026-12-15@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[剧] 纽约娇妻 S16E14 第 14 集
+DESCRIPTION:Bravo｜这是一档快节奏的真人秀节目，讲述的是
+ 曼哈顿几位忙忙碌碌、雄心勃勃的女性的故事。看她们
+ 如何在令人艳羡的社交日程表、充满挑战的职业生涯和
+ 母亲身份之间取得平衡，以及周围大城市的喧嚣与繁华
+ 。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-14808-2026-12-22@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:[剧] 纽约娇妻 S16E15 第 15 集
+DESCRIPTION:Bravo｜这是一档快节奏的真人秀节目，讲述的是
+ 曼哈顿几位忙忙碌碌、雄心勃勃的女性的故事。看她们
+ 如何在令人艳羡的社交日程表、充满挑战的职业生涯和
+ 母亲身份之间取得平衡，以及周围大城市的喧嚣与繁华
+ 。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-14808-2026-12-29@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:[剧] 纽约娇妻 S16E16 第 16 集
+DESCRIPTION:Bravo｜这是一档快节奏的真人秀节目，讲述的是
+ 曼哈顿几位忙忙碌碌、雄心勃勃的女性的故事。看她们
+ 如何在令人艳羡的社交日程表、充满挑战的职业生涯和
+ 母亲身份之间取得平衡，以及周围大城市的喧嚣与繁华
+ 。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-14808-2027-01-05@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[剧] 纽约娇妻 S16E17 Reunion Part 1
+DESCRIPTION:Bravo｜这是一档快节奏的真人秀节目，讲述的是
+ 曼哈顿几位忙忙碌碌、雄心勃勃的女性的故事。看她们
+ 如何在令人艳羡的社交日程表、充满挑战的职业生涯和
+ 母亲身份之间取得平衡，以及周围大城市的喧嚣与繁华
+ 。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-14808-2027-01-12@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:[剧] 纽约娇妻 S16E18 Reunion Part 2
+DESCRIPTION:Bravo｜这是一档快节奏的真人秀节目，讲述的是
+ 曼哈顿几位忙忙碌碌、雄心勃勃的女性的故事。看她们
+ 如何在令人艳羡的社交日程表、充满挑战的职业生涯和
+ 母亲身份之间取得平衡，以及周围大城市的喧嚣与繁华
+ 。
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

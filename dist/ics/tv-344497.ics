@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Surviving a Scandal
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-344497-2027-01-05@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[剧] Surviving a Scandal S01E01 第 1 集
+DESCRIPTION:ABC｜From Milli Vanilli to Octomom and Joey Buttafuoco\, "Surv
+ iving a Scandal" delves into the trials and tribulations of the infamous p
+ eople whose private lives became tabloid fodder. The series explores the l
+ ong-term effects of relentless public scrutiny and what happens when your 
+ identity becomes s
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

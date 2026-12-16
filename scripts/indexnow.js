@@ -3,8 +3,9 @@
  * Bing / Yandex / Naver / Seznam / Yep and friends) so new day & title pages
  * get crawled quickly.
  *
- * Runs in CI *after* deployment: it fetches the live sitemap and verifies the
- * key file is reachable before submitting. Intentionally never exits non-zero —
+ * Runs in CI *after* deployment: it fetches the live data/changed.txt (pages
+ * rebuilt this run), falling back to the sitemap, and verifies the key file is
+ * reachable before submitting. Intentionally never exits non-zero —
  * a push failure must not fail the deploy job.
  *
  *   node scripts/indexnow.js
@@ -38,24 +39,44 @@ try {
   }
   log(`key file verified: ${keyLocation}`);
 
-  const res = await fetch(`${SITE_URL}/sitemap.xml`);
-  if (!res.ok) { warn(`sitemap fetch failed HTTP ${res.status} — skipped`); process.exit(0); }
-  const urls = [...(await res.text()).matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-  if (!urls.length) { warn('sitemap has no <loc> entries — skipped'); process.exit(0); }
-
-  // protocol limit: 10,000 URLs per submission
-  const urlList = urls.slice(0, 10000);
-  const submit = await fetch('https://api.indexnow.org/IndexNow', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json; charset=utf-8' },
-    body: JSON.stringify({ host, key: KEY, keyLocation, urlList }),
-  });
-
-  if (submit.status === 200 || submit.status === 202) {
-    log(`submitted ${urlList.length} urls to ${host} → HTTP ${submit.status}`);
-  } else {
-    warn(`submission rejected HTTP ${submit.status}: ${(await submit.text().catch(() => '')).slice(0, 200)}`);
+  // Prefer the build-generated list of pages that actually changed this run.
+  // Fall back to the sitemap only when changed.txt is unavailable (older
+  // deployments) — an empty list means "nothing changed", not "fetch all".
+  let urls = [];
+  let haveChangedList = false;
+  const changedRes = await fetch(`${SITE_URL}/data/changed.txt`);
+  if (changedRes.ok) {
+    haveChangedList = true;
+    urls = (await changedRes.text()).split('\n').map((s) => s.trim()).filter(Boolean)
+      .map((rel) => `${SITE_URL}/${rel}`);
+    log(`changed list: ${urls.length} urls`);
   }
+  if (!haveChangedList) {
+    const res = await fetch(`${SITE_URL}/sitemap.xml`);
+    if (!res.ok) { warn(`sitemap fetch failed HTTP ${res.status} — skipped`); process.exit(0); }
+    urls = [...(await res.text()).matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+    log(`sitemap fallback: ${urls.length} urls`);
+  }
+  if (!urls.length) { warn('no changed URLs — skipped'); process.exit(0); }
+
+  // Protocol limit: 10,000 URLs per request. Submit every URL in batches,
+  // never silently drop the tail as the old slice(0, 10000) did.
+  const BATCH = 10000;
+  let accepted = 0;
+  for (let i = 0; i < urls.length; i += BATCH) {
+    const urlList = urls.slice(i, i + BATCH);
+    const submit = await fetch('https://api.indexnow.org/IndexNow', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json; charset=utf-8' },
+      body: JSON.stringify({ host, key: KEY, keyLocation, urlList }),
+    });
+    if (submit.status === 200 || submit.status === 202) {
+      accepted += urlList.length;
+    } else {
+      warn(`batch ${i / BATCH + 1} rejected HTTP ${submit.status}: ${(await submit.text().catch(() => '')).slice(0, 200)}`);
+    }
+  }
+  log(`submitted ${accepted}/${urls.length} urls to ${host}`);
 } catch (err) {
   warn('unexpected error, skipped:', err?.message || err);
 }

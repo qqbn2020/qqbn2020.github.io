@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 良药苦口
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-291084-2027-01-05@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[剧] 良药苦口 S02E11 第 11 集
+DESCRIPTION:FOX｜一位才华横溢的外科医生离开波士顿，来到
+ 那个他童年时曾度过许多夏天的小镇，成为那里的医生
+ 。尽管他具备高超的医术，但他粗鲁的举止却让当地人
+ 对他产生了反感；与此同时，他还在与自己内心深处的
+ 恐惧作斗争，同时在建立人际关系方面也面临着种种困
+ 难。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-291084-2027-01-12@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:[剧] 良药苦口 S02E12
+DESCRIPTION:FOX｜一位才华横溢的外科医生离开波士顿，来到
+ 那个他童年时曾度过许多夏天的小镇，成为那里的医生
+ 。尽管他具备高超的医术，但他粗鲁的举止却让当地人
+ 对他产生了反感；与此同时，他还在与自己内心深处的
+ 恐惧作斗争，同时在建立人际关系方面也面临着种种困
+ 难。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-291084-2027-01-26@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:[剧] 良药苦口 S02E13
+DESCRIPTION:FOX｜一位才华横溢的外科医生离开波士顿，来到
+ 那个他童年时曾度过许多夏天的小镇，成为那里的医生
+ 。尽管他具备高超的医术，但他粗鲁的举止却让当地人
+ 对他产生了反感；与此同时，他还在与自己内心深处的
+ 恐惧作斗争，同时在建立人际关系方面也面临着种种困
+ 难。
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

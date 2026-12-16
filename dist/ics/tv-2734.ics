@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 法律与秩序：特殊受害者
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-2734-2027-01-07@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:[剧] 法律与秩序：特殊受害者 S28E08 第 8 集
+DESCRIPTION:NBC｜被残忍杀害的年轻女子、被虐的婴儿、被近
+ 亲性侵害的女童、家暴阴影下手足无措的妇女、失调扭
+ 曲的家庭关系、很想用心但每每力有未迨的父母、杵在
+ 社会家庭人际边缘人性的灰色地带。SVU每回总是触动那
+ 块让人无从防备的柔软地带，可爱的孩童，无辜的弱势
+ 个体（受性侵害者、同性恋、精神病患），每个人都多
+ 少有些经验感触的亲子、家庭关系。不见得得是多复杂
+ 的剧情，像今天，忙于工作单亲母亲剧烈摇晃死自己的
+ 一岁多幼女(Shake Syndrome)，幼小无辜的女孩在母亲一时的
+ 暴怒下被辗压击碎，但另一方面你多了解那种拉扯在工
+ 作亲子关系中的心力交瘁，可爱时像天使哭闹起来却像
+ 恶魔一样让你抓狂的孩子，要怎么以审判指控那、为了
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2734-2027-01-14@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:[剧] 法律与秩序：特殊受害者 S28E09 第 9 集
+DESCRIPTION:NBC｜被残忍杀害的年轻女子、被虐的婴儿、被近
+ 亲性侵害的女童、家暴阴影下手足无措的妇女、失调扭
+ 曲的家庭关系、很想用心但每每力有未迨的父母、杵在
+ 社会家庭人际边缘人性的灰色地带。SVU每回总是触动那
+ 块让人无从防备的柔软地带，可爱的孩童，无辜的弱势
+ 个体（受性侵害者、同性恋、精神病患），每个人都多
+ 少有些经验感触的亲子、家庭关系。不见得得是多复杂
+ 的剧情，像今天，忙于工作单亲母亲剧烈摇晃死自己的
+ 一岁多幼女(Shake Syndrome)，幼小无辜的女孩在母亲一时的
+ 暴怒下被辗压击碎，但另一方面你多了解那种拉扯在工
+ 作亲子关系中的心力交瘁，可爱时像天使哭闹起来却像
+ 恶魔一样让你抓狂的孩子，要怎么以审判指控那、为了
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2734-2027-01-21@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:[剧] 法律与秩序：特殊受害者 S28E10 第 10 集
+DESCRIPTION:NBC｜被残忍杀害的年轻女子、被虐的婴儿、被近
+ 亲性侵害的女童、家暴阴影下手足无措的妇女、失调扭
+ 曲的家庭关系、很想用心但每每力有未迨的父母、杵在
+ 社会家庭人际边缘人性的灰色地带。SVU每回总是触动那
+ 块让人无从防备的柔软地带，可爱的孩童，无辜的弱势
+ 个体（受性侵害者、同性恋、精神病患），每个人都多
+ 少有些经验感触的亲子、家庭关系。不见得得是多复杂
+ 的剧情，像今天，忙于工作单亲母亲剧烈摇晃死自己的
+ 一岁多幼女(Shake Syndrome)，幼小无辜的女孩在母亲一时的
+ 暴怒下被辗压击碎，但另一方面你多了解那种拉扯在工
+ 作亲子关系中的心力交瘁，可爱时像天使哭闹起来却像
+ 恶魔一样让你抓狂的孩子，要怎么以审判指控那、为了
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Unaccustomed Earth
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-289729-2026-12-17@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:[剧] Unaccustomed Earth S01E01 第 1 集
+DESCRIPTION:Netflix｜When a health crisis forces a devoted mother and her 
+ family to return to the US\, she confronts buried desires that upend her I
+ ndian American community.
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

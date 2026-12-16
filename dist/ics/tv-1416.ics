@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 实习医生格蕾
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-1416-2027-01-07@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:[剧] 实习医生格蕾 S23E07 第 7 集
+DESCRIPTION:ABC｜西雅图格雷斯医院迎来新一批实习生，梅雷
+ 迪斯·格雷、克里斯蒂娜·杨、伊泽贝尔·斯蒂文、乔治·
+ 梅利 、亚里克斯·卡莱，五个医学院好友同期毕业，需
+ 要以良好表现争夺住院医师正式席位。进入医院伊始，
+ 梅雷迪斯崩溃地发现前晚在酒吧和她发生一夜情的男人
+ ，竟然是神经外科医生德立克·舍伯，两人纠葛就此开始
+ ；克里斯蒂娜吸引了胸外科医师普雷斯顿·伯克的注意，
+ 因为他们同样高傲和野心勃勃；乔治悄悄爱着梅雷迪斯
+ ；美丽的伊泽贝尔第一时间掀起流言，一年的实习期注
+ 定充满高密度的压力竞争与荷尔蒙……
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-1416-2027-01-14@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:[剧] 实习医生格蕾 S23E08 Take a Chance on Me
+DESCRIPTION:ABC｜西雅图格雷斯医院迎来新一批实习生，梅雷
+ 迪斯·格雷、克里斯蒂娜·杨、伊泽贝尔·斯蒂文、乔治·
+ 梅利 、亚里克斯·卡莱，五个医学院好友同期毕业，需
+ 要以良好表现争夺住院医师正式席位。进入医院伊始，
+ 梅雷迪斯崩溃地发现前晚在酒吧和她发生一夜情的男人
+ ，竟然是神经外科医生德立克·舍伯，两人纠葛就此开始
+ ；克里斯蒂娜吸引了胸外科医师普雷斯顿·伯克的注意，
+ 因为他们同样高傲和野心勃勃；乔治悄悄爱着梅雷迪斯
+ ；美丽的伊泽贝尔第一时间掀起流言，一年的实习期注
+ 定充满高密度的压力竞争与荷尔蒙……
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-1416-2027-01-21@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:[剧] 实习医生格蕾 S23E09 I'll Be Your Mirror
+DESCRIPTION:ABC｜西雅图格雷斯医院迎来新一批实习生，梅雷
+ 迪斯·格雷、克里斯蒂娜·杨、伊泽贝尔·斯蒂文、乔治·
+ 梅利 、亚里克斯·卡莱，五个医学院好友同期毕业，需
+ 要以良好表现争夺住院医师正式席位。进入医院伊始，
+ 梅雷迪斯崩溃地发现前晚在酒吧和她发生一夜情的男人
+ ，竟然是神经外科医生德立克·舍伯，两人纠葛就此开始
+ ；克里斯蒂娜吸引了胸外科医师普雷斯顿·伯克的注意，
+ 因为他们同样高傲和野心勃勃；乔治悄悄爱着梅雷迪斯
+ ；美丽的伊泽贝尔第一时间掀起流言，一年的实习期注
+ 定充满高密度的压力竞争与荷尔蒙……
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

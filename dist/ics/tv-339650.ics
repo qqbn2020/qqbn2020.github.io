@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · The Day
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-339650-2026-12-31@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[剧] The Day S01E01–E04 本日上线 4 集
+DESCRIPTION:Paramount+｜Police stumble upon a bank robbery mid-heist\, and
+  the criminals barricade themselves inside. A hostage negotiator battles t
+ ime and mounting pressure to save the hostages during a tense siege.
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-339650-2027-01-07@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:[剧] The Day S01E05–E08 本日上线 4 集
+DESCRIPTION:Paramount+｜Police stumble upon a bank robbery mid-heist\, and
+  the criminals barricade themselves inside. A hostage negotiator battles t
+ ime and mounting pressure to save the hostages during a tense siege.
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

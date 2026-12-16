@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 哈利·波特：烘焙巫师
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-254514-2026-12-16@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:[剧] 哈利·波特：烘焙巫师 S03E07 第 7 集
+DESCRIPTION:Food Network｜比赛以超长篇章拉开序幕，九支糕点
+ 师和蛋糕艺术家团队的任务是制作大量令人着迷的可食
+ 用展品，这些展品的灵感来自哈利波特传奇中的瞬间和
+ 主题。每周，烹饪艺术家们都会设计出令人瞠目结舌的
+ 作品，不仅能挑逗味蕾，还能提供令人惊喜和迷人的视
+ 觉元素。哈利波特的粉丝们会认出许多熟悉的标志性地
+ 方，因为该系列是在华纳兄弟利维斯登工作室拍摄的，
+ 包括在华纳兄弟伦敦工作室之旅——哈利波特的制作过
+ 程中，以及哈利波特的旅程在屏幕上栩栩如生的一些原
+ 始场景中。参赛者将有前所未有的机会在 9¾ 站台、大厅
+ 、古灵阁巫师银行、对角巷、禁林等著名地点展示他们
+ 的作品。
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

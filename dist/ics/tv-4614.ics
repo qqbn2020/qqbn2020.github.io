@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 海军罪案调查处
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-4614-2027-01-12@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:[剧] 海军罪案调查处 S24E09 第 9 集
+DESCRIPTION:CBS｜NCIS（海军犯罪调查机构）是一部关于一支
+ 特工小组的动作剧集，这支小组隶属五角大楼的特别部
+ 门，肩负着调查任何有一丝证据证明与海军及海军陆战
+ 队人员有关的犯罪，且不论其级别或职位的高低。领导
+ 这支小组并独立于海军指挥系统的是NCIS特工Leroy Jethro Gib
+ bs，这名经验丰富的调查员与审问员是个机智、强硬并且
+ 为了完成任务愿意打破常规的人。直接受Gibbs领导的是Ant
+ hony DiNozzo特工，作为一名前重案组探员，其出色的本能
+ 来自于大量的调查经验。之后加入他们俩的是Kate Todd，
+ 一个美丽而又坚强的前特勤处特工，曾与Gibbs短兵相接。
+ 还有从事技术分析工作的Abby Sci
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-4614-2027-01-19@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:[剧] 海军罪案调查处 S24E10 第 10 集
+DESCRIPTION:CBS｜NCIS（海军犯罪调查机构）是一部关于一支
+ 特工小组的动作剧集，这支小组隶属五角大楼的特别部
+ 门，肩负着调查任何有一丝证据证明与海军及海军陆战
+ 队人员有关的犯罪，且不论其级别或职位的高低。领导
+ 这支小组并独立于海军指挥系统的是NCIS特工Leroy Jethro Gib
+ bs，这名经验丰富的调查员与审问员是个机智、强硬并且
+ 为了完成任务愿意打破常规的人。直接受Gibbs领导的是Ant
+ hony DiNozzo特工，作为一名前重案组探员，其出色的本能
+ 来自于大量的调查经验。之后加入他们俩的是Kate Todd，
+ 一个美丽而又坚强的前特勤处特工，曾与Gibbs短兵相接。
+ 还有从事技术分析工作的Abby Sci
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-4614-2027-01-26@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:[剧] 海军罪案调查处 S24E11 Phantom Pain
+DESCRIPTION:CBS｜NCIS（海军犯罪调查机构）是一部关于一支
+ 特工小组的动作剧集，这支小组隶属五角大楼的特别部
+ 门，肩负着调查任何有一丝证据证明与海军及海军陆战
+ 队人员有关的犯罪，且不论其级别或职位的高低。领导
+ 这支小组并独立于海军指挥系统的是NCIS特工Leroy Jethro Gib
+ bs，这名经验丰富的调查员与审问员是个机智、强硬并且
+ 为了完成任务愿意打破常规的人。直接受Gibbs领导的是Ant
+ hony DiNozzo特工，作为一名前重案组探员，其出色的本能
+ 来自于大量的调查经验。之后加入他们俩的是Kate Todd，
+ 一个美丽而又坚强的前特勤处特工，曾与Gibbs短兵相接。
+ 还有从事技术分析工作的Abby Sci
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

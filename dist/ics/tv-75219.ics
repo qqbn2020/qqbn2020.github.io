@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 紧急呼救
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-75219-2027-01-07@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:[剧] 紧急呼救 S10E07 第 7 集
+DESCRIPTION:ABC｜这部剧讲述了包括警察、消防员和调遣员在
+ 内的急救人员的高压经历，他们遇到的最可怕、令人震
+ 惊和惊心动魄的情境。这些急救人员必须努力在拯救最
+ 脆弱的人与解决他们自己生活中的问题之间取得平衡。
+ 该节目取材于生活中急救人员经常面临的难以预料的、
+ 令人紧张却又振奋人心的现实事件。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-75219-2027-01-14@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:[剧] 紧急呼救 S10E08 第 8 集
+DESCRIPTION:ABC｜这部剧讲述了包括警察、消防员和调遣员在
+ 内的急救人员的高压经历，他们遇到的最可怕、令人震
+ 惊和惊心动魄的情境。这些急救人员必须努力在拯救最
+ 脆弱的人与解决他们自己生活中的问题之间取得平衡。
+ 该节目取材于生活中急救人员经常面临的难以预料的、
+ 令人紧张却又振奋人心的现实事件。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-75219-2027-01-21@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:[剧] 紧急呼救 S10E09 Happy Accidents
+DESCRIPTION:ABC｜这部剧讲述了包括警察、消防员和调遣员在
+ 内的急救人员的高压经历，他们遇到的最可怕、令人震
+ 惊和惊心动魄的情境。这些急救人员必须努力在拯救最
+ 脆弱的人与解决他们自己生活中的问题之间取得平衡。
+ 该节目取材于生活中急救人员经常面临的难以预料的、
+ 令人紧张却又振奋人心的现实事件。
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

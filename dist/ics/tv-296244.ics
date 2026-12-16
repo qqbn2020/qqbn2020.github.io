@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Frisco King
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-296244-2026-12-18@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[剧] Frisco King S01E01–E02 本日上线 2 集
+DESCRIPTION:Paramount+｜New Orleans gangster Russell Lee Washington Jr. la
+ nds in Frisco\, Texas\, where he transforms small hustles into big busines
+ s\, with the help of an ambitious protégé\, a loyal driver\, and a growi
+ ng network of eccentric partners.
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-296244-2026-12-25@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:[剧] Frisco King S01E03 第 3 集
+DESCRIPTION:Paramount+｜New Orleans gangster Russell Lee Washington Jr. la
+ nds in Frisco\, Texas\, where he transforms small hustles into big busines
+ s\, with the help of an ambitious protégé\, a loyal driver\, and a growi
+ ng network of eccentric partners.
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-296244-2027-01-01@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[剧] Frisco King S01E04 第 4 集
+DESCRIPTION:Paramount+｜New Orleans gangster Russell Lee Washington Jr. la
+ nds in Frisco\, Texas\, where he transforms small hustles into big busines
+ s\, with the help of an ambitious protégé\, a loyal driver\, and a growi
+ ng network of eccentric partners.
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-296244-2027-01-08@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:[剧] Frisco King S01E05 第 5 集
+DESCRIPTION:Paramount+｜New Orleans gangster Russell Lee Washington Jr. la
+ nds in Frisco\, Texas\, where he transforms small hustles into big busines
+ s\, with the help of an ambitious protégé\, a loyal driver\, and a growi
+ ng network of eccentric partners.
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-296244-2027-01-15@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[剧] Frisco King S01E06 第 6 集
+DESCRIPTION:Paramount+｜New Orleans gangster Russell Lee Washington Jr. la
+ nds in Frisco\, Texas\, where he transforms small hustles into big busines
+ s\, with the help of an ambitious protégé\, a loyal driver\, and a growi
+ ng network of eccentric partners.
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-296244-2027-01-22@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:[剧] Frisco King S01E07 第 7 集
+DESCRIPTION:Paramount+｜New Orleans gangster Russell Lee Washington Jr. la
+ nds in Frisco\, Texas\, where he transforms small hustles into big busines
+ s\, with the help of an ambitious protégé\, a loyal driver\, and a growi
+ ng network of eccentric partners.
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

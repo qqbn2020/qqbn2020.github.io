@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Small Town Trouble: Texas
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-332205-2026-12-16@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:[剧] Small Town Trouble: Texas S01E05 第 5 集
+DESCRIPTION:Bravo｜Set in Boerne\, Texas\, the series follows a charming y
+ et unconventional group of mothers and social insiders and their husbands 
+ as conservative small-town values collide with forbidden attraction\, mess
+ y friendships\, and shocking secrets. Here\, perception is everything\, te
+ mptation is everywhere\,
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-332205-2026-12-23@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:[剧] Small Town Trouble: Texas S01E06 第 6 集
+DESCRIPTION:Bravo｜Set in Boerne\, Texas\, the series follows a charming y
+ et unconventional group of mothers and social insiders and their husbands 
+ as conservative small-town values collide with forbidden attraction\, mess
+ y friendships\, and shocking secrets. Here\, perception is everything\, te
+ mptation is everywhere\,
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-332205-2026-12-30@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:[剧] Small Town Trouble: Texas S01E07 第 7 集
+DESCRIPTION:Bravo｜Set in Boerne\, Texas\, the series follows a charming y
+ et unconventional group of mothers and social insiders and their husbands 
+ as conservative small-town values collide with forbidden attraction\, mess
+ y friendships\, and shocking secrets. Here\, perception is everything\, te
+ mptation is everywhere\,
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

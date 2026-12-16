@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 地狱厨房
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-2370-2026-12-17@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:[剧] 地狱厨房 S25E12 第 12 集
+DESCRIPTION:FOX｜《地狱厨房》（Hell's Kitchen）是美国一个烹
+ 饪实境秀的电视节目（以英国独立电视台的同名节目为
+ 蓝本），主持人为戈登·拉姆齐于美国的福斯广播公司播
+ 出，在台湾由Star World和FOX娱乐台代理播出。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2370-2027-01-14@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:[剧] 地狱厨房 S25E13 第 13 集
+DESCRIPTION:FOX｜《地狱厨房》（Hell's Kitchen）是美国一个烹
+ 饪实境秀的电视节目（以英国独立电视台的同名节目为
+ 蓝本），主持人为戈登·拉姆齐于美国的福斯广播公司播
+ 出，在台湾由Star World和FOX娱乐台代理播出。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2370-2027-01-21@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:[剧] 地狱厨房 S25E14 第 14 集
+DESCRIPTION:FOX｜《地狱厨房》（Hell's Kitchen）是美国一个烹
+ 饪实境秀的电视节目（以英国独立电视台的同名节目为
+ 蓝本），主持人为戈登·拉姆齐于美国的福斯广播公司播
+ 出，在台湾由Star World和FOX娱乐台代理播出。
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

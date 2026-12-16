@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Extracted
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-278639-2027-01-08@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:[剧] Extracted S03E01 第 1 集
+DESCRIPTION:FOX｜12 untrained competitors attempt to survive extremely gru
+ eling conditions\, perilous terrain\, and the threat of fearsome predators
+  in the unforgiving Canadian wilderness. Meanwhile\, some miles away\, the
+ ir family members are locked down at a secluded headquarters watching them
+  navigate their dange
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-278639-2027-01-15@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[剧] Extracted S03E02 第 2 集
+DESCRIPTION:FOX｜12 untrained competitors attempt to survive extremely gru
+ eling conditions\, perilous terrain\, and the threat of fearsome predators
+  in the unforgiving Canadian wilderness. Meanwhile\, some miles away\, the
+ ir family members are locked down at a secluded headquarters watching them
+  navigate their dange
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-278639-2027-01-21@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:[剧] Extracted S03E03
+DESCRIPTION:FOX｜12 untrained competitors attempt to survive extremely gru
+ eling conditions\, perilous terrain\, and the threat of fearsome predators
+  in the unforgiving Canadian wilderness. Meanwhile\, some miles away\, the
+ ir family members are locked down at a secluded headquarters watching them
+  navigate their dange
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Court Cam
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-96152-2027-01-05@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[剧] Court Cam S10E01–E02 本日上线 2 集
+DESCRIPTION:A&E｜An in-depth examination of some of the most stunning and 
+ emotional courtroom moments caught on camera\, from frightening outbursts 
+ to furious judges.
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-96152-2027-01-12@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:[剧] Court Cam S10E03–E04 本日上线 2 集
+DESCRIPTION:A&E｜An in-depth examination of some of the most stunning and 
+ emotional courtroom moments caught on camera\, from frightening outbursts 
+ to furious judges.
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-96152-2027-01-19@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:[剧] Court Cam S10E05–E06 本日上线 2 集
+DESCRIPTION:A&E｜An in-depth examination of some of the most stunning and 
+ emotional courtroom moments caught on camera\, from frightening outbursts 
+ to furious judges.
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-96152-2027-01-26@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:[剧] Court Cam S10E07–E08 本日上线 2 集
+DESCRIPTION:A&E｜An in-depth examination of some of the most stunning and 
+ emotional courtroom moments caught on camera\, from frightening outbursts 
+ to furious judges.
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

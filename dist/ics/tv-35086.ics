@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Alaska State Troopers
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-35086-2026-12-16@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:[剧] Alaska State Troopers S10E07 第 7 集
+DESCRIPTION:National Geographic｜They are the first line of defense on the
+  last frontier\, the roughly 400 state troopers who patrol the rugged and 
+ unforgiving terrain of America’s largest state — Alaska. One of the to
+ ughest law enforcement agencies in the nation\, these officers often trave
+ l hundreds of miles in 
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-35086-2026-12-23@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:[剧] Alaska State Troopers S09E08 Memorial Day Mayhem
+DESCRIPTION:National Geographic｜They are the first line of defense on the
+  last frontier\, the roughly 400 state troopers who patrol the rugged and 
+ unforgiving terrain of America’s largest state — Alaska. One of the to
+ ughest law enforcement agencies in the nation\, these officers often trave
+ l hundreds of miles in 
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-35086-2027-01-06@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:[剧] Alaska State Troopers S09E09 Wild Justice
+DESCRIPTION:National Geographic｜They are the first line of defense on the
+  last frontier\, the roughly 400 state troopers who patrol the rugged and 
+ unforgiving terrain of America’s largest state — Alaska. One of the to
+ ughest law enforcement agencies in the nation\, these officers often trave
+ l hundreds of miles in 
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-35086-2027-01-13@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:[剧] Alaska State Troopers S09E10 The Longest Day
+DESCRIPTION:National Geographic｜They are the first line of defense on the
+  last frontier\, the roughly 400 state troopers who patrol the rugged and 
+ unforgiving terrain of America’s largest state — Alaska. One of the to
+ ughest law enforcement agencies in the nation\, these officers often trave
+ l hundreds of miles in 
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-35086-2027-01-20@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:[剧] Alaska State Troopers S09E11 In Full Pursuit
+DESCRIPTION:National Geographic｜They are the first line of defense on the
+  last frontier\, the roughly 400 state troopers who patrol the rugged and 
+ unforgiving terrain of America’s largest state — Alaska. One of the to
+ ughest law enforcement agencies in the nation\, these officers often trave
+ l hundreds of miles in 
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-35086-2027-01-27@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:[剧] Alaska State Troopers S09E12 Disputes & Disorder
+DESCRIPTION:National Geographic｜They are the first line of defense on the
+  last frontier\, the roughly 400 state troopers who patrol the rugged and 
+ unforgiving terrain of America’s largest state — Alaska. One of the to
+ ughest law enforcement agencies in the nation\, these officers often trave
+ l hundreds of miles in 
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

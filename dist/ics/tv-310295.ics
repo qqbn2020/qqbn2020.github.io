@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Poser
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-310295-2027-01-07@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:[剧] Poser S01E01–E08 本日上线 8 集
+DESCRIPTION:Netflix｜Ex-best friends reunite during their senior year of h
+ igh school. But their unresolved past sparks a psychological game of betra
+ yal and heartbreak.
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

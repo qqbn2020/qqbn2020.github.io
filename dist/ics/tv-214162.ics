@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 动物管制官
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-214162-2026-12-13@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:[剧] 动物管制官 S05E10 第 10 集
+DESCRIPTION:FOX｜《废柴联盟》男主Joel McHale将领衔FOX这部半
+ 小时工作地点单镜头喜剧。\n\n本剧由《穆迪一家》主创B
+ ob Fisher与Rob Greenberg，《全民追女王》编剧Dan Sterling共同
+ 打造。\n\n顾名思义，本剧将围绕着一群负责动物管制官
+ 的日常工作和生活展开，所有人都在复杂的工作中认清
+ 了一个事实：动物是简单的，而人不是。\n\nJoel将在剧中
+ 饰演“Frank”，一个固执、古怪的动物管制官，他或许没
+ 有上过大学，但仍然是房间里最博学的人。作为一名曾
+ 经的警员，Frank当时试图揭露自己部门的腐败事件缺最终
+ 导致他被解雇。这或许可以解释为什么他如此愤世嫉俗
+ 和脾气暴躁。在理解动物的方面
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-214162-2026-12-20@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:[剧] 动物管制官 S05E11 第 11 集
+DESCRIPTION:FOX｜《废柴联盟》男主Joel McHale将领衔FOX这部半
+ 小时工作地点单镜头喜剧。\n\n本剧由《穆迪一家》主创B
+ ob Fisher与Rob Greenberg，《全民追女王》编剧Dan Sterling共同
+ 打造。\n\n顾名思义，本剧将围绕着一群负责动物管制官
+ 的日常工作和生活展开，所有人都在复杂的工作中认清
+ 了一个事实：动物是简单的，而人不是。\n\nJoel将在剧中
+ 饰演“Frank”，一个固执、古怪的动物管制官，他或许没
+ 有上过大学，但仍然是房间里最博学的人。作为一名曾
+ 经的警员，Frank当时试图揭露自己部门的腐败事件缺最终
+ 导致他被解雇。这或许可以解释为什么他如此愤世嫉俗
+ 和脾气暴躁。在理解动物的方面
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-214162-2026-12-27@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:[剧] 动物管制官 S05E12 第 12 集
+DESCRIPTION:FOX｜《废柴联盟》男主Joel McHale将领衔FOX这部半
+ 小时工作地点单镜头喜剧。\n\n本剧由《穆迪一家》主创B
+ ob Fisher与Rob Greenberg，《全民追女王》编剧Dan Sterling共同
+ 打造。\n\n顾名思义，本剧将围绕着一群负责动物管制官
+ 的日常工作和生活展开，所有人都在复杂的工作中认清
+ 了一个事实：动物是简单的，而人不是。\n\nJoel将在剧中
+ 饰演“Frank”，一个固执、古怪的动物管制官，他或许没
+ 有上过大学，但仍然是房间里最博学的人。作为一名曾
+ 经的警员，Frank当时试图揭露自己部门的腐败事件缺最终
+ 导致他被解雇。这或许可以解释为什么他如此愤世嫉俗
+ 和脾气暴躁。在理解动物的方面
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

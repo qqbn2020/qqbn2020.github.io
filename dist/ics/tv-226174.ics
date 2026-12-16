@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 老练律师
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-226174-2027-01-21@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:[剧] 老练律师 S03E01 第 1 集
+DESCRIPTION:CBS｜在年轻时取得成功后，由奥斯卡和艾美奖得
+ 主凯西·贝茨饰演的才华横溢的七旬老人玛德琳·马特洛
+ 克重新加入了一家享有盛誉的律师事务所的工作队伍，
+ 在那里她利用她低调的举止和狡猾的策略赢得了案件并
+ 从内部揭露了腐败。灵感来自同名经典电视连续剧。
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

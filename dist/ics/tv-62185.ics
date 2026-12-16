@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Southern Charm
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-62185-2026-12-17@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:[剧] Southern Charm S12E06 第 6 集
+DESCRIPTION:Bravo｜Go behind the walls of Charleston\, South Carolina's mo
+ st aristocratic families and discover a world of exclusivity\, money and s
+ candal that goes back generations. The fast-paced\, drama-filled docu-seri
+ es follows Charleston singles struggling with the constraints of this tigh
+ t-knit\, posh society
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-62185-2026-12-24@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:[剧] Southern Charm S12E07
+DESCRIPTION:Bravo｜Go behind the walls of Charleston\, South Carolina's mo
+ st aristocratic families and discover a world of exclusivity\, money and s
+ candal that goes back generations. The fast-paced\, drama-filled docu-seri
+ es follows Charleston singles struggling with the constraints of this tigh
+ t-knit\, posh society
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-62185-2026-12-31@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[剧] Southern Charm S12E08
+DESCRIPTION:Bravo｜Go behind the walls of Charleston\, South Carolina's mo
+ st aristocratic families and discover a world of exclusivity\, money and s
+ candal that goes back generations. The fast-paced\, drama-filled docu-seri
+ es follows Charleston singles struggling with the constraints of this tigh
+ t-knit\, posh society
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-62185-2027-01-07@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:[剧] Southern Charm S12E09
+DESCRIPTION:Bravo｜Go behind the walls of Charleston\, South Carolina's mo
+ st aristocratic families and discover a world of exclusivity\, money and s
+ candal that goes back generations. The fast-paced\, drama-filled docu-seri
+ es follows Charleston singles struggling with the constraints of this tigh
+ t-knit\, posh society
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · ted: the animated series
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-291074-2026-12-17@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:[剧] ted: the animated series S01E01–E08 本日上线 8 集
+DESCRIPTION:Peacock｜Now with families of their own\, lovable stoners John
+  and Ted continue enabling each other's bad ideas about marriage\, parenti
+ ng and adulthood.
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

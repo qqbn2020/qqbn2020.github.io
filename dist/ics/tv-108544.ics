@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Tyler Perry's Assisted Living
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-108544-2026-12-15@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[剧] Tyler Perry's Assisted Living S07E15 第 15 集
+DESCRIPTION:BET｜After losing his job\, Jeremy\, a patriarch of a young fa
+ mily with teenage children\, decides to move to the backwoods of Georgia t
+ o help his crazy grandfather. Grandpa Vinny has foolishly purchased a terr
+ ibly run-down home for the elderly and he is in way over his head\, but co
+ medy ensues as Mr. Br
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-108544-2026-12-22@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:[剧] Tyler Perry's Assisted Living S07E16 第 16 集
+DESCRIPTION:BET｜After losing his job\, Jeremy\, a patriarch of a young fa
+ mily with teenage children\, decides to move to the backwoods of Georgia t
+ o help his crazy grandfather. Grandpa Vinny has foolishly purchased a terr
+ ibly run-down home for the elderly and he is in way over his head\, but co
+ medy ensues as Mr. Br
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

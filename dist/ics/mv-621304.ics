@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 骨肉之子
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:mv-621304@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[电影] 骨肉之子
+DESCRIPTION:院线｜　　在奥里莎的史诗奇幻世界中，一名年
+ 轻女子踏上一场冒险旅程，为了重新获得她的族人被暴
+ 力剥夺的魔法。她和她的兄弟和国王的女儿与儿子结为
+ 盟友，反抗国王的残暴统治。 影片改编自托米·阿德耶
+ 米的同名小说。
+CATEGORIES:电影
+END:VEVENT
+END:VCALENDAR

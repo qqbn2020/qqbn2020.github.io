@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Finding Your Roots
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-43221-2027-01-12@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:[剧] Finding Your Roots S13E01 第 1 集
+DESCRIPTION:PBS｜Noted Harvard scholar Henry Louis Gates\, Jr.  has been h
+ elping people discover long-lost relatives hidden for generations within t
+ he branches of their family trees.  Professor Gates utilizes a team of gen
+ ealogists to reconstruct the paper trail left behind by our ancestors and 
+ the world’s leadin
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 阿拉斯加大淘金
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-34634-2026-12-18@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[剧] 阿拉斯加大淘金 S17E12 第 12 集
+DESCRIPTION:Discovery｜每当世道艰辛时，强者总会开辟新天地
+ 。在俄勒冈，六位遭经济不景气重创的有志之士变身为
+ 新手矿工。他们拼上全部身家北上阿拉斯加开采金矿，
+ 希望能赚到大钱、帮自己摆脱财务危机。尽管豪猪溪危
+ 险重重，但现实逼迫他们必须用最短的时间淘到黄金。
+ 他们开始重建废墟，但灰熊对这些新邻居不太友善，给
+ 他们来了个下马威。淘金队争分夺秒地安装完采矿设备
+ ，开始筛沙淘金。但从俄勒冈搬来的家人却质疑他们为
+ 何迟迟找不到黄金。
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

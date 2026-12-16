@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 异能研究所
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-253372-2026-12-13@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:[剧] 异能研究所 S02E06 第 6 集
+DESCRIPTION:MGM+｜《迷失》导演杰克·本德与《大小谎言》)
+ 编剧大卫·E·凯利将把史蒂芬·金最新小说《研究院》打
+ 造为限定剧。本剧将由本德执导，凯利执笔剧本，据悉
+ 小说被描述为“自《小丑回魂》问世以来，有关孩子战
+ 胜邪恶的最令人揪心的故事”。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-253372-2026-12-20@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:[剧] 异能研究所 S02E07–E08 本日上线 2 集
+DESCRIPTION:MGM+｜《迷失》导演杰克·本德与《大小谎言》)
+ 编剧大卫·E·凯利将把史蒂芬·金最新小说《研究院》打
+ 造为限定剧。本剧将由本德执导，凯利执笔剧本，据悉
+ 小说被描述为“自《小丑回魂》问世以来，有关孩子战
+ 胜邪恶的最令人揪心的故事”。
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

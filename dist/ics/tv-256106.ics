@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Homestead: The Series
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-256106-2026-12-15@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[剧] Homestead: The Series S02E08 第 8 集
+DESCRIPTION:Angel｜After a nuclear bomb detonates off the coast of Los Ang
+ eles\, a once-pampered nation devolves into brutal chaos. Picking up where
+  the film ends\, the Homestead series follows the survivors within the Hom
+ estead as they clash against one another and the violent world outside.
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

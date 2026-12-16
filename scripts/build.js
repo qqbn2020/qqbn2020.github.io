@@ -21,7 +21,9 @@ const ASSET_VER = (() => {
 const SITE_URL = (process.env.SITE_URL || '').replace(/\/$/, '');
 const TZ = CONFIG.timezone || 'Asia/Shanghai';
 const TODAY = RAW.window?.today || isoDateInTZ(TZ);
-const DIST = path.resolve('dist');
+// Demo builds go to a throwaway directory so they never pollute the git-tracked
+// dist/ archive. Real builds write to dist/ incrementally (old pages are kept).
+const DIST = path.resolve(RAW.demo ? 'dist-demo' : 'dist');
 
 const WEEK_CN = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
 const MONTH_CN = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十', '十一', '十二'];
@@ -869,7 +871,12 @@ ${items}
 
 function buildSitemap() {
   const base = SITE_URL || '';
+  // Only current-window pages go into the sitemap. Historical pages keep their
+  // files in dist/ (so old URLs still resolve) but are intentionally left out
+  // of the index: they are past their useful life for search engines, and this
+  // keeps the sitemap bounded at a few hundred URLs instead of growing forever.
   const urls = pagesIndex
+    .filter(({ url }) => url !== '404.html')
     .sort((a, b) => a.url.localeCompare(b.url))
     .map(({ url, lastmod, priority }) => `  <url><loc>${base}/${url}</loc><lastmod>${lastmod}</lastmod><priority>${priority}</priority></url>`)
     .join('\n');
@@ -878,6 +885,38 @@ function buildSitemap() {
 
   fs.writeFileSync(path.join(DIST, 'robots.txt'),
     `User-agent: *\nAllow: /\n${base ? `Sitemap: ${base}/sitemap.xml\n` : ''}`);
+}
+
+// IndexNow should only ping pages whose content actually changed this run.
+// Snapshot the old HTML before any write, then diff after the build.
+const previousHashes = new Map();
+function snapshotExistingPages() {
+  if (!fs.existsSync(DIST)) return;
+  const walk = (dir) => {
+    for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+      const p = path.join(dir, ent.name);
+      if (ent.isDirectory()) { if (ent.name !== 'data') walk(p); continue; }
+      if (ent.name !== 'index.html') continue;
+      const rel = path.relative(DIST, p).replace(/\\/g, '/');
+      const url = rel === 'index.html' ? 'index.html' : rel.replace(/index\.html$/, '');
+      previousHashes.set(url, crypto.createHash('sha1').update(fs.readFileSync(p)).digest('hex'));
+    }
+  };
+  walk(DIST);
+}
+
+function buildChangedList() {
+  const changed = [];
+  for (const { url } of pagesIndex) {
+    const rel = url === 'index.html' ? 'index.html' : `${url}index.html`;
+    const file = path.join(DIST, rel);
+    const hash = fs.existsSync(file)
+      ? crypto.createHash('sha1').update(fs.readFileSync(file)).digest('hex') : '';
+    if (previousHashes.get(url) !== hash) changed.push(url);
+  }
+  fs.mkdirSync(path.join(DIST, 'data'), { recursive: true });
+  fs.writeFileSync(path.join(DIST, 'data', 'changed.txt'), changed.join('\n') + '\n');
+  return changed.length;
 }
 
 /* ------------------------------------------------------------------ */
@@ -939,8 +978,11 @@ a:hover{border-color:#888780}
 /* ------------------------------------------------------------------ */
 /* main                                                                */
 /* ------------------------------------------------------------------ */
-fs.rmSync(DIST, { recursive: true, force: true });
+// Incremental build: dist/ is git-tracked and retained across runs. Pages are
+// written on top of what is already there, so a URL keeps resolving after its
+// source data rolls out of the fetch window. Nothing is ever deleted here.
 fs.mkdirSync(DIST, { recursive: true });
+snapshotExistingPages();
 
 copyAssets();
 await mirrorPosters();
@@ -980,5 +1022,7 @@ if (fs.existsSync(VERIFY_DIR)) {
 
 fs.writeFileSync(path.join(DIST, '.nojekyll'), '');
 
-console.log(`built ${entries.length} entries · ${titles.size} titles · ${months.length} months · ${pagesIndex.length} pages → dist/`);
+const changedCount = buildChangedList();
+
+console.log(`built ${entries.length} entries · ${titles.size} titles · ${months.length} months · ${pagesIndex.length} pages · ${changedCount} changed → ${path.basename(DIST)}/`);
 if (RAW.demo) console.log('NOTE: demo data in use — real data comes from the GitHub Actions run.');

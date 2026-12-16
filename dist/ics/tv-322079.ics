@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · The Rookie North
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-322079-2027-01-06@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:[剧] The Rookie North S01E01 第 1 集
+DESCRIPTION:ABC｜After a violent home invasion ignites a dormant purpose\,
+  Alex Holland battles a lifetime of failed commitments by joining the Pier
+ ce County Police Department as a rookie. Policing from the urban coast to 
+ the rural forest where backup isn't just five minutes away\, Alex must pro
+ ve to his skeptical
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-322079-2027-01-13@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:[剧] The Rookie North S01E02
+DESCRIPTION:ABC｜After a violent home invasion ignites a dormant purpose\,
+  Alex Holland battles a lifetime of failed commitments by joining the Pier
+ ce County Police Department as a rookie. Policing from the urban coast to 
+ the rural forest where backup isn't just five minutes away\, Alex must pro
+ ve to his skeptical
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Svengoolie
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-124146-2026-12-19@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:[剧] Svengoolie S32E57 第 57 集
+DESCRIPTION:MeTV｜The host Svengoolie talks about various horror movies wh
+ ile showing the movies\, one per episode\, and gives an introduction to th
+ em and performs an act during the commercial breaks. One of the constant t
+ ropes is that he will ask a question\, then cut back to the movie in a way
+  that looks like the
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-124146-2026-12-20@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:[剧] Svengoolie S31E65 第 65 集
+DESCRIPTION:MeTV｜The host Svengoolie talks about various horror movies wh
+ ile showing the movies\, one per episode\, and gives an introduction to th
+ em and performs an act during the commercial breaks. One of the constant t
+ ropes is that he will ask a question\, then cut back to the movie in a way
+  that looks like the
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-124146-2026-12-25@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:[剧] Svengoolie S32E58 第 58 集
+DESCRIPTION:MeTV｜The host Svengoolie talks about various horror movies wh
+ ile showing the movies\, one per episode\, and gives an introduction to th
+ em and performs an act during the commercial breaks. One of the constant t
+ ropes is that he will ask a question\, then cut back to the movie in a way
+  that looks like the
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-124146-2026-12-26@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:[剧] Svengoolie S32E59 第 59 集
+DESCRIPTION:MeTV｜The host Svengoolie talks about various horror movies wh
+ ile showing the movies\, one per episode\, and gives an introduction to th
+ em and performs an act during the commercial breaks. One of the constant t
+ ropes is that he will ask a question\, then cut back to the movie in a way
+  that looks like the
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-124146-2027-01-02@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:[剧] Svengoolie S33E01
+DESCRIPTION:MeTV｜The host Svengoolie talks about various horror movies wh
+ ile showing the movies\, one per episode\, and gives an introduction to th
+ em and performs an act during the commercial breaks. One of the constant t
+ ropes is that he will ask a question\, then cut back to the movie in a way
+  that looks like the
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-124146-2027-01-09@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:[剧] Svengoolie S33E02
+DESCRIPTION:MeTV｜The host Svengoolie talks about various horror movies wh
+ ile showing the movies\, one per episode\, and gives an introduction to th
+ em and performs an act during the commercial breaks. One of the constant t
+ ropes is that he will ask a question\, then cut back to the movie in a way
+  that looks like the
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-124146-2027-01-16@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:[剧] Svengoolie S33E03
+DESCRIPTION:MeTV｜The host Svengoolie talks about various horror movies wh
+ ile showing the movies\, one per episode\, and gives an introduction to th
+ em and performs an act during the commercial breaks. One of the constant t
+ ropes is that he will ask a question\, then cut back to the movie in a way
+  that looks like the
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-124146-2027-01-23@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:[剧] Svengoolie S33E04
+DESCRIPTION:MeTV｜The host Svengoolie talks about various horror movies wh
+ ile showing the movies\, one per episode\, and gives an introduction to th
+ em and performs an act during the commercial breaks. One of the constant t
+ ropes is that he will ask a question\, then cut back to the movie in a way
+  that looks like the
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

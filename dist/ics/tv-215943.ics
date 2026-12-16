@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 叛徒：美版
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-215943-2027-01-14@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:[剧] 叛徒：美版 S06E01–E02 本日上线 2 集
+DESCRIPTION:NBC｜改编自荷兰原创电视真人秀节目《叛徒》。
+ 一群美国选手齐聚一处与世隔绝的庄园，参与一场充满
+ 欺骗与猜疑的心理博弈。他们通过团队挑战累积奖金，
+ 而隐藏其中的叛徒则暗中淘汰忠诚者，试图瞒过所有人
+ 并赢得奖金。忠诚者必须识破叛徒的身份，并在被逐一
+ 淘汰前将其驱逐出局。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-215943-2027-01-21@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:[剧] 叛徒：美版 S06E03 第 3 集
+DESCRIPTION:NBC｜改编自荷兰原创电视真人秀节目《叛徒》。
+ 一群美国选手齐聚一处与世隔绝的庄园，参与一场充满
+ 欺骗与猜疑的心理博弈。他们通过团队挑战累积奖金，
+ 而隐藏其中的叛徒则暗中淘汰忠诚者，试图瞒过所有人
+ 并赢得奖金。忠诚者必须识破叛徒的身份，并在被逐一
+ 淘汰前将其驱逐出局。
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

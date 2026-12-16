@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Criminal
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-243214-2027-01-13@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:[剧] Criminal S01E01–E04 本日上线 4 集
+DESCRIPTION:Prime Video｜Follow the story of two friends\, Leo Patterson a
+ nd Ricky Lawless\, one trying to fight his way out of the world of crime t
+ hey were raised in\, the other desperate to follow in the footsteps of his
+  father\, a legendary outlaw. And when Ricky's older brother Tracy returns
+  home from the Army\, 
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-243214-2027-01-27@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:[剧] Criminal S01E05–E08 本日上线 4 集
+DESCRIPTION:Prime Video｜Follow the story of two friends\, Leo Patterson a
+ nd Ricky Lawless\, one trying to fight his way out of the world of crime t
+ hey were raised in\, the other desperate to follow in the footsteps of his
+  father\, a legendary outlaw. And when Ricky's older brother Tracy returns
+  home from the Army\, 
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 急救精英
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-268-2026-12-16@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:[剧] 急救精英 S16E09 第 9 集
+DESCRIPTION:TLC｜医院的急救室一直是一个神秘的场所，一般
+ 人是无法进入的。许多频临死亡的生命都是在这里起死
+ 回生。医生用他们最专业的专业治疗知识和最快速的治
+ 疗手段抢救了一个又一个病人。可以说他们是这个世界
+ 上工作最累的人。这部纪录片用最真实的案例和真实的
+ 场景向人们展示了医生在面对突发情况的时候如何做出
+ 最准确的选择和最专业的治疗。体现出了医生对生命的
+ 重视和工作的热情。本片主要讲述了救治病人的方法，
+ 如何选用药物治疗，医生在不同的情况下怎么用最专业
+ 的方法治疗病人和拯救生命。同时也通过摄像机的镜头
+ 向我们说出了很多急救室内很多不为人知的辛酸和故事
+ 。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-268-2026-12-30@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:[剧] 急救精英 S16E10 Gut Feeling
+DESCRIPTION:TLC｜医院的急救室一直是一个神秘的场所，一般
+ 人是无法进入的。许多频临死亡的生命都是在这里起死
+ 回生。医生用他们最专业的专业治疗知识和最快速的治
+ 疗手段抢救了一个又一个病人。可以说他们是这个世界
+ 上工作最累的人。这部纪录片用最真实的案例和真实的
+ 场景向人们展示了医生在面对突发情况的时候如何做出
+ 最准确的选择和最专业的治疗。体现出了医生对生命的
+ 重视和工作的热情。本片主要讲述了救治病人的方法，
+ 如何选用药物治疗，医生在不同的情况下怎么用最专业
+ 的方法治疗病人和拯救生命。同时也通过摄像机的镜头
+ 向我们说出了很多急救室内很多不为人知的辛酸和故事
+ 。
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 芝加哥烈焰
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-44006-2027-01-06@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:[剧] 芝加哥烈焰 S15E09 第 9 集
+DESCRIPTION:NBC｜该剧以主要讲述了芝加哥51号消防站应急救
+ 援队的故事。这一群英勇的消费队员们包括：副队长Kelly
+ 、队长Walter、急救员Gabriella，对自己的工作十分忠诚、
+ 资深消防员Christopher、玩命消防员Matthew、准消防员Peter等
+ 。这群勇敢无惧的男女却义无反顾地冲进最危险的地方
+ ，每天都要和死神打交道，要在最紧张的时候做出最重
+ 要选择，每天都要面对自尊与自负的考验，工作的责任
+ 和压力给他们的性格带来了巨大影响。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-44006-2027-01-13@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:[剧] 芝加哥烈焰 S15E10 第 10 集
+DESCRIPTION:NBC｜该剧以主要讲述了芝加哥51号消防站应急救
+ 援队的故事。这一群英勇的消费队员们包括：副队长Kelly
+ 、队长Walter、急救员Gabriella，对自己的工作十分忠诚、
+ 资深消防员Christopher、玩命消防员Matthew、准消防员Peter等
+ 。这群勇敢无惧的男女却义无反顾地冲进最危险的地方
+ ，每天都要和死神打交道，要在最紧张的时候做出最重
+ 要选择，每天都要面对自尊与自负的考验，工作的责任
+ 和压力给他们的性格带来了巨大影响。
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

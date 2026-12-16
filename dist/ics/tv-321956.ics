@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · The Rockford Files
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-321956-2027-01-02@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:[剧] The Rockford Files S01E01 第 1 集
+DESCRIPTION:NBC｜Newly paroled after doing time for a crime he didn’t co
+ mmit\, James Rockford returns to his life as a private investigator using 
+ his charm and wit to solve cases around Los Angeles. It doesn't take long 
+ for his quest for legitimacy to land him squarely in the crosshairs of bot
+ h local police and o
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-321956-2027-01-14@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:[剧] The Rockford Files S01E02 第 2 集
+DESCRIPTION:NBC｜Newly paroled after doing time for a crime he didn’t co
+ mmit\, James Rockford returns to his life as a private investigator using 
+ his charm and wit to solve cases around Los Angeles. It doesn't take long 
+ for his quest for legitimacy to land him squarely in the crosshairs of bot
+ h local police and o
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-321956-2027-01-21@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:[剧] The Rockford Files S01E04
+DESCRIPTION:NBC｜Newly paroled after doing time for a crime he didn’t co
+ mmit\, James Rockford returns to his life as a private investigator using 
+ his charm and wit to solve cases around Los Angeles. It doesn't take long 
+ for his quest for legitimacy to land him squarely in the crosshairs of bot
+ h local police and o
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

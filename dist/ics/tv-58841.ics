@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · 芝加哥警署
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-58841-2027-01-06@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:[剧] 芝加哥警署 S14E09 第 9 集
+DESCRIPTION:NBC｜芝加哥警署的第21辖区有两组完全不同的警
+ 察。其中一组是穿制服的警察，负责在街道上巡逻，直
+ 接打击和处理街头犯罪行为。另一组被称作情报组，负
+ 责打击危害这座城市的主要毒瘤——黑帮犯罪、毒品走
+ 私、高级别谋杀案，诸如此类。负责领导情报组的的是Ha
+ nk Voight警官（Jason Beghe）。他是一个不怕破坏规矩的人—
+ —只要能维护正义，哪怕和法律对着干他也在所不惜。
+ 他为人强悍，要求严格，只有那些能上得刀山下得火海
+ 的人才能在他的手下当差。就拿Antonio Dawson侦探（Jon Seda
+ ）来说——尽管他与上司有过一段复杂的历史，但他对
+ 于指挥这样一个团队充满雄心。即便那意味着他每天都
+ 要和Voi
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-58841-2027-01-13@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:[剧] 芝加哥警署 S14E10 第 10 集
+DESCRIPTION:NBC｜芝加哥警署的第21辖区有两组完全不同的警
+ 察。其中一组是穿制服的警察，负责在街道上巡逻，直
+ 接打击和处理街头犯罪行为。另一组被称作情报组，负
+ 责打击危害这座城市的主要毒瘤——黑帮犯罪、毒品走
+ 私、高级别谋杀案，诸如此类。负责领导情报组的的是Ha
+ nk Voight警官（Jason Beghe）。他是一个不怕破坏规矩的人—
+ —只要能维护正义，哪怕和法律对着干他也在所不惜。
+ 他为人强悍，要求严格，只有那些能上得刀山下得火海
+ 的人才能在他的手下当差。就拿Antonio Dawson侦探（Jon Seda
+ ）来说——尽管他与上司有过一段复杂的历史，但他对
+ 于指挥这样一个团队充满雄心。即便那意味着他每天都
+ 要和Voi
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

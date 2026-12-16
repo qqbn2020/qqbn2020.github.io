@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:美剧日历 · Road Wars
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-205373-2026-12-15@qqbn2020.github.io
+DTSTAMP:20261216T013228Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[剧] Road Wars S08E16 第 16 集
+DESCRIPTION:A&E｜Roadways can be a wild place. With violent road rage inci
+ dents increasing 500% over the last decade\, “road raging” is a human 
+ behavior that has become widely known. “Road Wars” takes a deep dive i
+ nto American roadways\, examining extreme human behavior\, wild weather\, 
+ insane accidents and a few we
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

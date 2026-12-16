@@ -1,10 +1,10 @@
-/** minimal preview server: node scripts/serve.js [port] */
+/** minimal preview server: node scripts/serve.js [port] [dir] */
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 
 const PORT = Number(process.argv[2] || 8080);
-const ROOT = path.resolve('dist');
+const ROOT = path.resolve(process.argv[3] || 'dist');
 const TYPES = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8',
