@@ -27,8 +27,9 @@ site.config.json         站点名、窗口长度、归属声明
 - **我的追剧** `/follow/`：收藏存于 `localStorage`，页面读取 `data/entries.json` 渲染个人排期（即将播出 / 已播出），支持导出个人 `.ics`、导出/导入收藏码。
 - **全站搜索** `/search/`：读取 `data/search.json`，按中英文名、平台、类型检索，支持 `?q=` 参数。
 - **详情页**：同类型推荐、分享（系统分享或复制链接）、季数信息；列表页支持类型 chips 与按播出时间 / 评分 / 名称排序。
-- **外观与体验**：暗色模式（`prefers-color-scheme`）、移动端首屏压缩、星标置于海报右上角、月历整格可点、跳转正文链接、订阅入口置于首页。
+- **外观与体验**：全站固定浅色主题（不提供暗黑模式）、移动端首屏压缩、海报不再叠加收藏按钮（收藏入口在详情页「收藏」与「只看收藏」筛选）、月历整格可点、跳转正文链接、订阅入口置于首页。
 - **PWA**：`manifest.webmanifest` + `sw.js`，支持添加到主屏幕与离线回退（network-first，缓存异常不影响线上更新）。
+- **SEO**：每页独立 `title` / `description`（详情页含中文名、原名、平台、季数、下一次播出时间与简介摘要），详情页输出 `TVSeries` / `Movie` + `BreadcrumbList` 结构化数据，每日页输出 `ItemList`，首页 `WebSite` 带 `SearchAction`；`follow/`、`search/`、`404.html` 设为 `noindex` 且不进入 sitemap；页脚提供内链导航。全站统一中国时间，不输出时区提示。
 
 ## 永久链接归档
 
