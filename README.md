@@ -27,7 +27,7 @@ site.config.json         站点名、窗口长度、归属声明
 原理：`dist/` 本身纳入 git 并**增量构建**——每次构建不再清空它，新页面覆盖同名、新 URL 追加，旧页面原样保留；`deploy.yml` 把 `dist/` 变更提交回仓库，下次 CI checkout 便带着全部历史页。
 
 - **sitemap 与归档解耦**：`sitemap.xml` 只列当前窗口的近期页（几百条，不会随归档无限增长）；历史页文件仍在 `dist/`、URL 照常可访问，只是不进 sitemap。这样规避了单文件 5 万 URL / 50 MB 的协议上限。
-- **IndexNow 增量提交**：`build.js` 对比构建前后的页面哈希，把真正变更的 URL 写入 `data/changed.txt`；`indexnow.js` 优先读它（回退 sitemap），按每批 1 万条分批提交，不再静默截断尾部。每次构建部署后都提交，不漏变更。
+- **IndexNow 增量提交**：`build.js` 对比构建前后的页面哈希，把真正变更的 URL 写入 `dist/data/changed.txt`（部署后为 `/data/changed.txt`，该目录被 gitignore，仅随部署发布）；`indexnow.js` 优先读它，仅在文件不可用时回退 sitemap，按每批 1 万条分批提交，不再静默截断尾部。每次构建部署后都提交，不漏变更。
 - **图片本地化不可省**：TMDB 图片 CDN 在中国大陆访问不稳定（实测直连超时），且历史页 HTML 固化的是 `img/xxx.jpg` 本地路径，删掉会导致历史页图片失效。`build.js` 构建时镜像海报到 `dist/img/`，失败才回退远程 URL。
 - demo 构建输出到 `dist-demo/`（gitignored），绝不污染归档；本地预览用 `node scripts/serve.js 8080 dist-demo`。
 - 全局文件（首页 / feed / all.ics 等）每次构建更新为最新版本；历史详情页、按日/按月页面原样保留。
@@ -50,7 +50,7 @@ node scripts/fetch.js
 node scripts/build.js
 ```
 
-`.env` 已被 `.gitignore` 忽略，Token 不会进仓库。
+本地非项目文件均已在 `.gitignore` 中忽略：`.env`（Token）、`data/`（含 `dist/data/` 运行时数据）、`dist-demo/`、`.cache/`、`.workbuddy/`（本地工作记忆）与日志文件，不会进入仓库。
 
 ## 首次发布清单
 
@@ -102,7 +102,7 @@ node scripts/build.js
 
 - `site.config.json`：`window.back/forward`（窗口天数）、`genreBlock`（排除类型）、`maxDaysPerWindow`（栏目剧阈值，按窗口内占用的不同日期数判断，全季 binge 上线不受影响）、`feeds.rssItemDays`。
 - 环境变量：`MAX_SHOWS`（候选上限，默认 280）、`GLOBAL_WINDOW_PAGES`（全局窗口 discover 页数，默认 10）、`STRIP_MAX_DAYS`（覆盖栏目剧阈值）、`TVMAZE_OFF=1`（关闭 TVMaze 补充）、`TVMAZE_GAP_MS`（TVMaze 请求间隔，默认 550）、`TMDB_GAP_MS`（请求间隔）、`TMDB_CACHE_TTL_HOURS` / `TVMAZE_CACHE_TTL_HOURS`（缓存时长，默认 6）。
-- IndexNow 收录推送：key 存在 `site.config.json` 的 `indexNow.key`，构建时在站点根目录生成 `<key>.txt` 验证文件，每日部署完成后 `scripts/indexnow.js` 自动提交 sitemap 全部 URL。
+- IndexNow 收录推送：key 存在 `site.config.json` 的 `indexNow.key`，构建时在站点根目录生成 `<key>.txt` 验证文件；每次部署完成后 `scripts/indexnow.js` 自动提交本轮变更的 URL（优先读 `data/changed.txt`，按每批 1 万条分批提交）。
 - 仓库变量 `SITE_URL`：换成自定义域名时设置，用于 canonical / sitemap / 订阅链接。
 
 ## 许可与声明
