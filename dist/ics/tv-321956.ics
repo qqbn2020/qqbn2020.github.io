@@ -7,10 +7,10 @@ X-WR-CALNAME:美剧日历 · The Rockford Files
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-321956-2027-01-02@qqbn2020.github.io
-DTSTAMP:20261216T022657Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
+UID:tv-321956-2027-01-03@qqbn2020.github.io
+DTSTAMP:20261216T024058Z
+DTSTART:20270103T010000Z
+DTEND:20270103T020000Z
 SUMMARY:[剧] The Rockford Files S01E01 第 1 集
 DESCRIPTION:NBC｜Newly paroled after doing time for a crime he didn’t co
  mmit\, James Rockford returns to his life as a private investigator using 
@@ -20,10 +20,10 @@ DESCRIPTION:NBC｜Newly paroled after doing time for a crime he didn’t co
 CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-321956-2027-01-14@qqbn2020.github.io
-DTSTAMP:20261216T022657Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
+UID:tv-321956-2027-01-15@qqbn2020.github.io
+DTSTAMP:20261216T024058Z
+DTSTART:20270115T010000Z
+DTEND:20270115T020000Z
 SUMMARY:[剧] The Rockford Files S01E02 第 2 集
 DESCRIPTION:NBC｜Newly paroled after doing time for a crime he didn’t co
  mmit\, James Rockford returns to his life as a private investigator using 
@@ -33,10 +33,10 @@ DESCRIPTION:NBC｜Newly paroled after doing time for a crime he didn’t co
 CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-321956-2027-01-21@qqbn2020.github.io
-DTSTAMP:20261216T022657Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
+UID:tv-321956-2027-01-22@qqbn2020.github.io
+DTSTAMP:20261216T024058Z
+DTSTART:20270122T010000Z
+DTEND:20270122T020000Z
 SUMMARY:[剧] The Rockford Files S01E04
 DESCRIPTION:NBC｜Newly paroled after doing time for a crime he didn’t co
  mmit\, James Rockford returns to his life as a private investigator using 

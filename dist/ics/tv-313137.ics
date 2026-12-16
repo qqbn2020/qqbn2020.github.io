@@ -7,10 +7,10 @@ X-WR-CALNAME:美剧日历 · The Golden Life
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-313137-2026-12-15@qqbn2020.github.io
-DTSTAMP:20261216T022657Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+UID:tv-313137-2026-12-16@qqbn2020.github.io
+DTSTAMP:20261216T024058Z
+DTSTART:20261216T030000Z
+DTEND:20261216T040000Z
 SUMMARY:[剧] The Golden Life S01E09 第 9 集
 DESCRIPTION:E!｜Bound by decades of shared history\, fallouts and friendsh
  ip\, this fan-favorite group of New Yorkers are starting fresh together in
@@ -20,10 +20,10 @@ DESCRIPTION:E!｜Bound by decades of shared history\, fallouts and friendsh
 CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-313137-2026-12-22@qqbn2020.github.io
-DTSTAMP:20261216T022657Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
+UID:tv-313137-2026-12-23@qqbn2020.github.io
+DTSTAMP:20261216T024058Z
+DTSTART:20261223T030000Z
+DTEND:20261223T040000Z
 SUMMARY:[剧] The Golden Life S01E10 第 10 集
 DESCRIPTION:E!｜Bound by decades of shared history\, fallouts and friendsh
  ip\, this fan-favorite group of New Yorkers are starting fresh together in

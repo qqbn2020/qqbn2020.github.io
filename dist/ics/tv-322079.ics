@@ -7,10 +7,10 @@ X-WR-CALNAME:美剧日历 · The Rookie North
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-322079-2027-01-06@qqbn2020.github.io
-DTSTAMP:20261216T022657Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
+UID:tv-322079-2027-01-07@qqbn2020.github.io
+DTSTAMP:20261216T024058Z
+DTSTART:20270107T030000Z
+DTEND:20270107T040000Z
 SUMMARY:[剧] The Rookie North S01E01 第 1 集
 DESCRIPTION:ABC｜After a violent home invasion ignites a dormant purpose\,
   Alex Holland battles a lifetime of failed commitments by joining the Pier
@@ -20,10 +20,10 @@ DESCRIPTION:ABC｜After a violent home invasion ignites a dormant purpose\,
 CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-322079-2027-01-13@qqbn2020.github.io
-DTSTAMP:20261216T022657Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
+UID:tv-322079-2027-01-14@qqbn2020.github.io
+DTSTAMP:20261216T024058Z
+DTSTART:20270114T030000Z
+DTEND:20270114T040000Z
 SUMMARY:[剧] The Rookie North S01E02
 DESCRIPTION:ABC｜After a violent home invasion ignites a dormant purpose\,
   Alex Holland battles a lifetime of failed commitments by joining the Pier

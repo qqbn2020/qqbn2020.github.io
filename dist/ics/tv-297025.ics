@@ -7,10 +7,10 @@ X-WR-CALNAME:美剧日历 · Next Level Baker
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-297025-2026-12-17@qqbn2020.github.io
-DTSTAMP:20261216T022657Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+UID:tv-297025-2026-12-18@qqbn2020.github.io
+DTSTAMP:20261216T024058Z
+DTSTART:20261218T010000Z
+DTEND:20261218T020000Z
 SUMMARY:[剧] Next Level Baker S02E05–E06 本日上线 2 集
 DESCRIPTION:FOX｜Talented bakers compete through three challenging rounds\
  , crafting spectacular seasonal treats. Only one will emerge victorious an

@@ -7,10 +7,10 @@ X-WR-CALNAME:美剧日历 · TNA iMPACT!
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-4638-2026-12-17@qqbn2020.github.io
-DTSTAMP:20261216T022657Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+UID:tv-4638-2026-12-18@qqbn2020.github.io
+DTSTAMP:20261216T024058Z
+DTSTART:20261218T020000Z
+DTEND:20261218T030000Z
 SUMMARY:[剧] TNA iMPACT! S23E51 第 51 集
 DESCRIPTION:Spike｜TNA iMPACT offers a unique style of wrestling that feat
  ures a blend of the traditional with high-flying athleticism and cutting e
@@ -19,10 +19,10 @@ DESCRIPTION:Spike｜TNA iMPACT offers a unique style of wrestling that feat
 CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-4638-2026-12-24@qqbn2020.github.io
-DTSTAMP:20261216T022657Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
+UID:tv-4638-2026-12-25@qqbn2020.github.io
+DTSTAMP:20261216T024058Z
+DTSTART:20261225T020000Z
+DTEND:20261225T030000Z
 SUMMARY:[剧] TNA iMPACT! S23E52 第 52 集
 DESCRIPTION:Spike｜TNA iMPACT offers a unique style of wrestling that feat
  ures a blend of the traditional with high-flying athleticism and cutting e
@@ -31,10 +31,10 @@ DESCRIPTION:Spike｜TNA iMPACT offers a unique style of wrestling that feat
 CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-4638-2026-12-31@qqbn2020.github.io
-DTSTAMP:20261216T022657Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+UID:tv-4638-2027-01-01@qqbn2020.github.io
+DTSTAMP:20261216T024058Z
+DTSTART:20270101T020000Z
+DTEND:20270101T030000Z
 SUMMARY:[剧] TNA iMPACT! S23E53 第 53 集
 DESCRIPTION:Spike｜TNA iMPACT offers a unique style of wrestling that feat
  ures a blend of the traditional with high-flying athleticism and cutting e
@@ -43,10 +43,10 @@ DESCRIPTION:Spike｜TNA iMPACT offers a unique style of wrestling that feat
 CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-4638-2027-01-07@qqbn2020.github.io
-DTSTAMP:20261216T022657Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
+UID:tv-4638-2027-01-08@qqbn2020.github.io
+DTSTAMP:20261216T024058Z
+DTSTART:20270108T020000Z
+DTEND:20270108T030000Z
 SUMMARY:[剧] TNA iMPACT! S24E01 第 1 集
 DESCRIPTION:Spike｜TNA iMPACT offers a unique style of wrestling that feat
  ures a blend of the traditional with high-flying athleticism and cutting e
@@ -55,10 +55,10 @@ DESCRIPTION:Spike｜TNA iMPACT offers a unique style of wrestling that feat
 CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-4638-2027-01-14@qqbn2020.github.io
-DTSTAMP:20261216T022657Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
+UID:tv-4638-2027-01-15@qqbn2020.github.io
+DTSTAMP:20261216T024058Z
+DTSTART:20270115T020000Z
+DTEND:20270115T030000Z
 SUMMARY:[剧] TNA iMPACT! S24E02 第 2 集
 DESCRIPTION:Spike｜TNA iMPACT offers a unique style of wrestling that feat
  ures a blend of the traditional with high-flying athleticism and cutting e
@@ -67,10 +67,10 @@ DESCRIPTION:Spike｜TNA iMPACT offers a unique style of wrestling that feat
 CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-4638-2027-01-21@qqbn2020.github.io
-DTSTAMP:20261216T022657Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
+UID:tv-4638-2027-01-22@qqbn2020.github.io
+DTSTAMP:20261216T024058Z
+DTSTART:20270122T020000Z
+DTEND:20270122T030000Z
 SUMMARY:[剧] TNA iMPACT! S24E03 第 3 集
 DESCRIPTION:Spike｜TNA iMPACT offers a unique style of wrestling that feat
  ures a blend of the traditional with high-flying athleticism and cutting e
