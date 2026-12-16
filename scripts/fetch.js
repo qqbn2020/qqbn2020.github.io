@@ -211,7 +211,11 @@ async function collectShows(candidates, imdbIndex = new Map()) {
       for (const s of seasons) {
         const data = await api(`/tv/${c.id}/season/${s.season_number}`);
         const seasonEps = data.episodes || [];
-        const lastEpNo = seasonEps.reduce((m, x) => Math.max(m, x.episode_number || 0), 0);
+        // The season endpoint omits episodes that have not aired yet, so its array
+        // length would make the latest aired episode look like a finale. The show
+        // detail's season.episode_count holds the planned total for the season.
+        const seasonMeta = (detail.seasons || []).find((x) => x.season_number === s.season_number);
+        const totalEps = Number(seasonMeta?.episode_count) || 0;
         for (const ep of seasonEps) {
           if (!inWindow(ep.air_date)) continue;
           episodes.push({
@@ -222,7 +226,7 @@ async function collectShows(candidates, imdbIndex = new Map()) {
             // exact UTC instant, filled in later from TVMaze's schedule (airstamp)
             air_at: null,
             premiere: ep.episode_number === 1,
-            finale: lastEpNo > 0 && ep.episode_number === lastEpNo,
+            finale: totalEps > 0 && ep.episode_number === totalEps,
             overview: ep.overview || '',
             still: img(ep.still_path, 'w300'),
             runtime: ep.runtime || null,
