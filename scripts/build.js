@@ -535,7 +535,7 @@ ${compareLine()}`;
   };
   writePage('index.html', layout({
     title: '',
-    fullTitle: `${CONFIG.name} · 今日美剧更新与电影上映日历`,
+    fullTitle: `${CONFIG.name} · 今日剧集更新与电影上映日历`,
     url: '',
     desc: `${CONFIG.name}每日更新海外剧集播出时间表与院线电影上映日历：今天更新什么、接下来一周排期、每部剧下一次播出时间与平台，支持 iCal / RSS 订阅。`,
     body,

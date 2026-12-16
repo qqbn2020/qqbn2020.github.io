@@ -1,4 +1,4 @@
-# 美剧日历 · tv-date
+# 追剧日历 · tv-date
 
 线上地址：https://qqbn2020.github.io
 
