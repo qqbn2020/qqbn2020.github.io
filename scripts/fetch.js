@@ -215,7 +215,8 @@ async function collectShows(candidates, imdbIndex = new Map()) {
         // length would make the latest aired episode look like a finale. The show
         // detail's season.episode_count holds the planned total for the season.
         const seasonMeta = (detail.seasons || []).find((x) => x.season_number === s.season_number);
-        const totalEps = Number(seasonMeta?.episode_count) || 0;
+        const lastEpNo = seasonEps.reduce((m, x) => Math.max(m, x.episode_number || 0), 0);
+        const totalEps = Math.max(Number(seasonMeta?.episode_count) || 0, lastEpNo);
         for (const ep of seasonEps) {
           if (!inWindow(ep.air_date)) continue;
           episodes.push({
@@ -377,6 +378,15 @@ function reconcileTvmaze(shows, groups, imdbIndex) {
       }
     }
     rec.show.episodes.sort((a, b) => (a.air_date || '').localeCompare(b.air_date || '') || a.season - b.season || a.episode - b.episode);
+    // TVMaze may know about a later episode in the same season than TMDB does —
+    // a finale flag contradicted by a higher episode number is not a finale
+    const maxBySeason = new Map();
+    for (const ep of rec.show.episodes) {
+      if (ep.season > 0) maxBySeason.set(ep.season, Math.max(maxBySeason.get(ep.season) || 0, ep.episode || 0));
+    }
+    for (const ep of rec.show.episodes) {
+      if (ep.finale && ep.season > 0 && ep.episode < (maxBySeason.get(ep.season) || 0)) ep.finale = false;
+    }
     // strip guard: TVMaze merge happens after the pipeline's strip-days filter, so a
     // daily show whose TMDB data held only a few dated episodes can flood the calendar
     // here. Roll back the TVMaze additions when the merged set looks like a strip.
