@@ -41,11 +41,7 @@
   function refreshStars() {
     document.querySelectorAll('[data-follow]').forEach(function (btn) {
       var on = isFollowed(btn.getAttribute('data-follow'));
-      if (btn.classList.contains('star')) {
-        btn.textContent = on ? '★' : '☆';
-      } else {
-        btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
-      }
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
       btn.setAttribute('aria-pressed', on ? 'true' : 'false');
       btn.classList.toggle('on', on);
     });
@@ -98,7 +94,9 @@
       chip.addEventListener('click', function () {
         activeFilter = chip.getAttribute('data-filter-value');
         document.querySelectorAll('[data-filter-value]').forEach(function (c) {
-          c.classList.toggle('is-on', c === chip);
+          var on = c === chip;
+          c.classList.toggle('is-on', on);
+          c.setAttribute('aria-pressed', on ? 'true' : 'false');
         });
         applyFilters();
       });
@@ -108,7 +106,9 @@
         var g = chip.getAttribute('data-genre-value');
         activeGenre = activeGenre === g ? '' : g;
         document.querySelectorAll('[data-genre-value]').forEach(function (c) {
-          c.classList.toggle('is-on', c.getAttribute('data-genre-value') === activeGenre);
+          var on = c.getAttribute('data-genre-value') === activeGenre;
+          c.classList.toggle('is-on', on);
+          c.setAttribute('aria-pressed', on ? 'true' : 'false');
         });
         applyFilters();
       });
@@ -296,7 +296,7 @@
         '</div></div>';
 
       if (!total) {
-        html += '<p class="empty-hint">还没有收藏。浏览<a href="../tv/">剧集</a>或<a href="../movie/">电影</a>列表，点卡片右上角的星标即可收藏。</p>';
+        html += '<p class="empty-hint">还没有收藏。进入任意剧集或电影详情页，点「收藏」按钮即可收藏。</p>';
       } else {
         html += '<h2 class="section-title small">接下来播出</h2>';
         html += upcoming.length
