@@ -8,87 +8,74 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-107113-2026-12-15@qqbn2020.github.io
-DTSTAMP:20261216T132109Z
+DTSTAMP:20261216T170301Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[剧] 大楼里只有谋杀 S06E03–E04 本日上线 2 集
-DESCRIPTION:Hulu｜三人组追查一份神秘礼物，因而来到恶名
- 昭彰的“哈斯顿时装屋”。深入伦敦独特时尚圈的他们
- ，不仅遇见一位传奇英国设计师，还发现一连串新线索
- ，显示两起谋杀案的关联可能比他们原本料想的更加紧
- 密。
+DESCRIPTION:Hulu｜三人追查一份神秘礼物，线索指向声名狼
+ 藉的哈克斯顿时装屋。他们踏入伦敦独具一格的时尚圈
+ ，遇见一位传奇的英国设计师，并发现一串新线索：两
+ 起命案之间的关联，可能比他们原先以为的更紧密。
 CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-107113-2026-12-22@qqbn2020.github.io
-DTSTAMP:20261216T132109Z
+DTSTAMP:20261216T170301Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:[剧] 大楼里只有谋杀 S06E05 第 5 集
-DESCRIPTION:Hulu｜三名热衷于真实犯罪的陌生人因一桩离奇
- 命案结识，组成播客搭档，凭借各自的观察与推理能力
- 调查案件。随着一系列谋杀案接连发生，他们不断追寻
- 真相，揭开隐藏在身边的秘密与谎言。
+DESCRIPTION:Hulu｜三个陌生人同样痴迷真实罪案，转眼却发
+ 现自己已卷入其中一桩。
 CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-107113-2026-12-29@qqbn2020.github.io
-DTSTAMP:20261216T132109Z
+DTSTAMP:20261216T170301Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:[剧] 大楼里只有谋杀 S06E06 第 6 集
-DESCRIPTION:Hulu｜三名热衷于真实犯罪的陌生人因一桩离奇
- 命案结识，组成播客搭档，凭借各自的观察与推理能力
- 调查案件。随着一系列谋杀案接连发生，他们不断追寻
- 真相，揭开隐藏在身边的秘密与谎言。
+DESCRIPTION:Hulu｜三个陌生人同样痴迷真实罪案，转眼却发
+ 现自己已卷入其中一桩。
 CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-107113-2027-01-05@qqbn2020.github.io
-DTSTAMP:20261216T132109Z
+DTSTAMP:20261216T170301Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:[剧] 大楼里只有谋杀 S06E07 第 7 集
-DESCRIPTION:Hulu｜三名热衷于真实犯罪的陌生人因一桩离奇
- 命案结识，组成播客搭档，凭借各自的观察与推理能力
- 调查案件。随着一系列谋杀案接连发生，他们不断追寻
- 真相，揭开隐藏在身边的秘密与谎言。
+DESCRIPTION:Hulu｜三个陌生人同样痴迷真实罪案，转眼却发
+ 现自己已卷入其中一桩。
 CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-107113-2027-01-12@qqbn2020.github.io
-DTSTAMP:20261216T132109Z
+DTSTAMP:20261216T170301Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:[剧] 大楼里只有谋杀 S06E08 第 8 集
-DESCRIPTION:Hulu｜三名热衷于真实犯罪的陌生人因一桩离奇
- 命案结识，组成播客搭档，凭借各自的观察与推理能力
- 调查案件。随着一系列谋杀案接连发生，他们不断追寻
- 真相，揭开隐藏在身边的秘密与谎言。
+DESCRIPTION:Hulu｜三个陌生人同样痴迷真实罪案，转眼却发
+ 现自己已卷入其中一桩。
 CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-107113-2027-01-19@qqbn2020.github.io
-DTSTAMP:20261216T132109Z
+DTSTAMP:20261216T170301Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:[剧] 大楼里只有谋杀 S06E09 第 9 集
-DESCRIPTION:Hulu｜三名热衷于真实犯罪的陌生人因一桩离奇
- 命案结识，组成播客搭档，凭借各自的观察与推理能力
- 调查案件。随着一系列谋杀案接连发生，他们不断追寻
- 真相，揭开隐藏在身边的秘密与谎言。
+DESCRIPTION:Hulu｜三个陌生人同样痴迷真实罪案，转眼却发
+ 现自己已卷入其中一桩。
 CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-107113-2027-01-26@qqbn2020.github.io
-DTSTAMP:20261216T132109Z
+DTSTAMP:20261216T170301Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:[剧] 大楼里只有谋杀 S06E10 第 10 集
-DESCRIPTION:Hulu｜三名热衷于真实犯罪的陌生人因一桩离奇
- 命案结识，组成播客搭档，凭借各自的观察与推理能力
- 调查案件。随着一系列谋杀案接连发生，他们不断追寻
- 真相，揭开隐藏在身边的秘密与谎言。
+DESCRIPTION:Hulu｜三个陌生人同样痴迷真实罪案，转眼却发
+ 现自己已卷入其中一桩。
 CATEGORIES:剧集
 END:VEVENT
 END:VCALENDAR

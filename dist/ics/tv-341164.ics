@@ -7,21 +7,8 @@ X-WR-CALNAME:追剧日历 · OOBAH: Scams for a Better Tomorrow
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-341164-2026-12-14@qqbn2020.github.io
-DTSTAMP:20261216T132109Z
-DTSTART:20261214T040000Z
-DTEND:20261214T043100Z
-SUMMARY:[剧] OOBAH: Scams for a Better Tomorrow S01E04 第 4 集
-DESCRIPTION:HBO｜Oobah Butler sets his sights on the world’s biggest ind
- ustries and most powerful institutions. To infiltrate the worlds of wine\,
-  wellness\, royalty\, and more\, Oobah hatches elaborate and increasingly 
- audacious schemes by gaming online reviews\, assuming made-up personas\, a
- nd launching fake compani
-CATEGORIES:剧集
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-341164-2026-12-21@qqbn2020.github.io
-DTSTAMP:20261216T132109Z
+DTSTAMP:20261216T170301Z
 DTSTART:20261221T040000Z
 DTEND:20261221T050000Z
 SUMMARY:[剧] OOBAH: Scams for a Better Tomorrow S01E05 第 5 集

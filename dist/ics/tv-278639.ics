@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-278639-2027-01-08@qqbn2020.github.io
-DTSTAMP:20261216T132109Z
+DTSTAMP:20261216T170301Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:[剧] Extracted S03E01 第 1 集
@@ -21,7 +21,7 @@ CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-278639-2027-01-15@qqbn2020.github.io
-DTSTAMP:20261216T132109Z
+DTSTAMP:20261216T170301Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:[剧] Extracted S03E02 第 2 集
@@ -34,10 +34,23 @@ CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-278639-2027-01-22@qqbn2020.github.io
-DTSTAMP:20261216T132109Z
+DTSTAMP:20261216T170301Z
 DTSTART:20270122T020000Z
 DTEND:20270122T030000Z
 SUMMARY:[剧] Extracted S03E03
+DESCRIPTION:FOX｜12 untrained competitors attempt to survive extremely gru
+ eling conditions\, perilous terrain\, and the threat of fearsome predators
+  in the unforgiving Canadian wilderness. Meanwhile\, some miles away\, the
+ ir family members are locked down at a secluded headquarters watching them
+  navigate their dange
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-278639-2027-01-29@qqbn2020.github.io
+DTSTAMP:20261216T170301Z
+DTSTART:20270129T020000Z
+DTEND:20270129T030000Z
+SUMMARY:[剧] Extracted S03E04
 DESCRIPTION:FOX｜12 untrained competitors attempt to survive extremely gru
  eling conditions\, perilous terrain\, and the threat of fearsome predators
   in the unforgiving Canadian wilderness. Meanwhile\, some miles away\, the

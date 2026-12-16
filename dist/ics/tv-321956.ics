@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-321956-2027-01-03@qqbn2020.github.io
-DTSTAMP:20261216T132109Z
+DTSTAMP:20261216T170301Z
 DTSTART:20270103T010000Z
 DTEND:20270103T020000Z
 SUMMARY:[剧] The Rockford Files S01E01 第 1 集
@@ -21,7 +21,7 @@ CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-321956-2027-01-15@qqbn2020.github.io
-DTSTAMP:20261216T132109Z
+DTSTAMP:20261216T170301Z
 DTSTART:20270115T010000Z
 DTEND:20270115T020000Z
 SUMMARY:[剧] The Rockford Files S01E02 第 2 集
@@ -34,10 +34,23 @@ CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-321956-2027-01-22@qqbn2020.github.io
-DTSTAMP:20261216T132109Z
+DTSTAMP:20261216T170301Z
 DTSTART:20270122T010000Z
 DTEND:20270122T020000Z
 SUMMARY:[剧] The Rockford Files S01E04
+DESCRIPTION:NBC｜Newly paroled after doing time for a crime he didn’t co
+ mmit\, James Rockford returns to his life as a private investigator using 
+ his charm and wit to solve cases around Los Angeles. It doesn't take long 
+ for his quest for legitimacy to land him squarely in the crosshairs of bot
+ h local police and o
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-321956-2027-01-29@qqbn2020.github.io
+DTSTAMP:20261216T170301Z
+DTSTART:20270129T010000Z
+DTEND:20270129T020000Z
+SUMMARY:[剧] The Rockford Files S01E05 Twinfluence
 DESCRIPTION:NBC｜Newly paroled after doing time for a crime he didn’t co
  mmit\, James Rockford returns to his life as a private investigator using 
  his charm and wit to solve cases around Los Angeles. It doesn't take long 
