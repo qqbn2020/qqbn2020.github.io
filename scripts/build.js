@@ -21,6 +21,10 @@ const ASSET_VER = (() => {
 const SITE_URL = (process.env.SITE_URL || '').replace(/\/$/, '');
 const TZ = CONFIG.timezone || 'Asia/Shanghai';
 const TODAY = RAW.window?.today || isoDateInTZ(TZ);
+// generated_at is an ISO instant in UTC. Derive its China-calendar date for
+// sitemap lastmod: the site runs every day at 00:15/04:15 Beijing time, which is
+// still the previous UTC day, so slicing the ISO string would date pages a day early.
+const GENERATED_DATE = isoDateInTZ(TZ, new Date(RAW.generated_at));
 // Demo builds go to a throwaway directory so they never pollute the git-tracked
 // dist/ archive. Real builds write to dist/ incrementally (old pages are kept).
 const DIST = path.resolve(RAW.demo ? 'dist-demo' : 'dist');
@@ -101,7 +105,14 @@ const pagesIndex = []; // for sitemap: {url, lastmod, priority}
 // its China date + HH:mm; date-only episodes keep TMDB's air_date as before.
 const CN_MS = 8 * 3600 * 1000;
 function cnDateTime(airAt) {
-  const ms = Date.parse(airAt || '');
+  if (!airAt) return null;
+  // airstamp is an instant and normally carries an explicit offset (e.g.
+  // "2026-12-16T21:00:00-05:00" or "...Z"). A zone-less datetime is ambiguous;
+  // parse it as UTC instead of the runtime's local timezone so CI (UTC) and dev
+  // machines (often UTC+8) produce identical dates/times.
+  let s = String(airAt).trim();
+  if (!/(?:Z|[+-]\d{2}:?\d{2})$/i.test(s)) s += 'Z';
+  const ms = Date.parse(s);
   if (!Number.isFinite(ms)) return null;
   const iso = new Date(ms + CN_MS).toISOString();
   return { date: iso.slice(0, 10), time: iso.slice(11, 16) };
@@ -541,7 +552,7 @@ ${compareLine()}`;
     body,
     jsonld: siteJsonld,
   }));
-  pagesIndex.push({ url: 'index.html', lastmod: RAW.generated_at.slice(0, 10), priority: '1.0' });
+  pagesIndex.push({ url: 'index.html', lastmod: GENERATED_DATE, priority: '1.0' });
 }
 
 // calendar month
@@ -599,7 +610,7 @@ ${compareLine()}`;
       desc: `${y}年${Number(mm)}月海外剧集更新时间表与院线电影上映日历，共 ${monthCount} 条排期，每天更新，点击任意日期查看当天全部条目。`,
       url: `calendar/${m}/`, root: '../../', body, cls: 'page-calendar',
     }));
-    pagesIndex.push({ url: `calendar/${m}/`, lastmod: RAW.generated_at.slice(0, 10), priority: '0.8' });
+    pagesIndex.push({ url: `calendar/${m}/`, lastmod: GENERATED_DATE, priority: '0.8' });
   }
 }
 
@@ -660,7 +671,7 @@ ${compareLine()}`;
       desc: `${fmtCN(date)}（${weekdayOf(date)}）海外剧集更新与院线电影上映安排，共 ${list.length} 条${dayNames ? `，包括${dayNames}等` : ''}。`,
       url: `day/${date}/`, root: '../../', body, jsonld: dayJsonld,
     }));
-    pagesIndex.push({ url: `day/${date}/`, lastmod: RAW.generated_at.slice(0, 10), priority: '0.7' });
+    pagesIndex.push({ url: `day/${date}/`, lastmod: GENERATED_DATE, priority: '0.7' });
   }
 }
 
@@ -756,7 +767,7 @@ ${related.length ? `<h2 class="section-title">更多${isMovie ? '电影' : '剧�
       url: t.url, root: '../../', body, jsonld, cls: 'page-title',
       image: absImg(t), type: isMovie ? 'video.movie' : 'video.tv_show',
     }));
-    pagesIndex.push({ url: t.url, lastmod: RAW.generated_at.slice(0, 10), priority: '0.7' });
+    pagesIndex.push({ url: t.url, lastmod: GENERATED_DATE, priority: '0.7' });
   }
 }
 
@@ -807,7 +818,7 @@ ${compareLine()}
       })),
     },
   }));
-  pagesIndex.push({ url: `${type}/`, lastmod: RAW.generated_at.slice(0, 10), priority: '0.8' });
+  pagesIndex.push({ url: `${type}/`, lastmod: GENERATED_DATE, priority: '0.8' });
 }
 
 // platform pages
@@ -854,7 +865,7 @@ ${platformDays.map((d) => {
       desc: `${platform} 旗下剧集更新时间表与电影上映排期，共 ${list.length} 条，按日期排列，每日更新。`,
       url, root: '../../', body,
     }));
-    pagesIndex.push({ url, lastmod: RAW.generated_at.slice(0, 10), priority: '0.5' });
+    pagesIndex.push({ url, lastmod: GENERATED_DATE, priority: '0.5' });
   }
 }
 
@@ -888,7 +899,7 @@ function buildSubscribe() {
     desc: '把剧集更新时间表与电影上映日历加入 Google Calendar、Apple 日历或 Outlook：下载或订阅 iCal (.ics) 日历文件，也可通过 RSS 获取每日更新。',
     url: 'subscribe/', root: '../', body,
   }));
-  pagesIndex.push({ url: 'subscribe/', lastmod: RAW.generated_at.slice(0, 10), priority: '0.6' });
+  pagesIndex.push({ url: 'subscribe/', lastmod: GENERATED_DATE, priority: '0.6' });
 }
 
 // my follows — client-rendered from localStorage + data/entries.json
@@ -958,7 +969,7 @@ function buildAbout() {
     desc: `${CONFIG.name}是一个纯静态的剧集与电影播出日历，数据来自 TMDB 与 TVMaze，GitHub Actions 定时增量更新页面并长期保留已发布链接。`,
     url: 'about/', root: '../', body, cls: 'page-about',
   }));
-  pagesIndex.push({ url: 'about/', lastmod: RAW.generated_at.slice(0, 10), priority: '0.4' });
+  pagesIndex.push({ url: 'about/', lastmod: GENERATED_DATE, priority: '0.4' });
 }
 
 /* ------------------------------------------------------------------ */
