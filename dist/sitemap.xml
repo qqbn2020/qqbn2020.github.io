@@ -49,7 +49,6 @@
   <url><loc>https://qqbn2020.github.io/day/2027-01-26/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/day/2027-01-27/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/day/2027-01-28/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/day/2027-01-29/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/index.html</loc><lastmod>2026-12-17</lastmod><priority>1.0</priority></url>
   <url><loc>https://qqbn2020.github.io/movie/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/a-e/</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority></url>
@@ -81,6 +80,7 @@
   <url><loc>https://qqbn2020.github.io/platform/oxygen/</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/paramount-with-showtime/</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/paramount/</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority></url>
+  <url><loc>https://qqbn2020.github.io/platform/pbs-kids/</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/pbs/</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/prime-video/</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/reelz/</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority></url>
@@ -94,6 +94,7 @@
   <url><loc>https://qqbn2020.github.io/platform/tv/</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/usa-network/</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/youtube/</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority></url>
+  <url><loc>https://qqbn2020.github.io/platform/zeus-network/</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/subscribe/</loc><lastmod>2026-12-17</lastmod><priority>0.6</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1003596-avengers-doomsday/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1029639-billy-knight/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
@@ -338,6 +339,7 @@
   <url><loc>https://qqbn2020.github.io/title/tv-307534-free-bert/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-310295-poser/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-311379-fallout-shelter-the-experiment/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/tv-31206-cinemassacres-monster-madness/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-313137-the-golden-life/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-313630-eternally-yours/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-316239-toonout/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>

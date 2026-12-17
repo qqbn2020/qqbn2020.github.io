@@ -4,13 +4,12 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Married to Medicine
-X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-46733-2027-01-04@qqbn2020.github.io
-DTSTAMP:20261217T045646Z
-DTSTART:20270104T020000Z
-DTEND:20270104T030000Z
+UID:tv-46733-2027-01-03@qqbn2020.github.io
+DTSTAMP:20261217T085334Z
+DTSTART:20270103T210000
+DTEND:20270103T220000
 SUMMARY:[剧] Married to Medicine S13E01 第 1 集
 DESCRIPTION:Bravo｜Follows a group of successful and educated women who ar
  e connected to the world of medicine in Atlanta\, including doctors and wi

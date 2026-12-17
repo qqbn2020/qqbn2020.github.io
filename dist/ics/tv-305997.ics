@@ -4,13 +4,12 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Harlan Coben's Final Twist
-X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-305997-2026-12-15@qqbn2020.github.io
-DTSTAMP:20261217T045646Z
-DTSTART:20261215T030000Z
-DTEND:20261215T034300Z
+UID:tv-305997-2026-12-14@qqbn2020.github.io
+DTSTAMP:20261217T085334Z
+DTSTART:20261214T220000
+DTEND:20261214T224300
 SUMMARY:[剧] Harlan Coben's Final Twist S02E10 第 10 集
 DESCRIPTION:CBS｜Known for his twisting narratives and intricate plots\, H
  arlan Coben guides audiences through gripping tales of murder and high-pro
@@ -20,10 +19,10 @@ DESCRIPTION:CBS｜Known for his twisting narratives and intricate plots\, H
 CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-305997-2026-12-22@qqbn2020.github.io
-DTSTAMP:20261217T045646Z
-DTSTART:20261222T030000Z
-DTEND:20261222T034300Z
+UID:tv-305997-2026-12-21@qqbn2020.github.io
+DTSTAMP:20261217T085334Z
+DTSTART:20261221T220000
+DTEND:20261221T224300
 SUMMARY:[剧] Harlan Coben's Final Twist S02E11 第 11 集
 DESCRIPTION:CBS｜Known for his twisting narratives and intricate plots\, H
  arlan Coben guides audiences through gripping tales of murder and high-pro
@@ -33,10 +32,10 @@ DESCRIPTION:CBS｜Known for his twisting narratives and intricate plots\, H
 CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-305997-2026-12-29@qqbn2020.github.io
-DTSTAMP:20261217T045646Z
-DTSTART:20261229T030000Z
-DTEND:20261229T034300Z
+UID:tv-305997-2026-12-28@qqbn2020.github.io
+DTSTAMP:20261217T085334Z
+DTSTART:20261228T220000
+DTEND:20261228T224300
 SUMMARY:[剧] Harlan Coben's Final Twist S02E12 第 12 集
 DESCRIPTION:CBS｜Known for his twisting narratives and intricate plots\, H
  arlan Coben guides audiences through gripping tales of murder and high-pro

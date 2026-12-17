@@ -4,13 +4,12 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Storage Wars
-X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-34971-2026-12-20@qqbn2020.github.io
-DTSTAMP:20261217T045646Z
-DTSTART:20261220T020000Z
-DTEND:20261220T024200Z
+UID:tv-34971-2026-12-19@qqbn2020.github.io
+DTSTAMP:20261217T085334Z
+DTSTART:20261219T210000
+DTEND:20261219T214200
 SUMMARY:[剧] Storage Wars S19E04 第 4 集
 DESCRIPTION:A&E｜When rent is not paid on a storage locker for three month
  s in California\, the contents can be sold by an auctioneer as a single lo

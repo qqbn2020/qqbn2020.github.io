@@ -4,13 +4,12 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Southern Charm
-X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-62185-2026-12-18@qqbn2020.github.io
-DTSTAMP:20261217T045646Z
-DTSTART:20261218T010000Z
-DTEND:20261218T020000Z
+UID:tv-62185-2026-12-17@qqbn2020.github.io
+DTSTAMP:20261217T085334Z
+DTSTART:20261217T200000
+DTEND:20261217T210000
 SUMMARY:[剧] Southern Charm S12E06 第 6 集
 DESCRIPTION:Bravo｜Go behind the walls of Charleston\, South Carolina's mo
  st aristocratic families and discover a world of exclusivity\, money and s
@@ -20,10 +19,10 @@ DESCRIPTION:Bravo｜Go behind the walls of Charleston\, South Carolina's mo
 CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-62185-2026-12-25@qqbn2020.github.io
-DTSTAMP:20261217T045646Z
-DTSTART:20261225T010000Z
-DTEND:20261225T020000Z
+UID:tv-62185-2026-12-24@qqbn2020.github.io
+DTSTAMP:20261217T085334Z
+DTSTART:20261224T200000
+DTEND:20261224T210000
 SUMMARY:[剧] Southern Charm S12E07
 DESCRIPTION:Bravo｜Go behind the walls of Charleston\, South Carolina's mo
  st aristocratic families and discover a world of exclusivity\, money and s
@@ -33,10 +32,10 @@ DESCRIPTION:Bravo｜Go behind the walls of Charleston\, South Carolina's mo
 CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-62185-2027-01-01@qqbn2020.github.io
-DTSTAMP:20261217T045646Z
-DTSTART:20270101T010000Z
-DTEND:20270101T020000Z
+UID:tv-62185-2026-12-31@qqbn2020.github.io
+DTSTAMP:20261217T085334Z
+DTSTART:20261231T200000
+DTEND:20261231T210000
 SUMMARY:[剧] Southern Charm S12E08
 DESCRIPTION:Bravo｜Go behind the walls of Charleston\, South Carolina's mo
  st aristocratic families and discover a world of exclusivity\, money and s
@@ -46,10 +45,10 @@ DESCRIPTION:Bravo｜Go behind the walls of Charleston\, South Carolina's mo
 CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-62185-2027-01-08@qqbn2020.github.io
-DTSTAMP:20261217T045646Z
-DTSTART:20270108T010000Z
-DTEND:20270108T020000Z
+UID:tv-62185-2027-01-07@qqbn2020.github.io
+DTSTAMP:20261217T085334Z
+DTSTART:20270107T200000
+DTEND:20270107T210000
 SUMMARY:[剧] Southern Charm S12E09
 DESCRIPTION:Bravo｜Go behind the walls of Charleston\, South Carolina's mo
  st aristocratic families and discover a world of exclusivity\, money and s

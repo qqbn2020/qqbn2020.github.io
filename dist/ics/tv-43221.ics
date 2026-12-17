@@ -4,14 +4,39 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Finding Your Roots
-X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-43221-2027-01-13@qqbn2020.github.io
-DTSTAMP:20261217T045646Z
-DTSTART:20270113T010000Z
-DTEND:20270113T015300Z
+UID:tv-43221-2027-01-12@qqbn2020.github.io
+DTSTAMP:20261217T085334Z
+DTSTART:20270112T200000
+DTEND:20270112T205300
 SUMMARY:[剧] Finding Your Roots S13E01 第 1 集
+DESCRIPTION:PBS｜Noted Harvard scholar Henry Louis Gates\, Jr.  has been h
+ elping people discover long-lost relatives hidden for generations within t
+ he branches of their family trees.  Professor Gates utilizes a team of gen
+ ealogists to reconstruct the paper trail left behind by our ancestors and 
+ the world’s leadin
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-43221-2027-01-19@qqbn2020.github.io
+DTSTAMP:20261217T085334Z
+DTSTART:20270119T200000
+DTEND:20270119T210000
+SUMMARY:[剧] Finding Your Roots S13E02 Legends
+DESCRIPTION:PBS｜Noted Harvard scholar Henry Louis Gates\, Jr.  has been h
+ elping people discover long-lost relatives hidden for generations within t
+ he branches of their family trees.  Professor Gates utilizes a team of gen
+ ealogists to reconstruct the paper trail left behind by our ancestors and 
+ the world’s leadin
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-43221-2027-01-26@qqbn2020.github.io
+DTSTAMP:20261217T085334Z
+DTSTART:20270126T200000
+DTEND:20270126T210000
+SUMMARY:[剧] Finding Your Roots S13E03 More Than Faith
 DESCRIPTION:PBS｜Noted Harvard scholar Henry Louis Gates\, Jr.  has been h
  elping people discover long-lost relatives hidden for generations within t
  he branches of their family trees.  Professor Gates utilizes a team of gen

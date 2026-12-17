@@ -4,13 +4,12 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Mysteries Unearthed with Danny Trejo
-X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-277573-2027-01-07@qqbn2020.github.io
-DTSTAMP:20261217T045646Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
+DTSTAMP:20261217T085334Z
+DTSTART:20270107T210000
+DTEND:20270107T214200
 SUMMARY:[剧] Mysteries Unearthed with Danny Trejo S03E01 第 1 集
 DESCRIPTION:History｜From dangerous explosives and deadly curses that put 
  everyday people at risk\, to treasures found in the unlikeliest of ways\, 
@@ -21,9 +20,9 @@ CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-277573-2027-01-14@qqbn2020.github.io
-DTSTAMP:20261217T045646Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
+DTSTAMP:20261217T085334Z
+DTSTART:20270114T210000
+DTEND:20270114T214200
 SUMMARY:[剧] Mysteries Unearthed with Danny Trejo S03E02 第 2 集
 DESCRIPTION:History｜From dangerous explosives and deadly curses that put 
  everyday people at risk\, to treasures found in the unlikeliest of ways\, 
@@ -34,9 +33,9 @@ CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-277573-2027-01-21@qqbn2020.github.io
-DTSTAMP:20261217T045646Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
+DTSTAMP:20261217T085334Z
+DTSTART:20270121T210000
+DTEND:20270121T214200
 SUMMARY:[剧] Mysteries Unearthed with Danny Trejo S03E03 第 3 集
 DESCRIPTION:History｜From dangerous explosives and deadly curses that put 
  everyday people at risk\, to treasures found in the unlikeliest of ways\, 
@@ -47,9 +46,9 @@ CATEGORIES:剧集
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-277573-2027-01-28@qqbn2020.github.io
-DTSTAMP:20261217T045646Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
+DTSTAMP:20261217T085334Z
+DTSTART:20270128T210000
+DTEND:20270128T214200
 SUMMARY:[剧] Mysteries Unearthed with Danny Trejo S03E04 第 4 集
 DESCRIPTION:History｜From dangerous explosives and deadly curses that put 
  everyday people at risk\, to treasures found in the unlikeliest of ways\, 

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Cinemassacre's Monster Madness
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-31206-2026-12-15@qqbn2020.github.io
+DTSTAMP:20261217T085334Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[剧] Cinemassacre's Monster Madness S20E06 第 6 集
+DESCRIPTION:YouTube｜In the series James Rolfe\, known for his role as Ang
+ ry Video Game Nerd\, reviews a horror movie in every single day of October
+ .
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

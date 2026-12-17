@@ -4,13 +4,12 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Customer Wars
-X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-214132-2026-12-16@qqbn2020.github.io
-DTSTAMP:20261217T045646Z
-DTSTART:20261216T030100Z
-DTEND:20261216T032200Z
+UID:tv-214132-2026-12-15@qqbn2020.github.io
+DTSTAMP:20261217T085334Z
+DTSTART:20261215T220100
+DTEND:20261215T222200
 SUMMARY:[剧] Customer Wars S09E17–E18 本日上线 2 集
 DESCRIPTION:A&E｜With supply chain shortages\, prices skyrocketing and mor
  e shoplifting than ever before\, positive customer relations are nearly im
