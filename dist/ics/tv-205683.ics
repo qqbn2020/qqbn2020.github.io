@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Chibiverse
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-205683-2027-01-09@qqbn2020.github.io
+DTSTAMP:20261217T170250Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:[剧] Chibiverse S05E01 第 1 集
+DESCRIPTION:Disney XD｜Join your fan-favorite Disney Branded Television ch
+ aracters as they host a showcase to celebrate their wild Chibi Tiny Tales 
+ adventures\, including Phineas and Ferb\, Cricket Green\, Anne Boonchuy\, 
+ Molly McGee\, Penny Proud and more.
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR
