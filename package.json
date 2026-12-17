@@ -8,9 +8,13 @@
     "fetch": "node scripts/fetch.js",
     "build": "node scripts/build.js",
     "demo": "node scripts/fetch.js --demo && node scripts/build.js",
+    "check": "node scripts/check.js",
     "serve": "node scripts/serve.js"
   },
   "engines": {
     "node": ">=20"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6"
   }
 }

@@ -39,6 +39,9 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
       - name: Restore TMDB response cache
         uses: actions/cache@v4
         with:
@@ -65,6 +68,9 @@ jobs:
           SITE_URL: ${{ vars.SITE_URL || (endsWith(github.event.repository.name, '.github.io') && format('https://{0}.github.io', github.repository_owner)) || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
         run: node scripts/build.js
 
+      - name: Verify built site
+        run: node scripts/check.js dist
+
       - name: Persist page archive
         # dist/ is git-tracked and built incrementally (old pages are kept).
         # Commit new/changed pages so the next checkout starts from them.
@@ -78,7 +84,17 @@ jobs:
             exit 0
           fi
           git commit -m "chore: update page archive [skip ci]"
-          git push origin HEAD:"${GITHUB_REF_NAME}"
+          pushed=0
+          for attempt in 1 2 3; do
+            if git push origin HEAD:"${GITHUB_REF_NAME}"; then pushed=1; break; fi
+            echo "::warning::archive push failed (attempt ${attempt}), syncing with remote and retrying"
+            git pull --rebase origin "${GITHUB_REF_NAME}" || { git rebase --abort || true; sleep 5; continue; }
+            sleep 5
+          done
+          if [ "$pushed" -ne 1 ]; then
+            echo "::error::failed to push page archive after retries"
+            exit 1
+          fi
 
       - uses: actions/configure-pages@v5
 

@@ -13,9 +13,10 @@ scripts/fetch.js     抓取 US 剧集剧集播出日期 + 美国院线电影 →
 scripts/build.js         归一化 + 预渲染整站 → dist/（增量：保留已有页面）
 scripts/snapshot-seed.js 一次性恢复工具：从线上 sitemap 抓取全部页面填充 dist/
 scripts/indexnow.js      部署后向 IndexNow（Bing 等）提交本轮变更页（分批，上限 1 万/批）
+scripts/check.js         构建后自检：必备产物、sitemap 对应文件、站内链接、ICS 格式
 scripts/serve.js         本地预览（dist 或 dist-demo 静态服务）
 dist/                    静态站 + 永久页面归档（纳入 git，增量累积，勿手动删）
-assets/                  styles.css / app.js / sw.js / favicon.svg / og-cover.png
+assets/                  styles.css / app.js / sw.js / favicon.svg / PWA 图标 / og-cover.png
 .github/workflows/       deploy.yml 定时增量构建部署 + dist 回写；keepalive.yml 防 60 天停用
 site.config.json         站点名、窗口长度、归属声明
 ```
@@ -24,12 +25,12 @@ site.config.json         站点名、窗口长度、归属声明
 
 - **原始美国播出时间**：全站显示美国本地的播出日期与时刻——日期取来源 `air_date`（TMDB/TVMaze 的美国当地日期），时刻取 TVMaze 的 `airtime`（美东/当地墙上时间，如 `21:00`），不做任何时区换算。抓取时仍从 TVMaze 保留精确 UTC 时刻（`airstamp` → `air_at`）作为存档，但不参与显示；没有时刻的条目（如电影、流媒体未公布时间的新集）只显示日期。日历订阅（`.ics`）用浮动时间输出同样的墙上时刻，任何时区的日历都显示同一个 `HH:mm`。全站不标注时区、不加额外提醒。
 - **首播 / 季终标记**：抓取时按季内集号判断首播集（E01）与季终集（当季最后一集），卡片、详情页与日历列表显示「首播」「季终」标签。
-- **我的追剧** `/follow/`：收藏存于 `localStorage`，页面读取 `data/entries.json` 渲染个人排期（即将播出 / 已播出），支持导出个人 `.ics`、导出/导入收藏码。
+- **我的追剧** `/follow/`：收藏存于 `localStorage`（同时保存标题/链接/海报快照，作品滚出抓取窗口后仍保留并显示「暂无排期」），页面读取 `data/entries.json` 渲染个人排期（即将播出 / 暂无排期 / 已播出），支持行内取消收藏、清空收藏、导出个人 `.ics`（按 RFC 5545 折行、使用实际时长）与导出/导入收藏码。
 - **全站搜索** `/search/`：读取 `data/search.json`，按中英文名、平台、类型检索，支持 `?q=` 参数。
 - **详情页**：同类型推荐、分享（系统分享或复制链接）、季数信息；列表页支持类型 chips 与按播出时间 / 评分 / 名称排序。
-- **外观与体验**：全站固定浅色主题（不提供暗黑模式）、移动端首屏压缩、海报不再叠加收藏按钮（收藏入口在详情页「收藏」与「只看收藏」筛选）、月历整格可点、跳转正文链接、订阅入口置于首页。
-- **PWA**：`manifest.webmanifest` + `sw.js`，支持添加到主屏幕与离线回退（network-first，缓存异常不影响线上更新）。
-- **SEO**：每页独立 `title` / `description`（详情页含中文名、原名、平台、季数、下一次播出时间与简介摘要），详情页输出 `TVSeries` / `Movie` + `BreadcrumbList` 结构化数据，每日页输出 `ItemList`，首页 `WebSite` 带 `SearchAction`；`follow/`、`search/`、`404.html` 设为 `noindex` 且不进入 sitemap；页脚提供内链导航。全站显示原始美国播出时间，不输出时区提示。
+- **外观与体验**：全站固定浅色主题（不提供暗黑模式）、移动端首屏压缩、海报不再叠加收藏按钮（收藏入口在详情页「收藏」与「只看收藏」筛选）、月历整格可点、跳转正文链接、订阅入口置于首页；首页筛选明确为「筛选本页排期」并提供全站搜索入口；平台名可点击进入对应平台页。
+- **PWA**：`manifest.webmanifest` + `sw.js`，提供 192/512 PNG 与 Apple Touch 图标；`sw.js` 缓存名随构建版本更新，页面/数据 network-first，静态资源 stale-while-revalidate，离线时回退到缓存页或离线提示。
+- **SEO**：每页独立 `title` / `description`（详情页含中文名、原名、平台、季数、下一次播出时间与简介摘要），详情页输出 `TVSeries` / `Movie` + `BreadcrumbList` 结构化数据，每日页输出 `ItemList`，首页 `WebSite` 带 `SearchAction`；`follow/`、`search/`、`404.html` 设为 `noindex` 且不进入 sitemap；页脚提供内链导航。详情页 `og:image` 优先使用大尺寸剧照并输出尺寸；sitemap `lastmod` 按页面内容指纹持久化，仅内容真实变化时更新。全站显示原始美国播出时间，不输出时区提示。
 
 ## 永久链接归档
 
@@ -39,7 +40,8 @@ site.config.json         站点名、窗口长度、归属声明
 
 - **sitemap 与归档解耦**：`sitemap.xml` 只列当前窗口的近期页（几百条，不会随归档无限增长）；历史页文件仍在 `dist/`、URL 照常可访问，只是不进 sitemap。这样规避了单文件 5 万 URL / 50 MB 的协议上限。
 - **IndexNow 增量提交**：`build.js` 对比构建前后的页面哈希，把真正变更的 URL 写入 `dist/data/changed.txt`（部署后为 `/data/changed.txt`，该目录被 gitignore，仅随部署发布）；`indexnow.js` 优先读它，仅在文件不可用时回退 sitemap，按每批 1 万条分批提交，不再静默截断尾部。每次构建部署后都提交，不漏变更。
-- **图片本地化不可省**：TMDB 图片 CDN 在中国大陆访问不稳定（实测直连超时），且历史页 HTML 固化的是 `img/xxx.jpg` 本地路径，删掉会导致历史页图片失效。`build.js` 构建时镜像海报到 `dist/img/`，失败才回退远程 URL。
+- **图片本地化不可省**：TMDB 图片 CDN 在中国大陆访问不稳定（实测直连超时），且历史页 HTML 固化的是本地路径，删掉会导致历史页图片失效。`build.js` 构建时镜像海报到 `dist/img/`，安装了 `sharp` 时优先转成 WebP（新页面使用 WebP；旧归档页引用的 `.jpg` 保留不删），未安装 `sharp` 时自动回落 JPEG，下载失败才回退远程 URL。
+- **sitemap lastmod 与增量指纹**：`dist/data/lastmod.json` 纳入 git，记录每个 URL 的内容指纹与 lastmod；指纹会忽略页脚构建时间，因此只有真实内容变化才更新 lastmod，`changed.txt` 也只列出真实变化页（避免每轮全量 IndexNow 提交）。
 - demo 构建输出到 `dist-demo/`（gitignored），绝不污染归档；本地预览用 `node scripts/serve.js 8080 dist-demo`。
 - 全局文件（首页 / feed / all.ics 等）每次构建更新为最新版本；历史详情页、按日/按月页面原样保留。
 - `dist/` 会持续增长（主要是图片，约每次几百 KB），这是永久链接的代价。仓库体积需留意。
@@ -50,9 +52,13 @@ site.config.json         站点名、窗口长度、归属声明
 ## 本地开发
 
 ```powershell
+# 安装依赖（sharp 用于 WebP 海报与图标处理；不装也能构建，只是回落 JPEG）
+npm install
+
 # 不需要网络、不需要 key 的版式预览（写入 dist-demo，不影响归档 dist/）
 node scripts/fetch.js --demo
 node scripts/build.js
+node scripts/check.js dist-demo       # 构建后自检
 node scripts/serve.js 8080 dist-demo   # http://localhost:8080
 
 # 走真实数据（需要能访问 api.themoviedb.org 的网络）
@@ -66,7 +72,7 @@ node scripts/build.js
 ## 首次发布清单
 
 1. 新建仓库（如 `tv-date`），推送到 `main`。
-2. 仓库 Settings → Secrets and variables → Actions，新增 `TMDB_TOKEN`（TMDB v4 Read Access Token）。
+2. 仓库 Settings → Secrets and variables → Actions，新增 `TMDB_TOKEN`（TMDB v4 Read Access Token）。`deploy.yml` 会先 `npm ci` 安装 `sharp`，构建后运行 `scripts/check.js` 自检，归档 push 失败时会自动 rebase 重试最多 3 次。
 3. Settings → Pages → Source 选择 **GitHub Actions**。
 4. Actions 页手动运行一次 `Build & Deploy`，确认抓取与部署成功。
 5. 之后每天 6 次（GitHub cron 为 UTC，固定每 4 小时：UTC 00:15 / 04:15 / 08:15 / 12:15 / 16:15 / 20:15；对应美东本地时间随夏令时浮动）自动更新。

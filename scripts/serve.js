@@ -13,7 +13,9 @@ const TYPES = {
 };
 
 http.createServer((req, res) => {
-  let p = decodeURIComponent(req.url.split('?')[0]);
+  let p;
+  try { p = decodeURIComponent(req.url.split('?')[0]); }
+  catch { res.writeHead(400, { 'content-type': 'text/plain' }); res.end('400'); return; }
   let file = path.join(ROOT, p);
   // block traversal: the resolved path must stay inside dist/
   if (!path.resolve(file).startsWith(ROOT + path.sep) && path.resolve(file) !== ROOT) {

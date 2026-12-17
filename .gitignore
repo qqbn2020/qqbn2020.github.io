@@ -10,6 +10,10 @@ node_modules/
 # data/ subdir is still ignored by the data/ rule below.
 dist-demo/
 data/
+# dist/data holds runtime data; keep only the tracked sitemap lastmod map
+!dist/data/
+dist/data/*
+!dist/data/lastmod.json
 .cache/
 *.log
 

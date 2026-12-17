@@ -11,10 +11,14 @@ loadEnv();
 const CONFIG = JSON.parse(fs.readFileSync(path.resolve('site.config.json'), 'utf8'));
 const RAW = JSON.parse(fs.readFileSync(path.resolve('data/raw.json'), 'utf8'));
 
+// optional image encoder: converts mirrored posters to WebP; falls back to JPEG
+let sharp = null;
+try { sharp = (await import('sharp')).default; } catch { /* sharp not installed */ }
+
 // content-hashed asset query so a cached styles.css can never serve stale CSS
 const ASSET_VER = (() => {
   const h = crypto.createHash('sha1');
-  for (const f of ['styles.css', 'app.js']) h.update(fs.readFileSync(path.resolve('assets', f)));
+  for (const f of ['styles.css', 'app.js', 'sw.js']) h.update(fs.readFileSync(path.resolve('assets', f)));
   return h.digest('hex').slice(0, 8);
 })();
 
@@ -28,6 +32,13 @@ const GENERATED_DATE = isoDateInTZ(TZ, new Date(RAW.generated_at));
 // Demo builds go to a throwaway directory so they never pollute the git-tracked
 // dist/ archive. Real builds write to dist/ incrementally (old pages are kept).
 const DIST = path.resolve(RAW.demo ? 'dist-demo' : 'dist');
+const LASTMOD_FILE = path.join(DIST, 'data', 'lastmod.json');
+
+// lastmod history: url → { h: content fingerprint, m: YYYY-MM-DD }
+let lastmodMap = {};
+try {
+  if (fs.existsSync(LASTMOD_FILE)) lastmodMap = JSON.parse(fs.readFileSync(LASTMOD_FILE, 'utf8')) || {};
+} catch { /* start fresh */ }
 
 const WEEK_CN = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
 const MONTH_CN = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十', '十一', '十二'];
@@ -41,6 +52,22 @@ const oneLine = (s = '') => String(s).replace(/\s+/g, ' ').trim();
 function slugify(s) {
   const out = String(s || '').toLowerCase().replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40);
   return out || 'x';
+}
+
+// slugify strips non-ASCII, so Chinese platform names ("院线") would all collapse to
+// "x" and overwrite each other — override known names, hash the rest
+const PLATFORM_SLUG_OVERRIDES = { '院线': 'cinema', '其他': 'other' };
+function platformSlug(name) {
+  if (PLATFORM_SLUG_OVERRIDES[name]) return PLATFORM_SLUG_OVERRIDES[name];
+  const s = slugify(name);
+  if (s && s !== 'x') return s;
+  return 'p' + crypto.createHash('sha1').update(String(name)).digest('hex').slice(0, 6);
+}
+
+// pages whose content differs only by the build timestamp must still count as unchanged
+const FOOTER_TIME_RE = /<time datetime="[^"]*">[^<]*<\/time>/g;
+function pageFingerprint(html) {
+  return crypto.createHash('sha1').update(String(html).replace(FOOTER_TIME_RE, '<time></time>')).digest('hex');
 }
 
 const weekdayOf = (iso) => WEEK_CN[new Date(iso + 'T00:00:00Z').getUTCDay()];
@@ -209,6 +236,36 @@ for (const e of entries) {
 const dates = [...byDate.keys()].sort();
 const months = [...new Set(dates.map(monthOf))].sort();
 
+// pre-indexed lookups (avoid O(titles × entries) scans during page generation)
+const entriesByKey = new Map();
+for (const e of entries) {
+  if (!entriesByKey.has(e.key)) entriesByKey.set(e.key, []);
+  entriesByKey.get(e.key).push(e);
+}
+const nextByKey = new Map(); // first entry on/after TODAY per title (entries are date-sorted)
+for (const e of entries) {
+  if (e.date >= TODAY && !nextByKey.has(e.key)) nextByKey.set(e.key, e);
+}
+
+// platforms with a dedicated page (≥3 entries in the current window)
+const platformPages = new Set();
+{
+  const counts = new Map();
+  for (const e of entries) {
+    const p = e.platform || '其他';
+    counts.set(p, (counts.get(p) || 0) + 1);
+  }
+  for (const [p, n] of counts) if (n >= 3) platformPages.add(p);
+}
+
+function platformLabel(name, root) {
+  if (!name) return '';
+  const text = esc(name);
+  return platformPages.has(name)
+    ? `<a href="${root}platform/${platformSlug(name)}/">${text}</a>`
+    : text;
+}
+
 /* ------------------------------------------------------------------ */
 /* layout                                                              */
 /* ------------------------------------------------------------------ */
@@ -246,12 +303,15 @@ const ogDefault = () => {
 function layout({
   title, desc, url, root = './', body, cls = '', jsonld = null, image = '', type = 'website',
   robots = 'index,follow,max-image-preview:large,max-snippet:-1',
-  fullTitle = '',
+  fullTitle = '', imageW = 0, imageH = 0,
 }) {
   const pageTitle = fullTitle || (title ? `${title} · ${CONFIG.name}` : `${CONFIG.name} · ${CONFIG.tagline}`);
   const canonical = SITE_URL ? `<link rel="canonical" href="${SITE_URL}/${url}">` : '';
   const cover = path.resolve('assets/og-cover.png');
-  const ogImg = image || (SITE_URL && fs.existsSync(cover) ? `${SITE_URL}/assets/og-cover.png` : ogDefault());
+  const useCover = !image && SITE_URL && fs.existsSync(cover);
+  const ogImg = image || (useCover ? `${SITE_URL}/assets/og-cover.png` : ogDefault());
+  const ogW = image ? imageW : (useCover ? 1200 : 342);
+  const ogH = image ? imageH : (useCover ? 630 : 513);
   const active = activeKey(url);
   return `<!doctype html>
 <html lang="${CONFIG.lang}">
@@ -270,7 +330,9 @@ function layout({
 <meta property="og:description" content="${esc(desc)}">
 ${SITE_URL ? `<meta property="og:url" content="${SITE_URL}/${url}">` : ''}
 ${ogImg ? `<meta property="og:image" content="${esc(ogImg)}">
-<meta property="og:image:alt" content="${esc(pageTitle)}">` : ''}
+${ogW && ogH ? `<meta property="og:image:width" content="${ogW}">
+<meta property="og:image:height" content="${ogH}">
+` : ''}<meta property="og:image:alt" content="${esc(pageTitle)}">` : ''}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(pageTitle)}">
 <meta name="twitter:description" content="${esc(desc)}">
@@ -281,7 +343,7 @@ ${canonical}
 <link rel="alternate" type="application/rss+xml" title="${esc(CONFIG.name)}" href="${root}feed.xml">
 <link rel="manifest" href="${root}manifest.webmanifest">
 <link rel="icon" href="${root}assets/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="${root}assets/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="${root}assets/apple-touch-icon.png">
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
 <body class="${cls}">
@@ -316,6 +378,7 @@ ${body}
     </div>` : ''}
   </div>
 </footer>
+<div class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 <script src="${root}assets/app.js?v=${ASSET_VER}" defer></script>
 </body>
 </html>`;
@@ -324,10 +387,10 @@ ${body}
 /* ------------------------------------------------------------------ */
 /* components                                                          */
 /* ------------------------------------------------------------------ */
-function posterBlock(item, root, size = '') {
+function posterBlock(item, root, { eager = false } = {}) {
   const src = item.localPoster ? `${root}${item.localPoster}` : item.poster;
   if (src) {
-    return `<img class="poster-img" src="${esc(src)}" alt="${esc(item.title)} 海报" loading="lazy" decoding="async">`;
+    return `<img class="poster-img" src="${esc(src)}" alt="${esc(item.title)} 海报" width="342" height="513"${eager ? ' loading="eager" fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
   }
   return `<div class="poster-img ph" aria-hidden="true"><span>${esc((item.title || '?').slice(0, 1))}</span></div>`;
 }
@@ -360,7 +423,7 @@ function card(e, root, { showDate = false } = {}) {
     <div class="meta">
       ${showDate ? `<span class="tag date">${fmtShort(e.date)} ${weekdayOf(e.date)}</span>` : ''}
       ${statusTags(e)}
-      ${e.platform ? `<span class="meta-plat">${esc(e.platform)}</span>` : ''}
+      ${e.platform ? `<span class="meta-plat">${platformLabel(e.platform, root)}</span>` : ''}
       ${e.vote ? `<span class="meta-rate">★ ${Number(e.vote).toFixed(1)}</span>` : ''}
     </div>
   </div>
@@ -368,7 +431,7 @@ function card(e, root, { showDate = false } = {}) {
 }
 
 function titleCard(t, root) {
-  const next = entries.find((e) => e.key === t.key && e.date >= TODAY);
+  const next = nextByKey.get(t.key);
   const line2 = t.titleAlt || t.genres.slice(0, 3).join(' · ');
   return `<article class="card" data-item data-type="${t.type}" data-key="${t.key}" data-genres="${esc((t.genres || []).join(','))}" data-vote="${t.vote || 0}" data-next="${next ? next.date : '9999'}" data-name="${esc((t.title + ' ' + (t.titleAlt || '')).toLowerCase())}" data-title="${esc((t.title + ' ' + (t.titleAlt || '')).toLowerCase())}">
   <a class="poster${t.poster ? '' : ' empty'}" href="${root}${t.url}" aria-label="${esc(t.title)}">
@@ -381,7 +444,7 @@ function titleCard(t, root) {
     <div class="meta">
       ${next ? `<span class="tag date">${fmtShort(next.date)}</span>` : '<span class="tag">暂无排期</span>'}
       ${next ? statusTags(next) : ''}
-      ${t.platform ? `<span class="meta-plat">${esc(t.platform)}</span>` : ''}
+      ${t.platform ? `<span class="meta-plat">${platformLabel(t.platform, root)}</span>` : ''}
       ${t.vote ? `<span class="meta-rate">★ ${Number(t.vote).toFixed(1)}</span>` : ''}
     </div>
   </div>
@@ -401,21 +464,47 @@ async function mirrorPosters() {
   const list = [...titles.values()].filter((t) => t.poster);
   let cursor = 0;
 
+  async function toWebp(buf) {
+    if (!sharp) return null;
+    try {
+      const out = await sharp(buf).webp({ quality: 74, effort: 4 }).toBuffer();
+      return out.length > 2000 ? out : null;
+    } catch { return null; }
+  }
+
   async function worker() {
     while (cursor < list.length) {
       const t = list[cursor++];
-      const file = path.join(IMG_DIR, `${t.key}.jpg`);
+      const webpFile = path.join(IMG_DIR, `${t.key}.webp`);
+      const jpgFile = path.join(IMG_DIR, `${t.key}.jpg`);
       try {
-        if (fs.existsSync(file) && fs.statSync(file).size > 2000) {
-          t.localPoster = `img/${t.key}.jpg`;
+        if (fs.existsSync(webpFile) && fs.statSync(webpFile).size > 2000) {
+          t.localPoster = `img/${t.key}.webp`;
+          continue;
+        }
+        if (fs.existsSync(jpgFile) && fs.statSync(jpgFile).size > 2000) {
+          // legacy JPEG from earlier builds: keep it for archived pages, add WebP for new pages
+          const webp = sharp ? await toWebp(fs.readFileSync(jpgFile)) : null;
+          if (webp) {
+            fs.writeFileSync(webpFile, webp);
+            t.localPoster = `img/${t.key}.webp`;
+          } else {
+            t.localPoster = `img/${t.key}.jpg`;
+          }
           continue;
         }
         const res = await fetch(t.poster, { signal: AbortSignal.timeout(20000) });
         if (!res.ok) continue;
         const buf = Buffer.from(await res.arrayBuffer());
         if (buf.length < 2000) continue;
-        fs.writeFileSync(file, buf);
-        t.localPoster = `img/${t.key}.jpg`;
+        const webp = await toWebp(buf);
+        if (webp) {
+          fs.writeFileSync(webpFile, webp);
+          t.localPoster = `img/${t.key}.webp`;
+        } else {
+          fs.writeFileSync(jpgFile, buf);
+          t.localPoster = `img/${t.key}.jpg`;
+        }
       } catch { /* keep the remote URL */ }
     }
   }
@@ -427,7 +516,7 @@ async function mirrorPosters() {
     const t = titles.get(e.key);
     if (t?.localPoster) { e.localPoster = t.localPoster; mirrored++; }
   }
-  console.log(`posters mirrored: ${mirrored}/${entries.length}`);
+  console.log(`posters mirrored: ${mirrored}/${entries.length}${sharp ? '' : ' (JPEG fallback: sharp not installed)'}`);
 }
 
 const absImg = (t) => (t?.localPoster && SITE_URL ? `${SITE_URL}/${t.localPoster}` : (t?.poster || ''));
@@ -452,7 +541,7 @@ function daySection(date, root, { showDate = true } = {}) {
 </section>`;
 }
 
-function filterBar({ types = ['tv', 'movie'], genres = [], sort = false } = {}) {
+function filterBar({ types = ['tv', 'movie'], genres = [], sort = false, placeholder = '筛选本页作品' } = {}) {
   const label = { all: '全部', tv: '剧集', movie: '电影', follow: '只看收藏' };
   const keys = ['all', ...types, 'follow'];
   return `<div class="filters" data-filterable>
@@ -467,7 +556,7 @@ function filterBar({ types = ['tv', 'movie'], genres = [], sort = false } = {}) 
         <option value="name">按名称</option>
       </select></label>` : ''}
       <div class="search">
-        <input type="search" placeholder="搜索剧名 / 电影 / 集名" data-search aria-label="搜索">
+        <input type="search" placeholder="${esc(placeholder)}" data-search aria-label="筛选本页">
       </div>
     </div>
   </div>
@@ -489,7 +578,7 @@ const promoOn = PROMO.enabled !== false && !!PROMO.qr;
 /* ------------------------------------------------------------------ */
 // index
 function buildIndex() {
-  const next7 = dates.filter((d) => d >= TODAY && d <= addDays(TODAY, 6));
+  const next7 = dates.filter((d) => d > TODAY && d <= addDays(TODAY, 7));
   const todayList = byDate.get(TODAY) || [];
   const tvToday = todayList.filter((e) => e.type === 'tv').length;
   const mvToday = todayList.filter((e) => e.type === 'movie').length;
@@ -512,13 +601,13 @@ function buildIndex() {
   </div>
 </section>
 
-${filterBar()}
-<div class="hint-row"><span class="hint">按播出日期排列，点击日期查看当天全部条目</span></div>
+${filterBar({ placeholder: '筛选本页排期' })}
+<div class="hint-row"><span class="hint">按播出日期排列，点击日期查看当天全部条目 · <a href="search/">全站搜索 →</a></span></div>
 
 ${todayList.length ? daySection(TODAY, './') : `<section class="dayblock"><div class="dayhead"><h2 class="dhead"><span class="dnum">今天没有排期</span></h2></div><p class="muted">今天没有抓取到播出条目，可以看接下来的排期。</p></section>`}
 
 <h2 class="section-title">接下来一周</h2>
-${next7.filter((d) => d !== TODAY).map((d) => daySection(d, './')).join('') || '<p class="muted">暂无数据</p>'}
+${next7.map((d) => daySection(d, './')).join('') || '<p class="muted">暂无数据</p>'}
 
 <p class="more-link"><a href="calendar/${monthOf(TODAY)}/">查看完整月历 →</a> <a href="tv/">全部剧集 →</a> <a href="movie/">全部电影 →</a></p>
 ${compareLine()}`;
@@ -636,7 +725,7 @@ function buildDays() {
   ${homeNav}
   ${nextNav}
 </div>
-${filterBar()}
+${filterBar({ placeholder: '筛选本页条目' })}
 <div class="cards day-cards">${list.map((e) => card(e, '../../', { showDate: false })).join('')}</div>
 ${compareLine()}`;
 
@@ -670,10 +759,17 @@ ${compareLine()}`;
 
 // title page
 function buildTitles() {
+  const byGenre = new Map();
+  for (const x of titles.values()) {
+    for (const g of x.genres || []) {
+      if (!byGenre.has(g)) byGenre.set(g, new Set());
+      byGenre.get(g).add(x);
+    }
+  }
   for (const t of titles.values()) {
-    const list = byDate.size ? entries.filter((e) => e.key === t.key) : [];
+    const list = entriesByKey.get(t.key) || [];
     if (!list.length) continue;
-    const next = list.find((e) => e.date >= TODAY) || list[list.length - 1];
+    const next = nextByKey.get(t.key) || list[list.length - 1];
     const isMovie = t.type === 'movie';
     const jsonld = [{
       '@context': 'https://schema.org',
@@ -706,18 +802,29 @@ function buildTitles() {
     const pageDesc = isMovie
       ? `《${t.title}》${t.titleAlt ? `（${t.titleAlt}）` : ''}是一部${genreText}电影${t.first ? `，${fmtCN(t.first)}院线上映` : ''}${t.vote ? `，评分 ${Number(t.vote).toFixed(1)}` : ''}。${overlap.slice(0, 100)}`
       : `《${t.title}》${t.titleAlt ? `（${t.titleAlt}）` : ''}是${t.platform}出品的${genreText ? genreText + '类' : ''}剧集${t.seasons ? `，共 ${t.seasons} 季` : ''}。${nextInfo}${overlap.slice(0, 100)}`;
-    const related = [...titles.values()]
-      .filter((x) => x.key !== t.key && x.type === t.type && x.genres.some((g) => t.genres.includes(g)))
+    const candidates = new Set();
+    for (const g of t.genres || []) {
+      for (const x of byGenre.get(g) || []) if (x.key !== t.key && x.type === t.type) candidates.add(x);
+    }
+    const related = [...candidates]
       .map((x) => ({ x, shared: x.genres.filter((g) => t.genres.includes(g)).length }))
       .sort((a, b) => b.shared - a.shared || (b.x.vote || 0) - (a.x.vote || 0))
       .slice(0, 4)
       .map(({ x }) => x);
+    const followAttrs = [
+      `data-follow="${t.key}"`,
+      `data-follow-title="${esc(t.title)}"`,
+      `data-follow-url="${esc(t.url)}"`,
+      `data-follow-type="${t.type}"`,
+      `data-follow-platform="${esc(t.platform)}"`,
+      `data-follow-poster="${esc(t.localPoster || t.poster || '')}"`,
+    ].join(' ');
 
     const body = `
 <section class="title-hero">
-  <div class="title-poster">${posterBlock(t, '../../')}</div>
+  <div class="title-poster">${posterBlock(t, '../../', { eager: true })}</div>
   <div class="title-info">
-    <p class="crumb"><a href="../../${isMovie ? 'movie' : 'tv'}/">${isMovie ? '电影' : '剧集'}</a> / ${esc(t.platform)}</p>
+    <p class="crumb"><a href="../../${isMovie ? 'movie' : 'tv'}/">${isMovie ? '电影' : '剧集'}</a> / ${platformLabel(t.platform, '../../')}</p>
     <h1>${esc(t.title)}</h1>
     ${t.titleAlt ? `<p class="origin">${esc(t.titleAlt)}</p>` : ''}
     <div class="meta big">
@@ -730,7 +837,7 @@ function buildTitles() {
     </div>
     <p class="overview">${esc(t.overview || '暂无简介。')}</p>
     <div class="actions">
-      <button class="star-btn" data-follow="${t.key}" aria-pressed="false">☆ 收藏</button>
+      <button class="star-btn" ${followAttrs} aria-pressed="false">☆ 收藏</button>
       <a class="btn" href="../../ics/${t.key}.ics" download>下载日历 (.ics)</a>
       <button class="btn ghost" data-share data-url="${esc(shareUrl)}" data-title="${esc(t.title)}">分享</button>
       ${t.homepage ? `<a class="btn ghost" href="${esc(t.homepage)}" target="_blank" rel="noopener nofollow">TMDB 页面</a>` : ''}
@@ -746,7 +853,7 @@ function buildTitles() {
       <span class="row-sub">${esc(e.type === 'movie' ? '院线上映' : e.sub)}${e.time ? ` · ${e.time}` : ''}</span>
       <span class="row-ep">${esc(e.type === 'movie' ? '' : e.epTitle)}</span>
     </div>
-    <span class="row-tags">${statusTags(e)}</span>
+    <span class="row-status">${statusTags(e)}</span>
     <span class="row-rel">${relDay(e.date)}</span>
   </div>`).join('')}
 </div>
@@ -754,11 +861,16 @@ ${next ? `<p class="next-hint">${next.date >= TODAY ? '下一次：' : '最近�
 ${related.length ? `<h2 class="section-title">更多${isMovie ? '电影' : '剧集'}</h2>
 <div class="cards">${related.map((x) => titleCard(x, '../../')).join('')}</div>` : ''}`;
 
+    // large social preview: prefer the 16:9 backdrop over the small poster
+    const ogImage = t.backdrop || t.poster || '';
+    const ogW = t.backdrop ? 780 : (t.poster ? 342 : 0);
+    const ogH = t.backdrop ? 439 : (t.poster ? 513 : 0);
     writePage(t.url, layout({
       title: `${t.title} ${isMovie ? '上映日期与排片信息' : '播出时间表与更新时间'}`,
       desc: pageDesc,
       url: t.url, root: '../../', body, jsonld, cls: 'page-title',
-      image: absImg(t), type: isMovie ? 'video.movie' : 'video.tv_show',
+      image: ogImage, imageW: ogW, imageH: ogH,
+      type: isMovie ? 'video.movie' : 'video.tv_show',
     }));
     pagesIndex.push({ url: t.url, lastmod: GENERATED_DATE, priority: '0.7' });
   }
@@ -766,10 +878,9 @@ ${related.length ? `<h2 class="section-title">更多${isMovie ? '电影' : '剧�
 
 // index pages for tv / movie
 function buildTypeIndex(type) {
+  const nextDate = (t) => (nextByKey.get(t.key) || {}).date || '9999';
   const list = [...titles.values()].filter((t) => t.type === type).sort((a, b) => {
-    const na = (entries.find((e) => e.key === a.key && e.date >= TODAY) || {}).date || '9999';
-    const nb = (entries.find((e) => e.key === b.key && e.date >= TODAY) || {}).date || '9999';
-    return na.localeCompare(nb) || b.title.localeCompare(a.title);
+    return nextDate(a).localeCompare(nextDate(b)) || b.title.localeCompare(a.title);
   });
 
   const heading = type === 'tv' ? '在播剧集' : '新上映电影';
@@ -788,7 +899,7 @@ function buildTypeIndex(type) {
   <h1>${heading}</h1>
   <p class="muted">${lead}</p>
 </section>
-${filterBar({ types: [type], genres, sort: true })}
+${filterBar({ types: [type], genres, sort: true, placeholder: '筛选本页作品' })}
 <div class="cards" data-filterable data-sortable>
   ${list.map((t) => titleCard(t, '../')).join('')}
 </div>
@@ -815,16 +926,6 @@ ${compareLine()}
 }
 
 // platform pages
-// slugify strips non-ASCII, so Chinese platform names ("院线") would all collapse to
-// "x" and overwrite each other — override known names, hash the rest
-const PLATFORM_SLUG_OVERRIDES = { '院线': 'cinema', '其他': 'other' };
-function platformSlug(name) {
-  if (PLATFORM_SLUG_OVERRIDES[name]) return PLATFORM_SLUG_OVERRIDES[name];
-  const s = slugify(name);
-  if (s && s !== 'x') return s;
-  return 'p' + crypto.createHash('sha1').update(String(name)).digest('hex').slice(0, 6);
-}
-
 function buildPlatforms() {
   const map = new Map();
   for (const e of entries) {
@@ -833,10 +934,15 @@ function buildPlatforms() {
     map.get(p).push(e);
   }
   for (const [platform, list] of map) {
-    if (list.length < 3) continue;
+    if (!platformPages.has(platform)) continue;
     const slug = platformSlug(platform);
     const url = `platform/${slug}/`;
-    const platformDays = dates.filter((d) => list.some((e) => e.date === d));
+    const byDay = new Map();
+    for (const e of list) {
+      if (!byDay.has(e.date)) byDay.set(e.date, []);
+      byDay.get(e.date).push(e);
+    }
+    const platformDays = [...byDay.keys()].sort();
     const body = `
 <section class="page-head">
   <p class="crumb"><a href="../../">首页</a> / 平台</p>
@@ -844,7 +950,7 @@ function buildPlatforms() {
   <p class="muted">共 ${list.length} 条排期 · ${platformDays.length} 个播出日</p>
 </section>
 ${platformDays.map((d) => {
-  const dayList = list.filter((e) => e.date === d);
+  const dayList = byDay.get(d);
   return `<section class="dayblock">
   <div class="dayhead">
     <h2 class="dhead"><a class="dlink" href="../../day/${d}/"><span class="dnum">${fmtShort(d)}</span><span class="dweek">${weekdayOf(d)}</span></a></h2>
@@ -970,7 +1076,7 @@ function buildAbout() {
 /* ------------------------------------------------------------------ */
 function icsDate(iso) { return iso.replace(/-/g, ''); }
 function icsEscape(s = '') {
-  return String(s).replace(/\\/g, '\\\\').replace(/\n/g, '\\n').replace(/,/g, '\\,').replace(/;/g, '\\;');
+  return String(s).replace(/\\/g, '\\\\').replace(/\r?\n/g, '\\n').replace(/,/g, '\\,').replace(/;/g, '\\;');
 }
 
 // RFC 5545 §3.1 — fold content lines longer than 75 octets
@@ -1039,7 +1145,7 @@ function buildIcs() {
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
     `X-WR-CALNAME:${icsEscape(name)}`,
-    'X-WR-TIMEZONE:America/New_York',
+    // no X-WR-TIMEZONE: DTSTART values are floating wall-clock times (see icsFloating)
     'REFRESH-INTERVAL;VALUE=DURATION:PT12H',
   ].map(foldLine).join('\r\n');
 
@@ -1057,7 +1163,7 @@ function buildIcs() {
   }
 
   for (const t of titles.values()) {
-    const list = entries.filter((e) => e.key === t.key);
+    const list = entriesByKey.get(t.key) || [];
     if (!list.length) continue;
     writeIcs(`ics/${t.key}.ics`, head(`${CONFIG.name} · ${t.title}`) + '\r\n' + list.map((e) => icsEvent(e, host)).join('\r\n'));
   }
@@ -1091,6 +1197,22 @@ ${items}
   fs.writeFileSync(path.join(DIST, 'feed.xml'), xml);
 }
 
+// Keep lastmod stable across builds unless the page content really changed.
+// The footer build timestamp is normalized out by pageFingerprint().
+function updateLastmods() {
+  const next = {};
+  for (const p of pagesIndex) {
+    const rel = p.url === 'index.html' ? 'index.html' : `${p.url}index.html`;
+    const file = path.join(DIST, rel);
+    const h = fs.existsSync(file) ? pageFingerprint(fs.readFileSync(file, 'utf8')) : '';
+    const prev = lastmodMap[p.url];
+    if (prev && prev.h === h && prev.m) p.lastmod = prev.m;
+    next[p.url] = { h, m: p.lastmod };
+  }
+  fs.mkdirSync(path.join(DIST, 'data'), { recursive: true });
+  fs.writeFileSync(LASTMOD_FILE, JSON.stringify(next));
+}
+
 function buildSitemap() {
   const base = SITE_URL || '';
   // Only current-window pages go into the sitemap. Historical pages keep their
@@ -1121,7 +1243,7 @@ function snapshotExistingPages() {
       if (ent.name !== 'index.html') continue;
       const rel = path.relative(DIST, p).replace(/\\/g, '/');
       const url = rel === 'index.html' ? 'index.html' : rel.replace(/index\.html$/, '');
-      previousHashes.set(url, crypto.createHash('sha1').update(fs.readFileSync(p)).digest('hex'));
+      previousHashes.set(url, pageFingerprint(fs.readFileSync(p, 'utf8')));
     }
   };
   walk(DIST);
@@ -1133,7 +1255,7 @@ function buildChangedList() {
     const rel = url === 'index.html' ? 'index.html' : `${url}index.html`;
     const file = path.join(DIST, rel);
     const hash = fs.existsSync(file)
-      ? crypto.createHash('sha1').update(fs.readFileSync(file)).digest('hex') : '';
+      ? pageFingerprint(fs.readFileSync(file, 'utf8')) : '';
     if (previousHashes.get(url) !== hash) changed.push(url);
   }
   fs.mkdirSync(path.join(DIST, 'data'), { recursive: true });
@@ -1150,7 +1272,7 @@ function buildData() {
     date: e.date, time: e.time || '', air_at: e.airAt || '',
     premiere: !!e.premiere, finale: !!e.finale,
     platform: e.platform, poster: e.localPoster || e.poster || '', url: e.url,
-    vote: e.vote || 0, genres: e.genres || [],
+    vote: e.vote || 0, runtime: e.runtime || 0, genres: e.genres || [],
   }));
   fs.mkdirSync(path.join(DIST, 'data'), { recursive: true });
   fs.writeFileSync(path.join(DIST, 'data/entries.json'), JSON.stringify({
@@ -1162,7 +1284,7 @@ function buildData() {
 
   // compact index for the site-wide search page
   const search = [...titles.values()].map((t) => {
-    const next = entries.find((e) => e.key === t.key && e.date >= TODAY);
+    const next = nextByKey.get(t.key);
     return {
       t: t.title, a: t.titleAlt || '', u: t.url, k: t.key, y: t.type,
       p: t.platform, v: t.vote || 0, g: (t.genres || []).join(' '),
@@ -1173,17 +1295,42 @@ function buildData() {
   fs.writeFileSync(path.join(DIST, 'data/search.json'), JSON.stringify(search));
 }
 
+function minifyCss(css) {
+  return css
+    .replace(/\/\*[\s\S]*?\*\//g, '')
+    .replace(/\s+/g, ' ')
+    .replace(/\s*([{}:;,])\s*/g, '$1')
+    .replace(/;}/g, '}')
+    .trim();
+}
+
+// conservative JS minify: strip block comments, indentation and blank lines
+// (keeps newlines so ASI behavior is unchanged)
+function minifyJs(js) {
+  return js
+    .replace(/\/\*[\s\S]*?\*\//g, '')
+    .split(/\r?\n/)
+    .map((l) => l.trim())
+    .filter(Boolean)
+    .join('\n');
+}
+
 function copyAssets() {
   const src = path.resolve('assets');
   const dst = path.join(DIST, 'assets');
   fs.mkdirSync(dst, { recursive: true });
   for (const f of fs.readdirSync(src)) {
-    fs.copyFileSync(path.join(src, f), path.join(dst, f));
+    const from = path.join(src, f);
+    const to = path.join(dst, f);
+    if (f === 'styles.css') fs.writeFileSync(to, minifyCss(fs.readFileSync(from, 'utf8')));
+    else if (f === 'app.js') fs.writeFileSync(to, minifyJs(fs.readFileSync(from, 'utf8')));
+    else if (f !== 'sw.js') fs.copyFileSync(from, to); // root sw.js is versioned in buildPwa()
   }
 }
 
 function buildPwa() {
   const manifest = {
+    id: './',
     name: `${CONFIG.name} · ${CONFIG.tagline}`,
     short_name: CONFIG.name,
     description: CONFIG.description,
@@ -1194,12 +1341,17 @@ function buildPwa() {
     background_color: '#f7f8fb',
     theme_color: '#b05a00',
     icons: [
+      { src: './assets/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+      { src: './assets/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
       { src: './assets/favicon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' },
     ],
   };
   fs.writeFileSync(path.join(DIST, 'manifest.webmanifest'), JSON.stringify(manifest));
   const sw = path.resolve('assets/sw.js');
-  if (fs.existsSync(sw)) fs.copyFileSync(sw, path.join(DIST, 'sw.js'));
+  if (fs.existsSync(sw)) {
+    const src = fs.readFileSync(sw, 'utf8').replace(/__CACHE_VERSION__/g, ASSET_VER);
+    fs.writeFileSync(path.join(DIST, 'sw.js'), src);
+  }
 }
 
 function build404() {
@@ -1220,13 +1372,15 @@ h1{font-size:22px;font-weight:500;margin:16px 0 8px}
 p{color:#5f5e5a;margin:0 0 24px}
 a{display:inline-block;padding:10px 24px;border:1px solid #d3d1c7;border-radius:10px;color:inherit;text-decoration:none}
 a:hover{border-color:#888780}
+a+a{margin-left:8px}
 </style>
 </head>
 <body>
 <div class="box">
   <h1>页面不存在</h1>
-  <p>链接可能输错了，或者页面已被移动。可以回首页看看今天的排期。</p>
+  <p>链接可能输错了，或者页面已被移动。可以回首页看看今天的排期，或者搜索想找的作品。</p>
   <a href="/">回到首页</a>
+  <a href="/search/">搜索作品</a>
 </div>
 </body>
 </html>`;
@@ -1257,6 +1411,7 @@ buildSearch();
 buildAbout();
 buildIcs();
 buildFeed();
+updateLastmods();
 buildSitemap();
 buildData();
 buildPwa();

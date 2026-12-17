@@ -279,8 +279,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
   grid-template-columns: repeat(auto-fill, minmax(16.2rem, 1fr));
   gap: 0.75rem;
 }
-.cards.tight { gap: 0.6rem; }
-
 .card {
   position: relative;
   display: grid;
@@ -320,7 +318,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   position: absolute;
   left: 0.28rem;
   bottom: 0.28rem;
-  font-size: 0.625rem;
+  font-size: 0.6875rem;
   line-height: 1.5;
   padding: 0.04rem 0.4rem;
   border-radius: 0.3rem;
@@ -343,13 +341,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .ep-title .time { color: var(--accent); font-variant-numeric: tabular-nums; font-weight: 600; }
 .meta { display: flex; align-items: center; gap: 0.35rem; flex-wrap: wrap; row-gap: 0.25rem; margin-top: auto; padding-top: 0.4rem; }
 .tag {
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   line-height: 1.55;
   color: var(--text-2);
   background: var(--panel-2);
   border: 1px solid var(--line);
   border-radius: 0.32rem;
-  padding: 0.02rem 0.38rem;
+  padding: 0.02rem 0.4rem;
   white-space: nowrap;
 }
 .tag.net { color: var(--tv); border-color: rgba(var(--tv-rgb), 0.28); max-width: 7.5rem; overflow: hidden; text-overflow: ellipsis; }
@@ -357,8 +355,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .tag.date { color: var(--ok); border-color: rgba(var(--ok-rgb), 0.28); }
 .tag.pre { color: var(--ok); border-color: rgba(var(--ok-rgb), 0.35); background: rgba(var(--ok-rgb), 0.08); }
 .tag.fin { color: var(--mv); border-color: rgba(var(--mv-rgb), 0.3); background: rgba(var(--mv-rgb), 0.07); }
-.meta-plat { font-size: 0.6875rem; color: var(--muted); max-width: 7.5rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.meta-rate { font-size: 0.6875rem; color: var(--accent); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.meta-plat { font-size: 0.75rem; color: var(--muted); max-width: 7.5rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.meta-plat a { color: inherit; }
+.meta-plat a:hover { color: var(--accent); }
+.meta-rate { font-size: 0.75rem; color: var(--accent); font-variant-numeric: tabular-nums; white-space: nowrap; }
 
 /* legacy: older archived pages still contain a poster star button and the
    pre-toolbar filter markup — keep them tidy without regenerating those pages */
@@ -447,16 +447,16 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .cell-d { font-size: 0.8125rem; font-weight: 600; color: var(--text-2); display: inline-block; width: 1.5rem; text-align: center; border-radius: 0.3rem; flex: none; }
 .cell.is-today .cell-d { background: var(--accent); color: #ffffff; }
 .mini-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.22rem; overflow: hidden; }
-.mini { display: flex; align-items: baseline; justify-content: space-between; gap: 0.3rem; line-height: 1.3; font-size: 0.6875rem; }
+.mini { display: flex; align-items: baseline; justify-content: space-between; gap: 0.3rem; line-height: 1.3; font-size: 0.75rem; }
 .mini:hover .mini-t { color: var(--accent); }
 .mini-t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; color: var(--text-2); transition: color 0.15s; }
-.mini em { font-style: normal; color: var(--muted); font-size: 0.625rem; flex: none; }
+.mini em { font-style: normal; color: var(--muted); font-size: 0.6875rem; flex: none; }
 .mini.movie .mini-t { color: var(--mv); }
 .mini.movie em { display: none; }
-.more { margin-top: auto; font-size: 0.625rem; color: var(--muted); }
+.more { margin-top: auto; font-size: 0.6875rem; color: var(--muted); }
 .cell-count {
   display: none;
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   color: var(--accent);
   border: 1px solid var(--accent-line);
   border-radius: 99rem;
@@ -513,7 +513,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .row-main { display: flex; flex-direction: column; min-width: 0; }
 .row-sub { font-size: 0.8125rem; color: var(--accent); line-height: 1.45; }
 .row-ep { font-size: 0.8125rem; color: var(--text-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; line-height: 1.45; }
-.row-tags { display: flex; gap: 0.25rem; flex-shrink: 0; justify-content: flex-end; }
+.row-status { display: flex; gap: 0.25rem; flex-shrink: 0; justify-content: flex-end; }
 .row-rel { font-size: 0.75rem; color: var(--muted); text-align: right; }
 .next-hint { color: var(--muted); font-size: 0.8125rem; margin: 1rem 0 2.5rem; }
 
@@ -530,11 +530,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
   transition: border-color 0.15s, background 0.15s;
 }
 .title-row:hover { border-color: var(--line-2); background: var(--panel-2); }
-.row-poster { width: 3.1rem; aspect-ratio: 2 / 3; border-radius: 0.4rem; overflow: hidden; flex: none; }
-.row-poster .poster-img { width: 100%; height: 100%; object-fit: cover; }
 .row-name { font-size: 0.9375rem; font-weight: 600; display: flex; gap: 0.4rem; align-items: baseline; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .row-name em { font-style: normal; font-weight: 400; font-size: 0.75rem; color: var(--muted); }
 .row-tags { display: flex; gap: 0.25rem; flex-wrap: wrap; margin-top: 0.2rem; }
+/* archived title pages still use .row-tags inside schedule rows */
+.row > .row-tags { display: flex; gap: 0.25rem; flex-shrink: 0; justify-content: flex-end; flex-wrap: nowrap; margin-top: 0; }
 .row-when { margin-left: auto; text-align: right; font-size: 0.75rem; color: var(--accent); min-width: 4.5rem; }
 .row-when em { display: block; font-style: normal; color: var(--muted); font-size: 0.6875rem; }
 .list.compact { gap: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin-top: 0.6rem; max-height: 24rem; overflow-y: auto; }
@@ -615,20 +615,34 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .fx-row {
   display: flex;
   align-items: center;
-  gap: 0.8rem;
-  padding: 0.6rem 0.8rem;
+  gap: 0.6rem;
+  padding: 0.55rem 0.7rem;
   border: 1px solid var(--line);
   border-radius: 0.65rem;
   background: var(--panel);
   transition: border-color 0.15s, background 0.15s;
 }
 .fx-row:hover { border-color: var(--line-2); background: var(--panel-2); }
-.fx-row:hover .fx-title { color: var(--accent); }
+.fx-link { display: flex; align-items: center; gap: 0.75rem; flex: 1; min-width: 0; }
+.fx-link:hover .fx-title { color: var(--accent); }
+.fx-poster { flex: none; width: 2.75rem; height: 4.125rem; object-fit: cover; border-radius: 0.35rem; background: var(--bg-2); }
 .fx-date { flex: none; min-width: 6.4rem; font-size: 0.8125rem; font-weight: 600; color: var(--text-2); font-variant-numeric: tabular-nums; }
 .fx-main { display: flex; flex-direction: column; min-width: 0; flex: 1; }
 .fx-title { font-size: 0.9375rem; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; transition: color 0.15s; }
 .fx-sub { font-size: 0.75rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .fx-when { flex: none; font-size: 0.8125rem; color: var(--accent); font-variant-numeric: tabular-nums; }
+.fx-remove {
+  flex: none;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--muted);
+  border-radius: 99rem;
+  padding: 0.25rem 0.6rem;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  transition: color 0.15s, border-color 0.15s, background 0.15s;
+}
+.fx-remove:hover { color: var(--mv); border-color: rgba(var(--mv-rgb), 0.35); background: var(--panel); }
 .fx-list.past { opacity: 0.72; }
 .follow-transfer { margin-top: 1rem; }
 .follow-transfer textarea { width: 100%; margin: 0.4rem 0; }
@@ -732,7 +746,18 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .foot-promo { align-items: center; }
   .row { grid-template-columns: 5rem minmax(0, 1fr) auto; gap: 0.75rem; }
   .row-rel { display: none; }
-  .nav { gap: 0.1rem; }
+  .nav { gap: 0.1rem; padding-right: 1rem; }
+  .head-inner { position: relative; }
+  .head-inner::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 1.5rem;
+    height: 100%;
+    background: linear-gradient(to left, rgba(255, 255, 255, 0.96), transparent);
+    pointer-events: none;
+  }
   /* below this the month cells are too narrow for entry text: show a count badge instead */
   .cell { min-height: 3.6rem; }
   .cell.is-empty { min-height: 3.6rem; }

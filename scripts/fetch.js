@@ -209,7 +209,14 @@ async function collectShows(candidates, imdbIndex = new Map()) {
 
       const episodes = [];
       for (const s of seasons) {
-        const data = await api(`/tv/${c.id}/season/${s.season_number}`);
+        let data;
+        try {
+          data = await api(`/tv/${c.id}/season/${s.season_number}`);
+        } catch (e) {
+          // one failed season must not discard the whole show
+          log(`season ${c.id} S${s.season_number} failed: ${e.message}`);
+          continue;
+        }
         const seasonEps = data.episodes || [];
         // The season endpoint omits episodes that have not aired yet, so its array
         // length would make the latest aired episode look like a finale. The show
@@ -346,6 +353,8 @@ function reconcileTvmaze(shows, groups, imdbIndex) {
     }
     rep.matched++;
     for (const ev of g.events.values()) {
+      // schedule entries should stay inside the window; ignore TBA / out-of-window slots
+      if (!inWindow(ev.air_date)) continue;
       // match by (season, episode) first; TVMaze and TMDB sometimes use different
       // numbering schemes (e.g. year-based seasons for strips) — a same-date episode
       // in TMDB is the same airing, never a second one
@@ -410,7 +419,7 @@ function reconcileTvmaze(shows, groups, imdbIndex) {
  * canonical (first-run) air dates, so a rerun-only show finds no in-window episode
  * and drops out as no-episodes.
  */
-async function tvmazeNewCandidates(groups, imdbIndex) {
+async function tvmazeNewCandidates(groups, imdbIndex, existingIds = new Set()) {
   const out = [];
   const seenTmdb = new Set();
   const diag = { lookup: 0, found: 0, notFoundCount: 0, notFound: [], errors: 0, resolved: [] };
@@ -429,7 +438,7 @@ async function tvmazeNewCandidates(groups, imdbIndex) {
       continue;
     }
     diag.found++;
-    if (seenTmdb.has(hit.id) || imdbIndex.get(g.imdb)?.tmdbId === hit.id) continue;
+    if (seenTmdb.has(hit.id) || existingIds.has(hit.id) || imdbIndex.get(g.imdb)?.tmdbId === hit.id) continue;
     seenTmdb.add(hit.id);
     out.push({ id: hit.id, popularity: hit.popularity || 0, name: hit.name || g.name, windowHit: true, srcs: ['tvmaze:schedule'] });
     if (diag.resolved.length < 25) diag.resolved.push({ name: hit.name || g.name, imdb: g.imdb, tmdbId: hit.id });
@@ -445,7 +454,7 @@ async function collectMovies() {
   const seen = new Map();
   const add = (list = []) => {
     for (const m of list) {
-      if (!m || !m.id) continue;
+      if (!m || !m.id || m.adult) continue;
       if (inWindow(m.release_date) && !seen.has(m.id)) seen.set(m.id, m);
     }
   };
@@ -558,7 +567,13 @@ async function main() {
     };
     const genreTV = await safe('/genre/tv/list', {}, 'tv zh');
     const genreTVen = await safe('/genre/tv/list', { language: 'en-US' }, 'tv en');
-    GENRE_BLOCK_IDS = new Set((genreTVen.genres || []).filter((g) => GENRE_BLOCK.has(g.name.toLowerCase())).map((g) => g.id));
+    // TMDB genre ids are stable; fall back to them if the English list request failed
+    const GENRE_IDS_BY_NAME = { talk: 10767, news: 10763, soap: 10766 };
+    GENRE_BLOCK_IDS = new Set(
+      (genreTVen.genres || []).length
+        ? (genreTVen.genres || []).filter((g) => GENRE_BLOCK.has(g.name.toLowerCase())).map((g) => g.id)
+        : [...GENRE_BLOCK].map((g) => GENRE_IDS_BY_NAME[g]).filter(Boolean)
+    );
     log('genre block ids: ' + [...GENRE_BLOCK_IDS].join(','));
     const genreMovie = await safe('/genre/movie/list', {}, 'movie zh');
     const genres = {
@@ -577,15 +592,19 @@ async function main() {
     tvmazeRep = null;
     if (TVMAZE_ENABLED) {
       const groups = await tvmazeScheduleGroups();
-      tvmazeRep = reconcileTvmaze(shows, groups, imdbIndex);
-      log(`tvmaze: matched=${tvmazeRep.matched} validated=${tvmazeRep.validated} added=${tvmazeRep.added.length} conflicts=${tvmazeRep.conflicts.length} respectedDrops=${tvmazeRep.respectedDrops.length} stripRolledBack=${tvmazeRep.stripRolledBack.length} unmatched=${tvmazeRep.unmatched.length}`);
-      const { out: newCands, diag: findDiag } = await tvmazeNewCandidates(groups, imdbIndex);
+      // Resolve + collect TVMaze-only shows FIRST, then reconcile once so every
+      // kept show (including the newly discovered ones) gets airtime / air_at /
+      // TVMaze-only episodes merged from the same schedule evidence.
+      const existingIds = new Set(shows.map((s) => s.id));
+      const { out: newCands, diag: findDiag } = await tvmazeNewCandidates(groups, imdbIndex, existingIds);
       log(`tvmaze: ${newCands.length} new candidates resolved via imdb`);
       if (newCands.length) {
         const extra = await collectShows(newCands, imdbIndex);
         log(`tvmaze: ${extra.length}/${newCands.length} new shows passed the pipeline`);
         shows.push(...extra);
       }
+      tvmazeRep = reconcileTvmaze(shows, groups, imdbIndex);
+      log(`tvmaze: matched=${tvmazeRep.matched} validated=${tvmazeRep.validated} added=${tvmazeRep.added.length} conflicts=${tvmazeRep.conflicts.length} respectedDrops=${tvmazeRep.respectedDrops.length} stripRolledBack=${tvmazeRep.stripRolledBack.length} unmatched=${tvmazeRep.unmatched.length}`);
       tvmazeRep.find = findDiag;
       tvmazeRep.requests = tvmazeStats.requests;
       tvmazeRep.failures = tvmazeStats.failures;
@@ -622,7 +641,7 @@ async function main() {
   log(`done → data/raw.json  shows=${raw.shows.length} episodes=${epCount} movies=${raw.movies.length}`);
   if (!DEMO) log(`api requests=${stats.requests} cache=${stats.cacheHits} retries=${stats.retries} failures=${stats.failures}`);
 
-  // give the workflow a machine-readable status (used by the freshness badge)
+  // machine-readable status for local diagnostics
   fs.writeFileSync('data/status.json', JSON.stringify({
     generated_at: raw.generated_at,
     demo: raw.demo,
