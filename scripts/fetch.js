@@ -356,9 +356,11 @@ function reconcileTvmaze(shows, groups, imdbIndex) {
         // or a source disagreement; TMDB wins either way
         if (existing.air_date === ev.air_date) {
           rep.validated++;
-          // TVMaze carries the exact air time (airstamp); keep it so the site can
-          // show the episode in China time without guessing.
+          // Keep both forms: airstamp is the exact UTC instant, airtime is the
+          // US local wall-clock time ("21:00"). The site shows original US time,
+          // so airtime is what drives the displayed HH:mm.
           if (ev.airstamp && !existing.air_at) existing.air_at = ev.airstamp;
+          if (ev.airtime && !existing.air_local_time) existing.air_local_time = ev.airtime;
         } else rep.conflicts.push({ name: rec.show.name, imdb, season: ev.season, episode: ev.episode, tmdb: existing.air_date, tvmaze: ev.air_date });
       } else {
         // nothing aired on that date per TMDB — TMDB hasn't caught up; adopt
@@ -369,6 +371,7 @@ function reconcileTvmaze(shows, groups, imdbIndex) {
           name: ev.name,
           air_date: ev.air_date,
           air_at: ev.airstamp || null,
+          air_local_time: ev.airtime || null,
           premiere: ev.episode === 1,
           finale: false,
           runtime: ev.runtime || null,
@@ -498,11 +501,13 @@ function demoRaw() {
     vote: extra.vote ?? 7.6, popularity: extra.popularity ?? 100,
     genres: extra.genres || ['剧情'], networks: net ? [{ id: 1, name: net }] : [],
     homepage: '', seasons: 3,
-    // air_at is a real UTC instant: 02:00Z = 10:00 China time the same morning,
-    // i.e. a 21:00 US Eastern broadcast the evening before (UTC-5 in December).
+    // air_at is a real UTC instant (02:00Z = a 21:00 US Eastern broadcast the
+    // evening before, UTC-5 in December); air_local_time is that US wall-clock time.
+    // The site shows the original US time, so air_local_time drives the displayed HH:mm.
     episodes: episodes.map(([s, e, d, n, flag]) => ({
       season: s, episode: e, name: n, air_date: d,
       air_at: `${d}T02:00:00Z`,
+      air_local_time: '21:00',
       premiere: e === 1,
       finale: flag === 'finale',
       overview: '', still: '', runtime: 45, vote: null,

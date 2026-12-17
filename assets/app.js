@@ -224,6 +224,15 @@
     return new Date(ms).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z');
   }
 
+  // Floating local time (RFC 5545): no Z / no TZID → every calendar shows the
+  // same wall-clock time. Emit the original US local date + airtime verbatim.
+  function icsFloating(date, time, plusMinutes) {
+    var base = new Date(date + 'T' + (time || '00:00') + ':00Z'); // UTC only for arithmetic
+    if (!isFinite(base.getTime())) return null;
+    function fmt(d) { return d.toISOString().slice(0, 19).replace(/[-:]/g, ''); }
+    return { start: fmt(base), end: fmt(new Date(base.getTime() + plusMinutes * 60000)) };
+  }
+
   function icsEsc(s) {
     return String(s || '').replace(/\\/g, '\\\\').replace(/\n/g, '\\n').replace(/,/g, '\\,').replace(/;/g, '\\;');
   }
@@ -232,20 +241,20 @@
     var lines = [
       'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//tv-date//My Follows//CN',
       'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'X-WR-CALNAME:我的追剧',
-      'X-WR-TIMEZONE:Asia/Shanghai',
+      'X-WR-TIMEZONE:America/New_York',
     ];
     var stamp = icsUtc(Date.now());
     entries.forEach(function (e) {
       var summary = e.type === 'movie'
         ? '[电影] ' + e.title
         : '[剧] ' + e.title + ' ' + e.sub + (e.ep ? ' ' + e.ep : '');
-      var start = Date.parse(e.air_at || '');
       lines.push('BEGIN:VEVENT');
       lines.push('UID:' + e.id + '@tvdate');
       lines.push('DTSTAMP:' + stamp);
-      if (isFinite(start)) {
-        lines.push('DTSTART:' + icsUtc(start));
-        lines.push('DTEND:' + icsUtc(start + 60 * 60000));
+      var fl = e.time ? icsFloating(e.date, e.time, 60) : null;
+      if (fl) {
+        lines.push('DTSTART:' + fl.start);
+        lines.push('DTEND:' + fl.end);
       } else {
         lines.push('DTSTART;VALUE=DATE:' + e.date.replace(/-/g, ''));
         lines.push('DTEND;VALUE=DATE:' + addDaysIso(e.date, 1).replace(/-/g, ''));

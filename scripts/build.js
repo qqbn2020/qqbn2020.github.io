@@ -100,22 +100,15 @@ const pagesIndex = []; // for sitemap: {url, lastmod, priority}
 /* ------------------------------------------------------------------ */
 /* normalize                                                           */
 /* ------------------------------------------------------------------ */
-// Every date and time on the site is China time (UTC+8). When an episode's exact
-// air instant is known (TVMaze airstamp stored as ep.air_at) it is converted to
-// its China date + HH:mm; date-only episodes keep TMDB's air_date as before.
-const CN_MS = 8 * 3600 * 1000;
-function cnDateTime(airAt) {
-  if (!airAt) return null;
-  // airstamp is an instant and normally carries an explicit offset (e.g.
-  // "2026-12-16T21:00:00-05:00" or "...Z"). A zone-less datetime is ambiguous;
-  // parse it as UTC instead of the runtime's local timezone so CI (UTC) and dev
-  // machines (often UTC+8) produce identical dates/times.
-  let s = String(airAt).trim();
-  if (!/(?:Z|[+-]\d{2}:?\d{2})$/i.test(s)) s += 'Z';
-  const ms = Date.parse(s);
-  if (!Number.isFinite(ms)) return null;
-  const iso = new Date(ms + CN_MS).toISOString();
-  return { date: iso.slice(0, 10), time: iso.slice(11, 16) };
+// The site shows the ORIGINAL US broadcast time: date = the source air_date
+// (TMDB/TVMaze US local date), time = TVMaze airtime (US wall-clock "21:00").
+// No timezone conversion is applied. Episodes without a known airtime are
+// date-only, as before.
+function usDateTime(ep) {
+  if (!ep || !ep.air_date) return null;
+  // airtime is already US local wall-clock; accept "HH:mm" or "HH:mm:ss".
+  const m = String(ep.air_local_time || '').match(/^(\d{1,2}:\d{2})/);
+  return { date: ep.air_date, time: m ? m[1].padStart(5, '0') : '' };
 }
 
 const entries = [];
@@ -128,11 +121,11 @@ for (const show of RAW.shows || []) {
   const url = `title/${key}-${slugify(show.original_name || show.name)}/`;
   const platform = show.networks?.[0]?.name || 'TV';
   const eps = (show.episodes || []).map((ep) => {
-    const cn = cnDateTime(ep.air_at);
+    const us = usDateTime(ep);
     return {
       ...ep,
-      date: cn ? cn.date : ep.air_date,
-      time: cn ? cn.time : '',
+      date: us ? us.date : ep.air_date,
+      time: us ? us.time : '',
       premiere: !!ep.premiere,
       finale: !!ep.finale,
     };
@@ -998,21 +991,26 @@ function foldLine(line) {
 }
 const DTSTAMP = new Date(RAW.generated_at).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
 
-function icsUtc(ms) {
-  return new Date(ms).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z');
+// Floating local time (RFC 5545 §3.3.5): no Z / no TZID → every calendar shows
+// the same wall-clock time regardless of the viewer's zone. We emit the original
+// US local date + airtime verbatim so all viewers see e.g. "21:00" on air date.
+function icsFloating(date, time, plusMinutes) {
+  const base = new Date(`${date}T${time || '00:00'}:00Z`); // anchor in UTC purely for arithmetic
+  if (!Number.isFinite(base.getTime())) return null;
+  const fmt = (d) => d.toISOString().slice(0, 19).replace(/[-:]/g, ''); // YYYYMMDDTHHmmss, no Z
+  return { start: fmt(base), end: fmt(new Date(base.getTime() + plusMinutes * 60000)) };
 }
 
 function icsEvent(e, host) {
   const summary = e.type === 'movie' ? `[电影] ${e.title}` : `[剧] ${e.title} ${e.sub}${e.epTitle ? ' ' + e.epTitle : ''}`;
-  // exact air instant known → timed event (UTC; calendar clients render it in the
-  // viewer's zone, which is China time for our audience). Otherwise all-day China date.
-  const startMs = Date.parse(e.airAt || '');
-  const timed = Number.isFinite(startMs);
+  // A known US local airtime → floating timed event showing that exact wall-clock
+  // time everywhere. Otherwise an all-day event on the original US date.
   const minutes = Number(e.runtime) > 0 ? Number(e.runtime) : 60;
-  const when = timed
+  const fl = e.time ? icsFloating(e.date, e.time, minutes) : null;
+  const when = fl
     ? [
-        `DTSTART:${icsUtc(startMs)}`,
-        `DTEND:${icsUtc(startMs + minutes * 60000)}`,
+        `DTSTART:${fl.start}`,
+        `DTEND:${fl.end}`,
       ]
     : [
         `DTSTART;VALUE=DATE:${icsDate(e.date)}`,
@@ -1041,7 +1039,7 @@ function buildIcs() {
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
     `X-WR-CALNAME:${icsEscape(name)}`,
-    'X-WR-TIMEZONE:Asia/Shanghai',
+    'X-WR-TIMEZONE:America/New_York',
     'REFRESH-INTERVAL;VALUE=DURATION:PT12H',
   ].map(foldLine).join('\r\n');
 
