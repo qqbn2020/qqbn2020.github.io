@@ -19,7 +19,7 @@ const ASSET_VER = (() => {
 })();
 
 const SITE_URL = (process.env.SITE_URL || '').replace(/\/$/, '');
-const TZ = CONFIG.timezone || 'Asia/Shanghai';
+const TZ = CONFIG.timezone || 'America/New_York';
 const TODAY = RAW.window?.today || isoDateInTZ(TZ);
 // generated_at is an ISO instant in UTC. Derive its China-calendar date for
 // sitemap lastmod: the site runs every day at 00:15/04:15 Beijing time, which is
@@ -1074,7 +1074,7 @@ function buildFeed() {
   <title>${esc(fmtCN(d))} ${weekdayOf(d)} 剧集更新与电影上映（${list.length} 条）</title>
   <link>${base}/day/${d}/</link>
   <guid isPermaLink="true">${base}/day/${d}/</guid>
-  <pubDate>${new Date(d + 'T00:00:00+08:00').toUTCString()}</pubDate>
+  <pubDate>${new Date(d + 'T00:00:00Z').toUTCString()}</pubDate>
   <description>${esc(names)}</description>
 </item>`;
     }).join('\n');

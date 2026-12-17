@@ -42,7 +42,7 @@ const GLOBAL_WINDOW_PAGES = Number(process.env.GLOBAL_WINDOW_PAGES || 10);
 // site.config.json tvmaze.enabled=false to disable.
 const TVMAZE_ENABLED = !process.env.TVMAZE_OFF && CONFIG.tvmaze?.enabled !== false;
 
-const TODAY = process.env.FETCH_TODAY || isoDateInTZ(CONFIG.timezone || 'Asia/Shanghai');
+const TODAY = process.env.FETCH_TODAY || isoDateInTZ(CONFIG.timezone || 'America/New_York');
 const START = addDays(TODAY, -BACK);
 const END = addDays(TODAY, FORWARD);
 

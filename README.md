@@ -69,7 +69,7 @@ node scripts/build.js
 2. 仓库 Settings → Secrets and variables → Actions，新增 `TMDB_TOKEN`（TMDB v4 Read Access Token）。
 3. Settings → Pages → Source 选择 **GitHub Actions**。
 4. Actions 页手动运行一次 `Build & Deploy`，确认抓取与部署成功。
-5. 之后每天 6 次（北京时间 00:15 / 04:15 / 08:15 / 12:15 / 16:15 / 20:15）自动更新。
+5. 之后每天 6 次（GitHub cron 为 UTC，固定每 4 小时：UTC 00:15 / 04:15 / 08:15 / 12:15 / 16:15 / 20:15；对应美东本地时间随夏令时浮动）自动更新。
 
 可选变量 `SITE_URL`（自定义域名时设置，用于 canonical / sitemap）；可选密钥 `LARK_WEBHOOK`（构建失败告警）。
 
@@ -78,7 +78,7 @@ node scripts/build.js
 - 剧集候选：`/tv/on_the_air`（未来 7 天）+ `/tv/airing_today` + `/tv/popular` + 不限电视网的 `discover/tv`（按播出日期窗口、美区美语，10 页）+ 按美国主要电视网（ABC/CBS/NBC/Fox/HBO/Netflix/Apple TV+/Hulu/Paramount+ with Showtime 等 31 个 network id）逐个 `discover/tv` 补充长尾。网络清单仅为补充——窗口内美剧由全局 discover 兜底，不依赖清单完整性。
 - **TVMaze 补充源**（`site.config.json` → `tvmaze.enabled`，`TVMAZE_OFF=1` 可关）：对窗口内每天发一次 `/schedule?country=US`，覆盖全部美国线性频道，无电视网枚举问题。TVMaze **只提供排期证据，不产生独立条目**：通过 IMDb id 反查回 TMDB（`/find?external_source=imdb_id` + 详情页 `append_to_response=external_ids`），同一部剧最多只有一个 TMDB id 条目——已收录的剧做日期交叉校验（TMDB 日期为准，冲突记录进诊断）；TMDB 漏收的剧经完整管线（类型/国家/语言过滤照常）补录。TVMaze 排期中的重播因与 TMDB 首播日期对不上而被自然过滤，"已 Ended"重播剧会因窗口内无首播集自动落选。日期一致时把 TVMaze 的精确 UTC 时刻（`airstamp`）写入该集 `air_at` 存档、把美国本地墙上时刻（`airtime`）写入 `air_local_time` 供构建端显示。
 - 只保留美国出品、英语原声的剧集；脱口秀、新闻、肥皂剧、竞猜节目（`genreBlock`）直接排除；窗口内占用超过 `maxDaysPerWindow`（默认 18）个不同日期的每日栏目剧也排除（按占用日期数而非集数判断，全季 binge 上线不受影响）。
-- 逐剧取 `/tv/{id}` 与相关季度的 `/tv/{id}/season/{n}`。对非 discover 命中的剧，先用 `next_episode_to_air` / `last_episode_to_air` 预筛，避免为停播剧浪费请求；由窗口 discover 直接命中的剧**跳过预筛**——TMDB 的集指针常有滞后，不能以此否决已确认在窗口内播出的剧。季选择保留最近 3 季 + 集指针引用的季，并容忍新季缺失 `season.air_date`。窗口内（默认 今天-3 ~ 今天+42）的集保留，同一天同一部剧的多集合并成一张卡片（`S01E01–E08`）；每集同时记录 `premiere`（E01）与 `finale`（当季最后一集）。抓取窗口按中国时间计算，但展示按来源的原始美国日期与时刻，晚间美剧显示为其美国播出当日。
+- 逐剧取 `/tv/{id}` 与相关季度的 `/tv/{id}/season/{n}`。对非 discover 命中的剧，先用 `next_episode_to_air` / `last_episode_to_air` 预筛，避免为停播剧浪费请求；由窗口 discover 直接命中的剧**跳过预筛**——TMDB 的集指针常有滞后，不能以此否决已确认在窗口内播出的剧。季选择保留最近 3 季 + 集指针引用的季，并容忍新季缺失 `season.air_date`。窗口内（默认 今天-3 ~ 今天+42）的集保留，同一天同一部剧的多集合并成一张卡片（`S01E01–E08`）；每集同时记录 `premiere`（E01）与 `finale`（当季最后一集）。抓取窗口按美东时间计算（`site.config.json` 的 `timezone`，默认 `America/New_York`），展示同样用来源的原始美国日期与时刻，晚间美剧显示为其美国播出当日。
 - 电影：`/discover/movie`（region=US，release_type=2|3）+ `/movie/now_playing` + `/movie/upcoming`。
 - 请求串行、约 4 req/s（TVMaze 客户端约 2 req/s，各自独立限速），命中 429 按 `Retry-After` 退避；响应缓存默认 6 小时（CI 环境变量设为 2 小时），`actions/cache` 复用 `.cache/tmdb` 与 `.cache/tvmaze`，避免同一时段重复抓取。
 

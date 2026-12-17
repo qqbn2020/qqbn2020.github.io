@@ -2,8 +2,8 @@ name: Build & Deploy
 
 on:
   schedule:
-    # GitHub cron is UTC. 00:15/04:15/08:15/12:15/16:15/20:15 UTC = 08:15/12:15/16:15/20:15/00:15/04:15 Beijing.
-    # 16:15 UTC lands just after the Beijing midnight rollover, so "today" is never a day behind.
+    # GitHub cron is UTC. Fixed every 4h at :15; site "today" is US Eastern
+    # (site.config.json timezone = America/New_York), so fetch/build use ET calendar dates.
     - cron: '15 0 * * *'
     - cron: '15 4 * * *'
     - cron: '15 8 * * *'
