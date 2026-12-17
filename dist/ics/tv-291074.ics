@@ -3,17 +3,17 @@ VERSION:2.0
 PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:追剧日历 · ted: the animated series
+X-WR-CALNAME:追剧日历 · 泰迪熊：动画版
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-291074-2026-12-17@qqbn2020.github.io
-DTSTAMP:20261217T170250Z
+DTSTAMP:20261217T205442Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:[剧] ted: the animated series S01E01–E08 本日上线 8 集
-DESCRIPTION:Peacock｜Now with families of their own\, lovable stoners John
-  and Ted continue enabling each other's bad ideas about marriage\, parenti
- ng and adulthood.
+SUMMARY:[剧] 泰迪熊：动画版 S01E01–E08 本日上线 8 集
+DESCRIPTION:Peacock｜该剧为电影《泰迪熊》的续集，设定在
+ 十二年后，泰迪和约翰这对好友邻居都有家庭，日常婚
+ 姻、育儿、成年人生活充满挑战。
 CATEGORIES:剧集
 END:VEVENT
 END:VCALENDAR
