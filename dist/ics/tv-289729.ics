@@ -3,17 +3,23 @@ VERSION:2.0
 PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:追剧日历 · Unaccustomed Earth
+X-WR-CALNAME:追剧日历 · 反常的世界
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-289729-2026-12-17@qqbn2020.github.io
-DTSTAMP:20261217T090329Z
+DTSTAMP:20261217T132039Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:[剧] Unaccustomed Earth S01E01–E08 本日上线 8 集
-DESCRIPTION:Netflix｜When a health crisis forces a devoted mother and her 
- family to return to the US\, she confronts buried desires that upend her I
- ndian American community.
+SUMMARY:[剧] 反常的世界 S01E01–E08 本日上线 8 集
+DESCRIPTION:Netflix｜改编自Jhumpa Lahiri的同名短故事集。\n\n　
+ 　《反常的世界》是一部充满文化活力的史诗戏剧，讲
+ 述了一个紧密团结的印度裔美国人社区在爱情、欲望和
+ 归属感中前行的故事。本剧充满了细微差别、激情和令
+ 人难忘的角色，它邀请观众走进马萨诸塞州剑桥内精英
+ 又孤立的印度裔美国人社区。当一位忠诚的妻子与她失
+ 散多年的爱人之间一段命运多舛的恋情被曝光时，丑闻
+ 由此而生，而在这个紧密相连的移民社区中，新的战线
+ 也随之划定。
 CATEGORIES:剧集
 END:VEVENT
 END:VCALENDAR
