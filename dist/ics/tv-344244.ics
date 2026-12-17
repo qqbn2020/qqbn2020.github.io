@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Mother Knows Murder with Niecy Nash-Betts & Di
+ a La Ren
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-344244-2026-12-15@qqbn2020.github.io
+DTSTAMP:20261217T012000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[剧] Mother Knows Murder with Niecy Nash-Betts & Dia La Ren S01E06
+  第 6 集
+DESCRIPTION:YouTube｜A true-crime series and podcast hosted by actress Nie
+ cy Nash-Betts and her daughter\, Dia La Ren Nash.
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR

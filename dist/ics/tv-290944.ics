@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · LMAOF
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-290944-2026-12-14@qqbn2020.github.io
+DTSTAMP:20261217T012000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:[剧] LMAOF S04E48 第 48 集
+DESCRIPTION:OFTV｜The up-and-coming comedians of OF hit the stage for a ni
+ ght of live comedy. Each episode features a new city\, new comedians\, and
+  new exclusive content you'll only see on OFTV!
+CATEGORIES:剧集
+END:VEVENT
+END:VCALENDAR
