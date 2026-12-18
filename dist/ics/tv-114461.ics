@@ -4,15 +4,18 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Ahsoka
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-114461-2027-01-20@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:[剧] Ahsoka S02E01 第 1 集
-DESCRIPTION:Disney+｜帝国垮台之后，前绝地武士阿索卡·塔诺
- 展开调查，此时危弱的银河即将面临新的威胁。
+DESCRIPTION:平台：Disney+ / 日期：2027-01-20（北京时间） / 帝
+ 国垮台之后，前绝地武士阿索卡·塔诺展开调查，此时危
+ 弱的银河即将面临新的威胁。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-114461-ahsoka/
 END:VEVENT
 END:VCALENDAR

@@ -4,17 +4,19 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 姐妹们
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-94686-2026-12-16@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261216T210000
-DTEND:20261216T220000
+UID:tv-94686-2026-12-17@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261217T020000Z
+DTEND:20261217T030000Z
 SUMMARY:[剧] 姐妹们 S10E22 第 22 集
-DESCRIPTION:BET｜There's nothing that bonds a group of single black women 
- together more than sidestepping the land mines of living\, working and dat
- ing in Atlanta. In a sea of swipe-lefts\, social media drama and unrealist
- ic #relationshipgoals\, these friends try to find their Mr. Right.
+DESCRIPTION:平台：BET / 北京时间：2026-12-17 10:00 / There's nothin
+ g that bonds a group of single black women together more than sidestepping
+  the land mines of living\, working and dating in Atlanta. In a sea of swi
+ pe-lefts\, social media drama and unreal
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-94686-tyler-perrys-sistas/
 END:VEVENT
 END:VCALENDAR

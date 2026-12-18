@@ -4,37 +4,40 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 芝加哥烈焰
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-44006-2027-01-06@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270106T210000
-DTEND:20270106T214200
+UID:tv-44006-2027-01-07@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270107T020000Z
+DTEND:20270107T024200Z
 SUMMARY:[剧] 芝加哥烈焰 S15E09 第 9 集
-DESCRIPTION:NBC｜该剧以主要讲述了芝加哥51号消防站应急救
- 援队的故事。这一群英勇的消费队员们包括：副队长Kelly
- 、队长Walter、急救员Gabriella，对自己的工作十分忠诚、
- 资深消防员Christopher、玩命消防员Matthew、准消防员Peter等
- 。这群勇敢无惧的男女却义无反顾地冲进最危险的地方
- ，每天都要和死神打交道，要在最紧张的时候做出最重
- 要选择，每天都要面对自尊与自负的考验，工作的责任
- 和压力给他们的性格带来了巨大影响。
+DESCRIPTION:平台：NBC / 北京时间：2027-01-07 10:00 / 该剧以主
+ 要讲述了芝加哥51号消防站应急救援队的故事。这一群英
+ 勇的消费队员们包括：副队长Kelly、队长Walter、急救员Gab
+ riella，对自己的工作十分忠诚、资深消防员Christopher、玩
+ 命消防员Matthew、准消防员Peter等。这群勇敢无惧的男女
+ 却义无反顾地冲进最危险的地方，每天都要和死神打交
+ 道，要在最紧张的时候做出最重要选择，每天都要面对
+ 自尊与自负的考验，工作的责任和压力给他们
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-44006-chicago-fire/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-44006-2027-01-13@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270113T200000
-DTEND:20270113T210000
+UID:tv-44006-2027-01-14@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270114T010000Z
+DTEND:20270114T020000Z
 SUMMARY:[剧] 芝加哥烈焰 S15E10 第 10 集
-DESCRIPTION:NBC｜该剧以主要讲述了芝加哥51号消防站应急救
- 援队的故事。这一群英勇的消费队员们包括：副队长Kelly
- 、队长Walter、急救员Gabriella，对自己的工作十分忠诚、
- 资深消防员Christopher、玩命消防员Matthew、准消防员Peter等
- 。这群勇敢无惧的男女却义无反顾地冲进最危险的地方
- ，每天都要和死神打交道，要在最紧张的时候做出最重
- 要选择，每天都要面对自尊与自负的考验，工作的责任
- 和压力给他们的性格带来了巨大影响。
+DESCRIPTION:平台：NBC / 北京时间：2027-01-14 09:00 / 该剧以主
+ 要讲述了芝加哥51号消防站应急救援队的故事。这一群英
+ 勇的消费队员们包括：副队长Kelly、队长Walter、急救员Gab
+ riella，对自己的工作十分忠诚、资深消防员Christopher、玩
+ 命消防员Matthew、准消防员Peter等。这群勇敢无惧的男女
+ 却义无反顾地冲进最危险的地方，每天都要和死神打交
+ 道，要在最紧张的时候做出最重要选择，每天都要面对
+ 自尊与自负的考验，工作的责任和压力给他们
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-44006-chicago-fire/
 END:VEVENT
 END:VCALENDAR

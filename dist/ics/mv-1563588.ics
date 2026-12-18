@@ -4,17 +4,20 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 血色机库
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-1563588@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:[电影] 血色机库
-DESCRIPTION:院线｜随着军事政变在智利全国蔓延，前空军情
- 报部门主管豪尔赫・席尔瓦上尉接到一道彻底改变他人
- 生的命令：将他眼下执教、培养青年学员的空军学院，
- 改造成一处拘留与刑讯中心。
+DESCRIPTION:平台：院线 / 日期：2027-01-15（北京时间） / 随
+ 着军事政变在智利全国蔓延，前空军情报部门主管豪尔
+ 赫・席尔瓦上尉接到一道彻底改变他人生的命令：将他
+ 眼下执教、培养青年学员的空军学院，改造成一处拘留
+ 与刑讯中心。
 CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1563588-hangar-rojo/
 END:VEVENT
 END:VCALENDAR

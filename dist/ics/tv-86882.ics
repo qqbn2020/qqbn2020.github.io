@@ -4,16 +4,19 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 爱情与婚姻：亨茨维尔
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-86882-2026-12-19@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261219T200000
-DTEND:20261219T210000
+UID:tv-86882-2026-12-20@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261220T010000Z
+DTEND:20261220T020000Z
 SUMMARY:[剧] 爱情与婚姻：亨茨维尔 S12E15 第 15 集
-DESCRIPTION:OWN｜跟随三对有权有势的非洲裔美国夫妇的生活
- ，他们通过他们的合资房地产企业 The Comeback Group 携手重
- 振阿拉巴马州亨茨维尔市的繁荣。
+DESCRIPTION:平台：OWN / 北京时间：2026-12-20 09:00 / 跟随三对
+ 有权有势的非洲裔美国夫妇的生活，他们通过他们的合
+ 资房地产企业 The Comeback Group 携手重振阿拉巴马州亨茨维
+ 尔市的繁荣。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-86882-love-marriage-huntsville/
 END:VEVENT
 END:VCALENDAR

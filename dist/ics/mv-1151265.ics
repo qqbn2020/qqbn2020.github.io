@@ -4,16 +4,19 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 云中少女
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-1151265@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:[电影] 云中少女
-DESCRIPTION:院线｜少女普罗维登斯得到一支魔法羽毛笔，凡
- 她写下的一切都会成真。面对这份不可思议的力量，她
- 必须在活在梦中与拯救世界之间做出抉择。
+DESCRIPTION:平台：院线 / 日期：2027-01-08（北京时间） / 少
+ 女普罗维登斯得到一支魔法羽毛笔，凡她写下的一切都
+ 会成真。面对这份不可思议的力量，她必须在活在梦中
+ 与拯救世界之间做出抉择。
 CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1151265-la-fille-dans-les-nuages/
 END:VEVENT
 END:VCALENDAR

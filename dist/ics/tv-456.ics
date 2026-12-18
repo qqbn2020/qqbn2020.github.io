@@ -4,45 +4,51 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 辛普森一家
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-456-2026-12-20@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261220T200000
-DTEND:20261220T202100
+UID:tv-456-2026-12-21@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261221T010000Z
+DTEND:20261221T012100Z
 SUMMARY:[剧] 辛普森一家 S38E12 冒犯敢死队
-DESCRIPTION:FOX｜刚出狱又走背字的胖托尼决定金盆洗手，给
- 一部正在春田镇拍摄的黑帮片当起了「文化敏感度顾问
- 」。他会认真对待这份新差事，还是会拿着这点权力重
- 新混回黑道？
+DESCRIPTION:平台：FOX / 北京时间：2026-12-21 09:00 / 刚出狱又
+ 走背字的胖托尼决定金盆洗手，给一部正在春田镇拍摄
+ 的黑帮片当起了「文化敏感度顾问」。他会认真对待这
+ 份新差事，还是会拿着这点权力重新混回黑道？
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-456-the-simpsons/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-456-2026-12-27@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261227T200000
-DTEND:20261227T202100
+UID:tv-456-2026-12-28@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261228T010000Z
+DTEND:20261228T012100Z
 SUMMARY:[剧] 辛普森一家 S38E13 两杆大烟枪和一个蠢旁白
-DESCRIPTION:FOX｜一所学校。一场骗局。以及一位完全罩不住
- 的校长。霍默·辛普森为你讲述这个其实完全没必要绕这
- 么大一圈的故事——「两杆大烟枪和一个蠢旁白」！
+DESCRIPTION:平台：FOX / 北京时间：2026-12-28 09:00 / 一所学校
+ 。一场骗局。以及一位完全罩不住的校长。霍默·辛普森
+ 为你讲述这个其实完全没必要绕这么大一圈的故事——
+ 「两杆大烟枪和一个蠢旁白」！
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-456-the-simpsons/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-456-2027-01-03@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:[剧] 辛普森一家 S38E14–E15 本日上线 2 集
-DESCRIPTION:FOX｜辛普森一家是来自美国普通的五口之家，荷
- 马是春田镇核能工厂的安全检查员，母亲马芝曾经是一
- 个很有思想的女性，自从嫁给荷马后渐渐地适应了主妇
- 生活的定式。巴特是家中的长子，天性顽皮的巴特经常
- 爱玩一些恶作剧，以至于经常惹麻烦。妹妹丽莎是一个
- 很聪明的孩子，同时还是素食主义者，佛教徒，爵士乐
- 。小女马姬是一个永远长不大的孩子。故事设定于虚构
- 小镇春田镇，从许多角度对美国的文化与社会、人的条
- 件和电视本身进行了幽默的嘲讽，经久不衰。
+DESCRIPTION:平台：FOX / 日期：2027-01-03（北京时间） / 辛普
+ 森一家是来自美国普通的五口之家，荷马是春田镇核能
+ 工厂的安全检查员，母亲马芝曾经是一个很有思想的女
+ 性，自从嫁给荷马后渐渐地适应了主妇生活的定式。巴
+ 特是家中的长子，天性顽皮的巴特经常爱玩一些恶作剧
+ ，以至于经常惹麻烦。妹妹丽莎是一个很聪明的孩子，
+ 同时还是素食主义者，佛教徒，爵士乐。小女马姬是一
+ 个永远长不大的孩子。故事设定于虚构小镇春田镇，从
+ 许多角度对美国的文化与社会、人的条件和电视本身进
+ 行了幽默的嘲
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-456-the-simpsons/
 END:VEVENT
 END:VCALENDAR

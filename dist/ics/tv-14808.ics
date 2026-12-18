@@ -4,83 +4,96 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 纽约娇妻
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-14808-2026-12-15@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261215T200000
-DTEND:20261215T210000
+UID:tv-14808-2026-12-16@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261216T010000Z
+DTEND:20261216T020000Z
 SUMMARY:[剧] 纽约娇妻 S16E14 第 14 集
-DESCRIPTION:Bravo｜这是一档快节奏的真人秀节目，讲述的是
- 曼哈顿几位忙忙碌碌、雄心勃勃的女性的故事。看她们
- 如何在令人艳羡的社交日程表、充满挑战的职业生涯和
- 母亲身份之间取得平衡，以及周围大城市的喧嚣与繁华
- 。
+DESCRIPTION:平台：Bravo / 北京时间：2026-12-16 09:00 / 这是一档
+ 快节奏的真人秀节目，讲述的是曼哈顿几位忙忙碌碌、
+ 雄心勃勃的女性的故事。看她们如何在令人艳羡的社交
+ 日程表、充满挑战的职业生涯和母亲身份之间取得平衡
+ ，以及周围大城市的喧嚣与繁华。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-14808-the-real-housewives-of-new-yo
+ rk-city/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-14808-2026-12-22@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261222T200000
-DTEND:20261222T210000
+UID:tv-14808-2026-12-23@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261223T010000Z
+DTEND:20261223T020000Z
 SUMMARY:[剧] 纽约娇妻 S16E15 第 15 集
-DESCRIPTION:Bravo｜这是一档快节奏的真人秀节目，讲述的是
- 曼哈顿几位忙忙碌碌、雄心勃勃的女性的故事。看她们
- 如何在令人艳羡的社交日程表、充满挑战的职业生涯和
- 母亲身份之间取得平衡，以及周围大城市的喧嚣与繁华
- 。
+DESCRIPTION:平台：Bravo / 北京时间：2026-12-23 09:00 / 这是一档
+ 快节奏的真人秀节目，讲述的是曼哈顿几位忙忙碌碌、
+ 雄心勃勃的女性的故事。看她们如何在令人艳羡的社交
+ 日程表、充满挑战的职业生涯和母亲身份之间取得平衡
+ ，以及周围大城市的喧嚣与繁华。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-14808-the-real-housewives-of-new-yo
+ rk-city/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-14808-2026-12-29@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261229T200000
-DTEND:20261229T210000
+UID:tv-14808-2026-12-30@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261230T010000Z
+DTEND:20261230T020000Z
 SUMMARY:[剧] 纽约娇妻 S16E16 第 16 集
-DESCRIPTION:Bravo｜这是一档快节奏的真人秀节目，讲述的是
- 曼哈顿几位忙忙碌碌、雄心勃勃的女性的故事。看她们
- 如何在令人艳羡的社交日程表、充满挑战的职业生涯和
- 母亲身份之间取得平衡，以及周围大城市的喧嚣与繁华
- 。
+DESCRIPTION:平台：Bravo / 北京时间：2026-12-30 09:00 / 这是一档
+ 快节奏的真人秀节目，讲述的是曼哈顿几位忙忙碌碌、
+ 雄心勃勃的女性的故事。看她们如何在令人艳羡的社交
+ 日程表、充满挑战的职业生涯和母亲身份之间取得平衡
+ ，以及周围大城市的喧嚣与繁华。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-14808-the-real-housewives-of-new-yo
+ rk-city/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-14808-2027-01-05@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270105T200000
-DTEND:20270105T210000
+UID:tv-14808-2027-01-06@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270106T010000Z
+DTEND:20270106T020000Z
 SUMMARY:[剧] 纽约娇妻 S16E17 第 17 集
-DESCRIPTION:Bravo｜这是一档快节奏的真人秀节目，讲述的是
- 曼哈顿几位忙忙碌碌、雄心勃勃的女性的故事。看她们
- 如何在令人艳羡的社交日程表、充满挑战的职业生涯和
- 母亲身份之间取得平衡，以及周围大城市的喧嚣与繁华
- 。
+DESCRIPTION:平台：Bravo / 北京时间：2027-01-06 09:00 / 这是一档
+ 快节奏的真人秀节目，讲述的是曼哈顿几位忙忙碌碌、
+ 雄心勃勃的女性的故事。看她们如何在令人艳羡的社交
+ 日程表、充满挑战的职业生涯和母亲身份之间取得平衡
+ ，以及周围大城市的喧嚣与繁华。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-14808-the-real-housewives-of-new-yo
+ rk-city/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-14808-2027-01-12@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270112T200000
-DTEND:20270112T210000
+UID:tv-14808-2027-01-13@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270113T010000Z
+DTEND:20270113T020000Z
 SUMMARY:[剧] 纽约娇妻 S16E18 第 18 集
-DESCRIPTION:Bravo｜这是一档快节奏的真人秀节目，讲述的是
- 曼哈顿几位忙忙碌碌、雄心勃勃的女性的故事。看她们
- 如何在令人艳羡的社交日程表、充满挑战的职业生涯和
- 母亲身份之间取得平衡，以及周围大城市的喧嚣与繁华
- 。
+DESCRIPTION:平台：Bravo / 北京时间：2027-01-13 09:00 / 这是一档
+ 快节奏的真人秀节目，讲述的是曼哈顿几位忙忙碌碌、
+ 雄心勃勃的女性的故事。看她们如何在令人艳羡的社交
+ 日程表、充满挑战的职业生涯和母亲身份之间取得平衡
+ ，以及周围大城市的喧嚣与繁华。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-14808-the-real-housewives-of-new-yo
+ rk-city/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-14808-2027-01-19@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:[剧] 纽约娇妻 S16E19 第 19 集
-DESCRIPTION:Bravo｜这是一档快节奏的真人秀节目，讲述的是
- 曼哈顿几位忙忙碌碌、雄心勃勃的女性的故事。看她们
- 如何在令人艳羡的社交日程表、充满挑战的职业生涯和
- 母亲身份之间取得平衡，以及周围大城市的喧嚣与繁华
- 。
+DESCRIPTION:平台：Bravo / 日期：2027-01-19（北京时间） / 这是
+ 一档快节奏的真人秀节目，讲述的是曼哈顿几位忙忙碌
+ 碌、雄心勃勃的女性的故事。看她们如何在令人艳羡的
+ 社交日程表、充满挑战的职业生涯和母亲身份之间取得
+ 平衡，以及周围大城市的喧嚣与繁华。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-14808-the-real-housewives-of-new-yo
+ rk-city/
 END:VEVENT
 END:VCALENDAR

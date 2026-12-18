@@ -4,62 +4,57 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 海军罪案调查处
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-4614-2027-01-12@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270112T200000
-DTEND:20270112T204300
+UID:tv-4614-2027-01-13@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270113T010000Z
+DTEND:20270113T014300Z
 SUMMARY:[剧] 海军罪案调查处 S24E09 第 9 集
-DESCRIPTION:CBS｜NCIS（海军犯罪调查机构）是一部关于一支
- 特工小组的动作剧集，这支小组隶属五角大楼的特别部
- 门，肩负着调查任何有一丝证据证明与海军及海军陆战
- 队人员有关的犯罪，且不论其级别或职位的高低。领导
- 这支小组并独立于海军指挥系统的是NCIS特工Leroy Jethro Gib
- bs，这名经验丰富的调查员与审问员是个机智、强硬并且
- 为了完成任务愿意打破常规的人。直接受Gibbs领导的是Ant
- hony DiNozzo特工，作为一名前重案组探员，其出色的本能
- 来自于大量的调查经验。之后加入他们俩的是Kate Todd，
- 一个美丽而又坚强的前特勤处特工，曾与Gibbs短兵相接。
- 还有从事技术分析工作的Abby Sci
+DESCRIPTION:平台：CBS / 北京时间：2027-01-13 09:00 / NCIS（海军
+ 犯罪调查机构）是一部关于一支特工小组的动作剧集，
+ 这支小组隶属五角大楼的特别部门，肩负着调查任何有
+ 一丝证据证明与海军及海军陆战队人员有关的犯罪，且
+ 不论其级别或职位的高低。领导这支小组并独立于海军
+ 指挥系统的是NCIS特工Leroy Jethro Gibbs，这名经验丰富的调
+ 查员与审问员是个机智、强硬并且为了完成任务愿意打
+ 破常规的人。直接受Gibbs领导的是Anthony DiNozzo特
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-4614-ncis/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-4614-2027-01-19@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270119T200000
-DTEND:20270119T204300
+UID:tv-4614-2027-01-20@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270120T010000Z
+DTEND:20270120T014300Z
 SUMMARY:[剧] 海军罪案调查处 S24E10 第 10 集
-DESCRIPTION:CBS｜NCIS（海军犯罪调查机构）是一部关于一支
- 特工小组的动作剧集，这支小组隶属五角大楼的特别部
- 门，肩负着调查任何有一丝证据证明与海军及海军陆战
- 队人员有关的犯罪，且不论其级别或职位的高低。领导
- 这支小组并独立于海军指挥系统的是NCIS特工Leroy Jethro Gib
- bs，这名经验丰富的调查员与审问员是个机智、强硬并且
- 为了完成任务愿意打破常规的人。直接受Gibbs领导的是Ant
- hony DiNozzo特工，作为一名前重案组探员，其出色的本能
- 来自于大量的调查经验。之后加入他们俩的是Kate Todd，
- 一个美丽而又坚强的前特勤处特工，曾与Gibbs短兵相接。
- 还有从事技术分析工作的Abby Sci
+DESCRIPTION:平台：CBS / 北京时间：2027-01-20 09:00 / NCIS（海军
+ 犯罪调查机构）是一部关于一支特工小组的动作剧集，
+ 这支小组隶属五角大楼的特别部门，肩负着调查任何有
+ 一丝证据证明与海军及海军陆战队人员有关的犯罪，且
+ 不论其级别或职位的高低。领导这支小组并独立于海军
+ 指挥系统的是NCIS特工Leroy Jethro Gibbs，这名经验丰富的调
+ 查员与审问员是个机智、强硬并且为了完成任务愿意打
+ 破常规的人。直接受Gibbs领导的是Anthony DiNozzo特
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-4614-ncis/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-4614-2027-01-26@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270126T200000
-DTEND:20270126T210000
+UID:tv-4614-2027-01-27@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270127T010000Z
+DTEND:20270127T020000Z
 SUMMARY:[剧] 海军罪案调查处 S24E11 Phantom Pain
-DESCRIPTION:CBS｜NCIS（海军犯罪调查机构）是一部关于一支
- 特工小组的动作剧集，这支小组隶属五角大楼的特别部
- 门，肩负着调查任何有一丝证据证明与海军及海军陆战
- 队人员有关的犯罪，且不论其级别或职位的高低。领导
- 这支小组并独立于海军指挥系统的是NCIS特工Leroy Jethro Gib
- bs，这名经验丰富的调查员与审问员是个机智、强硬并且
- 为了完成任务愿意打破常规的人。直接受Gibbs领导的是Ant
- hony DiNozzo特工，作为一名前重案组探员，其出色的本能
- 来自于大量的调查经验。之后加入他们俩的是Kate Todd，
- 一个美丽而又坚强的前特勤处特工，曾与Gibbs短兵相接。
- 还有从事技术分析工作的Abby Sci
+DESCRIPTION:平台：CBS / 北京时间：2027-01-27 09:00 / NCIS（海军
+ 犯罪调查机构）是一部关于一支特工小组的动作剧集，
+ 这支小组隶属五角大楼的特别部门，肩负着调查任何有
+ 一丝证据证明与海军及海军陆战队人员有关的犯罪，且
+ 不论其级别或职位的高低。领导这支小组并独立于海军
+ 指挥系统的是NCIS特工Leroy Jethro Gibbs，这名经验丰富的调
+ 查员与审问员是个机智、强硬并且为了完成任务愿意打
+ 破常规的人。直接受Gibbs领导的是Anthony DiNozzo特
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-4614-ncis/
 END:VEVENT
 END:VCALENDAR

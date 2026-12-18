@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · 屠乐场
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:mv-1442761@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:[电影] 屠乐场
+DESCRIPTION:平台：院线 / 日期：2027-01-29（北京时间） / 万
+ 圣节那天发生了可怕的事情，一名被指控大规模屠杀的
+ 男子逃出了警察管辖，跑到一个主题公园的万圣节主题
+ 景点：一处血腥的鬼屋，一连串真正的血案来临。
+CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1442761-slayground/
+END:VEVENT
+END:VCALENDAR

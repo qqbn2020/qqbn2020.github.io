@@ -4,31 +4,32 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Dateline: Secrets Uncovered
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-74284-2026-12-16@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:[剧] Dateline: Secrets Uncovered S18E06 第 6 集
-DESCRIPTION:Oxygen｜For more than 25 years\, Dateline has brought viewers 
- investigations into some of biggest mysteries in America. This entry in th
- e franchise takes a second look at some of the most mysterious cases of re
- cent history. It explores the stories through firsthand accounts told by p
- eople who are clos
+DESCRIPTION:平台：Oxygen / 日期：2026-12-16（北京时间） / For m
+ ore than 25 years\, Dateline has brought viewers investigations into some 
+ of biggest mysteries in America. This entry in the franchise takes a secon
+ d look at some of the most mysterious cases of r
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-74284-dateline-secrets-uncovered/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-74284-2026-12-23@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[剧] Dateline: Secrets Uncovered S18E07 第 7 集
-DESCRIPTION:Oxygen｜For more than 25 years\, Dateline has brought viewers 
- investigations into some of biggest mysteries in America. This entry in th
- e franchise takes a second look at some of the most mysterious cases of re
- cent history. It explores the stories through firsthand accounts told by p
- eople who are clos
+DESCRIPTION:平台：Oxygen / 日期：2026-12-23（北京时间） / For m
+ ore than 25 years\, Dateline has brought viewers investigations into some 
+ of biggest mysteries in America. This entry in the franchise takes a secon
+ d look at some of the most mysterious cases of r
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-74284-dateline-secrets-uncovered/
 END:VEVENT
 END:VCALENDAR

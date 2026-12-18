@@ -4,16 +4,19 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 河
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-1520592@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:[电影] 河
-DESCRIPTION:院线｜三名关系疏远的兄弟姐妹去到一条乡下的
- 河流，洒下父亲的骨灰，却被困在了水上：那叶孤舟被
- 一个无脸的杀手缠上了。
+DESCRIPTION:平台：院线 / 日期：2027-01-15（北京时间） / 三
+ 名关系疏远的兄弟姐妹去到一条乡下的河流，洒下父亲
+ 的骨灰，却被困在了水上：那叶孤舟被一个无脸的杀手
+ 缠上了。
 CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1520592-river/
 END:VEVENT
 END:VCALENDAR

@@ -4,37 +4,40 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 打败巴比富雷
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-62481-2026-12-15@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[剧] 打败巴比富雷 S45E05 第 5 集
-DESCRIPTION:Food Network｜两位才华横溢的厨师为了有机会击败
- 鲍比·弗莱而针锋相对。要找到鲍比，厨师们必须首先面
- 对面，用鲍比选择的秘密食材制作出一道壮观的菜肴。
- 评委Alex Guarnaschelli和Jeff Mauro知道鲍比的长处和短处。他
- 们的目标是：挑选一位有能力在自己的竞技场上击败鲍
- 比·弗雷的厨师。获胜的厨师可以用他或她的招牌菜挑战
- 鲍比。如果鲍比倒下，获胜者可以告诉全世界：“我打
- 败了鲍比·弗雷！”
+DESCRIPTION:平台：Food Network / 日期：2026-12-15（北京时间） /
+  两位才华横溢的厨师为了有机会击败鲍比·弗莱而针锋
+ 相对。要找到鲍比，厨师们必须首先面对面，用鲍比选
+ 择的秘密食材制作出一道壮观的菜肴。评委Alex Guarnaschell
+ i和Jeff Mauro知道鲍比的长处和短处。他们的目标是：挑选
+ 一位有能力在自己的竞技场上击败鲍比·弗雷的厨师。获
+ 胜的厨师可以用他或她的招牌菜挑战鲍比。如果鲍比倒
+ 下，获胜者可以告诉全世界：“我打败了鲍比·弗雷！”
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-62481-beat-bobby-flay/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-62481-2026-12-22@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:[剧] 打败巴比富雷 S45E06 第 6 集
-DESCRIPTION:Food Network｜两位才华横溢的厨师为了有机会击败
- 鲍比·弗莱而针锋相对。要找到鲍比，厨师们必须首先面
- 对面，用鲍比选择的秘密食材制作出一道壮观的菜肴。
- 评委Alex Guarnaschelli和Jeff Mauro知道鲍比的长处和短处。他
- 们的目标是：挑选一位有能力在自己的竞技场上击败鲍
- 比·弗雷的厨师。获胜的厨师可以用他或她的招牌菜挑战
- 鲍比。如果鲍比倒下，获胜者可以告诉全世界：“我打
- 败了鲍比·弗雷！”
+DESCRIPTION:平台：Food Network / 日期：2026-12-22（北京时间） /
+  两位才华横溢的厨师为了有机会击败鲍比·弗莱而针锋
+ 相对。要找到鲍比，厨师们必须首先面对面，用鲍比选
+ 择的秘密食材制作出一道壮观的菜肴。评委Alex Guarnaschell
+ i和Jeff Mauro知道鲍比的长处和短处。他们的目标是：挑选
+ 一位有能力在自己的竞技场上击败鲍比·弗雷的厨师。获
+ 胜的厨师可以用他或她的招牌菜挑战鲍比。如果鲍比倒
+ 下，获胜者可以告诉全世界：“我打败了鲍比·弗雷！”
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-62481-beat-bobby-flay/
 END:VEVENT
 END:VCALENDAR

@@ -5,18 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 剧场版 魔法少女小圆〈魔女之夜的
  回天〉
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-822653@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:[电影] 剧场版 魔法少女小圆〈魔女之夜的回天〉
-DESCRIPTION:院线｜《剧场版 魔法少女小圆〈魔女之夜的回
- 天〉》是由SHAFT负责制作的原创动画电影。该动画电影是
- 动画《魔法少女小圆》系列的第4部剧场版动画，也是2013
- 年剧场版动画《剧场版 魔法少女小圆 [新篇] 叛逆的物语
- 》的正统续篇。
+DESCRIPTION:平台：院线 / 日期：2027-01-16（北京时间） / 《
+ 剧场版 魔法少女小圆〈魔女之夜的回天〉》是由SHAFT负
+ 责制作的原创动画电影。该动画电影是动画《魔法少女
+ 小圆》系列的第4部剧场版动画，也是2013年剧场版动画《
+ 剧场版 魔法少女小圆 [新篇] 叛逆的物语》的正统续篇。
 CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-822653-x/
 END:VEVENT
 END:VCALENDAR

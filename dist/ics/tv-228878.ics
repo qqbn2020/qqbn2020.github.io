@@ -4,16 +4,18 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 常见副作用
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-228878-2027-01-24@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270124T230000
-DTEND:20270125T000000
+UID:tv-228878-2027-01-25@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270125T040000Z
+DTEND:20270125T050000Z
 SUMMARY:[剧] 常见副作用 S02E01 第 1 集
-DESCRIPTION:Adult Swim｜马歇尔与弗朗西丝这对老同学揭开了
- 一起阴谋，而这个邪恶阴谋企图毁灭一种能治癒世上所
- 有疾病的神奇蘑菇 。
+DESCRIPTION:平台：Adult Swim / 北京时间：2027-01-25 12:00 / 马歇
+ 尔与弗朗西丝这对老同学揭开了一起阴谋，而这个邪恶
+ 阴谋企图毁灭一种能治癒世上所有疾病的神奇蘑菇 。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-228878-common-side-effects/
 END:VEVENT
 END:VCALENDAR

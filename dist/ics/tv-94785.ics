@@ -4,18 +4,19 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Ready to Love
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-94785-2026-12-18@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:[剧] Ready to Love S12E12 第 12 集
-DESCRIPTION:OWN｜A dating series exploring the real-life dating interactio
- ns of sexy\, successful and grown black men and women in their 30s and 40s
-  who are each looking for lasting love and an authentic relationship. A un
- ique twist on a typical dating show\, Ready to Love highlights the men's o
- bservations and exp
+DESCRIPTION:平台：OWN / 日期：2026-12-18（北京时间） / A dating
+  series exploring the real-life dating interactions of sexy\, successful a
+ nd grown black men and women in their 30s and 40s who are each looking for
+  lasting love and an authentic relationship. 
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-94785-ready-to-love/
 END:VEVENT
 END:VCALENDAR

@@ -4,57 +4,58 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · The Rockford Files
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-321956-2027-01-02@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270102T200000
-DTEND:20270102T210000
+UID:tv-321956-2027-01-03@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270103T010000Z
+DTEND:20270103T020000Z
 SUMMARY:[剧] The Rockford Files S01E01 第 1 集
-DESCRIPTION:NBC｜Newly paroled after doing time for a crime he didn’t co
- mmit\, James Rockford returns to his life as a private investigator using 
- his charm and wit to solve cases around Los Angeles. It doesn't take long 
- for his quest for legitimacy to land him squarely in the crosshairs of bot
- h local police and o
+DESCRIPTION:平台：NBC / 北京时间：2027-01-03 09:00 / Newly paroled 
+ after doing time for a crime he didn’t commit\, James Rockford returns t
+ o his life as a private investigator using his charm and wit to solve case
+ s around Los Angeles. It doesn't take lon
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-321956-the-rockford-files/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-321956-2027-01-14@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270114T200000
-DTEND:20270114T210000
+UID:tv-321956-2027-01-15@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270115T010000Z
+DTEND:20270115T020000Z
 SUMMARY:[剧] The Rockford Files S01E02 第 2 集
-DESCRIPTION:NBC｜Newly paroled after doing time for a crime he didn’t co
- mmit\, James Rockford returns to his life as a private investigator using 
- his charm and wit to solve cases around Los Angeles. It doesn't take long 
- for his quest for legitimacy to land him squarely in the crosshairs of bot
- h local police and o
+DESCRIPTION:平台：NBC / 北京时间：2027-01-15 09:00 / Newly paroled 
+ after doing time for a crime he didn’t commit\, James Rockford returns t
+ o his life as a private investigator using his charm and wit to solve case
+ s around Los Angeles. It doesn't take lon
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-321956-the-rockford-files/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-321956-2027-01-21@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270121T200000
-DTEND:20270121T210000
+UID:tv-321956-2027-01-22@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270122T010000Z
+DTEND:20270122T020000Z
 SUMMARY:[剧] The Rockford Files S01E04
-DESCRIPTION:NBC｜Newly paroled after doing time for a crime he didn’t co
- mmit\, James Rockford returns to his life as a private investigator using 
- his charm and wit to solve cases around Los Angeles. It doesn't take long 
- for his quest for legitimacy to land him squarely in the crosshairs of bot
- h local police and o
+DESCRIPTION:平台：NBC / 北京时间：2027-01-22 09:00 / Newly paroled 
+ after doing time for a crime he didn’t commit\, James Rockford returns t
+ o his life as a private investigator using his charm and wit to solve case
+ s around Los Angeles. It doesn't take lon
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-321956-the-rockford-files/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-321956-2027-01-28@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270128T200000
-DTEND:20270128T210000
+UID:tv-321956-2027-01-29@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270129T010000Z
+DTEND:20270129T020000Z
 SUMMARY:[剧] The Rockford Files S01E05 Twinfluence
-DESCRIPTION:NBC｜Newly paroled after doing time for a crime he didn’t co
- mmit\, James Rockford returns to his life as a private investigator using 
- his charm and wit to solve cases around Los Angeles. It doesn't take long 
- for his quest for legitimacy to land him squarely in the crosshairs of bot
- h local police and o
+DESCRIPTION:平台：NBC / 北京时间：2027-01-29 09:00 / Newly paroled 
+ after doing time for a crime he didn’t commit\, James Rockford returns t
+ o his life as a private investigator using his charm and wit to solve case
+ s around Los Angeles. It doesn't take lon
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-321956-the-rockford-files/
 END:VEVENT
 END:VCALENDAR

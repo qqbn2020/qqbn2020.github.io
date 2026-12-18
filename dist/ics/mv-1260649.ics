@@ -4,17 +4,19 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 勇敢者游戏3：失控世界
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-1260649@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[电影] 勇敢者游戏3：失控世界
-DESCRIPTION:院线｜改编自克里斯·范·奥斯伯格创作的同名
- 图画书。我们的英雄曾成功逃离危机四伏的勇敢者游戏
- 丛林，但这一次，游戏挣脱游戏机的束缚，将混乱席卷
- 现实世界。
+DESCRIPTION:平台：院线 / 日期：2026-12-25（北京时间） / 改
+ 编自克里斯·范·奥斯伯格创作的同名图画书。我们的英
+ 雄曾成功逃离危机四伏的勇敢者游戏丛林，但这一次，
+ 游戏挣脱游戏机的束缚，将混乱席卷现实世界。
 CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1260649-jumanji-open-world/
 END:VEVENT
 END:VCALENDAR

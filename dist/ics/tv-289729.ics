@@ -4,22 +4,24 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 反常的世界
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-289729-2026-12-17@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:[剧] 反常的世界 S01E01–E08 本日上线 8 集
-DESCRIPTION:Netflix｜改编自Jhumpa Lahiri的同名短故事集。\n\n　
- 　《反常的世界》是一部充满文化活力的史诗戏剧，讲
- 述了一个紧密团结的印度裔美国人社区在爱情、欲望和
- 归属感中前行的故事。本剧充满了细微差别、激情和令
- 人难忘的角色，它邀请观众走进马萨诸塞州剑桥内精英
- 又孤立的印度裔美国人社区。当一位忠诚的妻子与她失
- 散多年的爱人之间一段命运多舛的恋情被曝光时，丑闻
- 由此而生，而在这个紧密相连的移民社区中，新的战线
- 也随之划定。
+DESCRIPTION:平台：Netflix / 日期：2026-12-17（北京时间） / 改
+ 编自Jhumpa Lahiri的同名短故事集。\n\n　　《反常的世界》
+ 是一部充满文化活力的史诗戏剧，讲述了一个紧密团结
+ 的印度裔美国人社区在爱情、欲望和归属感中前行的故
+ 事。本剧充满了细微差别、激情和令人难忘的角色，它
+ 邀请观众走进马萨诸塞州剑桥内精英又孤立的印度裔美
+ 国人社区。当一位忠诚的妻子与她失散多年的爱人之间
+ 一段命运多舛的恋情被曝光时，丑闻由此而生，而在这
+ 个紧密相连的移民社区中，新的战线也随之划定
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-289729-unaccustomed-earth/
 END:VEVENT
 END:VCALENDAR

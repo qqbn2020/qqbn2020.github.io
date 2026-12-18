@@ -4,18 +4,19 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Rescue 911
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-10477-2026-12-28@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:[剧] Rescue 911 S08E01 第 1 集
-DESCRIPTION:CBS｜Rescue 911 is an informational reality-based television s
- eries that premiered on April 18\, 1989 and ended on August 27\, 1996. The
-  series was hosted by William Shatner and featured reenactments of emergen
- cy situations that often involved calls to 911.\n\nThough never intended a
- s a teaching tool\, va
+DESCRIPTION:平台：CBS / 日期：2026-12-28（北京时间） / Rescue 9
+ 11 is an informational reality-based television series that premiered on A
+ pril 18\, 1989 and ended on August 27\, 1996. The series was hosted by Wil
+ liam Shatner and featured reenactments of emer
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-10477-rescue-911/
 END:VEVENT
 END:VCALENDAR

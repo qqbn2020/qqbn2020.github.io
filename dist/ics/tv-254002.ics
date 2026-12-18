@@ -4,16 +4,19 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 关键角色
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-254002-2026-12-17@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:[剧] 关键角色 S04E47 第 47 集
-DESCRIPTION:YouTube｜这是一档每周直播的节目，一群专业配
- 音演员即兴发挥、角色扮演，并以掷骰子的方式演绎一
- 场史诗般的《龙与地下城》战役。
+DESCRIPTION:平台：YouTube / 日期：2026-12-17（北京时间） / 这
+ 是一档每周直播的节目，一群专业配音演员即兴发挥、
+ 角色扮演，并以掷骰子的方式演绎一场史诗般的《龙与
+ 地下城》战役。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-254002-critical-role/
 END:VEVENT
 END:VCALENDAR

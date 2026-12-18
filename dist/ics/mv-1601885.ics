@@ -4,18 +4,21 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 寒夜灯柱
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-1601885@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:[电影] 寒夜灯柱
-DESCRIPTION:院线｜在未来的某个冬天，中国北方一个几近荒
- 废的影视城，母胎solo的影视城保洁员老查生性孤僻， 只
- 有一只流浪猫和他相依为命。影视城濒临倒闭，他得到
- 一个VR设备抵工资，老查来到虚拟世界，对他来说，仿佛
- 打开了新世界的大门。
+DESCRIPTION:平台：院线 / 日期：2027-01-08（北京时间） / 在
+ 未来的某个冬天，中国北方一个几近荒废的影视城，母
+ 胎solo的影视城保洁员老查生性孤僻， 只有一只流浪猫和
+ 他相依为命。影视城濒临倒闭，他得到一个VR设备抵工资
+ ，老查来到虚拟世界，对他来说，仿佛打开了新世界的
+ 大门。
 CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1601885-x/
 END:VEVENT
 END:VCALENDAR

@@ -4,17 +4,19 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 典当之星
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-21755-2026-12-16@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261216T210000
-DTEND:20261216T214100
+UID:tv-21755-2026-12-17@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261217T020000Z
+DTEND:20261217T024100Z
 SUMMARY:[剧] 典当之星 S25E12 第 12 集
-DESCRIPTION:History｜Go inside the colorful world of the pawn business. At
-  the Gold & Silver Pawn Shop on the outskirts of Las Vegas\, generations o
- f the Harrison family run the family business\, and there’s clashing and
-  camaraderie every step of the way.
+DESCRIPTION:平台：History / 北京时间：2026-12-17 10:00 / Go inside 
+ the colorful world of the pawn business. At the Gold & Silver Pawn Shop on
+  the outskirts of Las Vegas\, generations of the Harrison family run the f
+ amily business\, and there’s clashing and ca
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-21755-pawn-stars/
 END:VEVENT
 END:VCALENDAR

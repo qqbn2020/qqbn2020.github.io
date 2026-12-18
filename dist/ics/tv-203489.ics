@@ -4,26 +4,46 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 瘪四与大头蛋
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-203489-2026-12-16@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261216T223000
-DTEND:20261216T233000
-SUMMARY:[剧] 瘪四与大头蛋 S04E23–E24 本日上线 2 集
-DESCRIPTION:Comedy Central｜　　金发瘪四与黑发大头蛋是一对
- 正值青春期的死党，他们认为凡是只能归纳为两类，不
- 是酷就是逊！这对荷尔蒙分泌过盛的宝贝并不笨，只是
- 聪明没用对地方，他们满脑子想的都是怎样上马子，急
- 欲摆脱处男之身的他们可以把任何事物都形容得“性“
- 致勃勃，令人绝倒！本片缘起于瘪赐与大头蛋的电视遭
- 窃，他们急著上天下海四处找寻，终于来到一煎破旅馆
- ，遇到个叫曼迪的老粗。曼迪说他愿付一万元雇他们去
- 洛杉矶“做“了他老婆，色欲薰心的瘪四与大头蛋一听
- ，不禁喜出望外，殊不知此“做“非彼“做“！于是，
- 他们欢天喜地的搭上往洛杉矶的飞机，展开他们的处男
- 航（第一次搭飞机）。但到了洛杉矶，事情并不如他们
- 所想像的，为
+DTSTAMP:20261218T021207Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:[剧] 瘪四与大头蛋 S04E24 第 24 集
+DESCRIPTION:平台：Comedy Central / 日期：2026-12-16（北京时间）
+  / 　　金发瘪四与黑发大头蛋是一对正值青春期的死党
+ ，他们认为凡是只能归纳为两类，不是酷就是逊！这对
+ 荷尔蒙分泌过盛的宝贝并不笨，只是聪明没用对地方，
+ 他们满脑子想的都是怎样上马子，急欲摆脱处男之身的
+ 他们可以把任何事物都形容得“性“致勃勃，令人绝倒
+ ！本片缘起于瘪赐与大头蛋的电视遭窃，他们急著上天
+ 下海四处找寻，终于来到一煎破旅馆，遇到个叫曼迪的
+ 老粗。曼迪说他愿付一万元雇他们去洛杉矶“做“了他
+ 老婆，色欲薰心的瘪
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-203489-mike-judges-beavis-and-butt-
+ head/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-203489-2026-12-17@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261217T033000Z
+DTEND:20261217T043000Z
+SUMMARY:[剧] 瘪四与大头蛋 S04E23 第 23 集
+DESCRIPTION:平台：Comedy Central / 北京时间：2026-12-17 11:30 / 　
+ 　金发瘪四与黑发大头蛋是一对正值青春期的死党，他
+ 们认为凡是只能归纳为两类，不是酷就是逊！这对荷尔
+ 蒙分泌过盛的宝贝并不笨，只是聪明没用对地方，他们
+ 满脑子想的都是怎样上马子，急欲摆脱处男之身的他们
+ 可以把任何事物都形容得“性“致勃勃，令人绝倒！本
+ 片缘起于瘪赐与大头蛋的电视遭窃，他们急著上天下海
+ 四处找寻，终于来到一煎破旅馆，遇到个叫曼迪的老粗
+ 。曼迪说他愿付一万元雇他们去洛杉矶“做“了他老婆
+ ，色欲薰心的瘪
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-203489-mike-judges-beavis-and-butt-
+ head/
 END:VEVENT
 END:VCALENDAR

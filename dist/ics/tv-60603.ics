@@ -4,77 +4,84 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 橡树岛诅咒之谜
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-60603-2026-12-15@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261215T210000
-DTEND:20261215T220000
+UID:tv-60603-2026-12-16@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261216T020000Z
+DTEND:20261216T030000Z
 SUMMARY:[剧] 橡树岛诅咒之谜 S14E06 第 6 集
-DESCRIPTION:History｜Follow brothers Marty and Rick Lagina through their e
- ffort to find the speculated - and as of yet undiscovered - buried treasur
- e believed to have been concealed through extraordinary means on Oak Islan
- d.
+DESCRIPTION:平台：History / 北京时间：2026-12-16 10:00 / Follow bro
+ thers Marty and Rick Lagina through their effort to find the speculated - 
+ and as of yet undiscovered - buried treasure believed to have been conceal
+ ed through extraordinary means on Oak Isla
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-60603-the-curse-of-oak-island/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-60603-2026-12-22@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261222T210000
-DTEND:20261222T220000
+UID:tv-60603-2026-12-23@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261223T020000Z
+DTEND:20261223T030000Z
 SUMMARY:[剧] 橡树岛诅咒之谜 S14E07 第 7 集
-DESCRIPTION:History｜Follow brothers Marty and Rick Lagina through their e
- ffort to find the speculated - and as of yet undiscovered - buried treasur
- e believed to have been concealed through extraordinary means on Oak Islan
- d.
+DESCRIPTION:平台：History / 北京时间：2026-12-23 10:00 / Follow bro
+ thers Marty and Rick Lagina through their effort to find the speculated - 
+ and as of yet undiscovered - buried treasure believed to have been conceal
+ ed through extraordinary means on Oak Isla
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-60603-the-curse-of-oak-island/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-60603-2026-12-29@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:[剧] 橡树岛诅咒之谜 S14E08 第 8 集
-DESCRIPTION:History｜Follow brothers Marty and Rick Lagina through their e
- ffort to find the speculated - and as of yet undiscovered - buried treasur
- e believed to have been concealed through extraordinary means on Oak Islan
- d.
+DESCRIPTION:平台：History / 日期：2026-12-29（北京时间） / Foll
+ ow brothers Marty and Rick Lagina through their effort to find the specula
+ ted - and as of yet undiscovered - buried treasure believed to have been c
+ oncealed through extraordinary means on Oak Isla
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-60603-the-curse-of-oak-island/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-60603-2027-01-05@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:[剧] 橡树岛诅咒之谜 S14E09 第 9 集
-DESCRIPTION:History｜Follow brothers Marty and Rick Lagina through their e
- ffort to find the speculated - and as of yet undiscovered - buried treasur
- e believed to have been concealed through extraordinary means on Oak Islan
- d.
+DESCRIPTION:平台：History / 日期：2027-01-05（北京时间） / Foll
+ ow brothers Marty and Rick Lagina through their effort to find the specula
+ ted - and as of yet undiscovered - buried treasure believed to have been c
+ oncealed through extraordinary means on Oak Isla
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-60603-the-curse-of-oak-island/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-60603-2027-01-12@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:[剧] 橡树岛诅咒之谜 S14E10 第 10 集
-DESCRIPTION:History｜Follow brothers Marty and Rick Lagina through their e
- ffort to find the speculated - and as of yet undiscovered - buried treasur
- e believed to have been concealed through extraordinary means on Oak Islan
- d.
+DESCRIPTION:平台：History / 日期：2027-01-12（北京时间） / Foll
+ ow brothers Marty and Rick Lagina through their effort to find the specula
+ ted - and as of yet undiscovered - buried treasure believed to have been c
+ oncealed through extraordinary means on Oak Isla
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-60603-the-curse-of-oak-island/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-60603-2027-01-19@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:[剧] 橡树岛诅咒之谜 S14E11 第 11 集
-DESCRIPTION:History｜Follow brothers Marty and Rick Lagina through their e
- ffort to find the speculated - and as of yet undiscovered - buried treasur
- e believed to have been concealed through extraordinary means on Oak Islan
- d.
+DESCRIPTION:平台：History / 日期：2027-01-19（北京时间） / Foll
+ ow brothers Marty and Rick Lagina through their effort to find the specula
+ ted - and as of yet undiscovered - buried treasure believed to have been c
+ oncealed through extraordinary means on Oak Isla
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-60603-the-curse-of-oak-island/
 END:VEVENT
 END:VCALENDAR

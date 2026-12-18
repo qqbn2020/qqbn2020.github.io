@@ -4,15 +4,18 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · GayVN Awards
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-283078-2027-01-21@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:[剧] GayVN Awards S22E01 第 1 集
-DESCRIPTION:Showtime｜The GayVN Awards are film awards presented annually 
- to honor work done in the gay pornographic industry.
+DESCRIPTION:平台：Showtime / 日期：2027-01-21（北京时间） / The
+  GayVN Awards are film awards presented annually to honor work done in the
+  gay pornographic industry.
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-283078-gayvn-awards/
 END:VEVENT
 END:VCALENDAR

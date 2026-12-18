@@ -4,83 +4,84 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Ozark Law
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-280685-2026-12-16@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261216T220000
-DTEND:20261216T224200
+UID:tv-280685-2026-12-17@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261217T030000Z
+DTEND:20261217T034200Z
 SUMMARY:[剧] Ozark Law S03E07 第 7 集
-DESCRIPTION:A&E｜For nine months of the year\, the peaceful towns around c
- entral Missouri’s Lake of the Ozarks are home to just a few thousand res
- idents. However\, when summer arrives\, millions of tourists flock to the 
- area\, seeking fun on the water and vibrant nightlife in the bars. This su
- rge transforms the sere
+DESCRIPTION:平台：A&E / 北京时间：2026-12-17 11:00 / For nine month
+ s of the year\, the peaceful towns around central Missouri’s Lake of the
+  Ozarks are home to just a few thousand residents. However\, when summer a
+ rrives\, millions of tourists flock to the 
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-280685-ozark-law/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-280685-2026-12-23@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261223T220000
-DTEND:20261223T230000
+UID:tv-280685-2026-12-24@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261224T030000Z
+DTEND:20261224T040000Z
 SUMMARY:[剧] Ozark Law S03E08 Curfew Crackdown & Close Pursuit
-DESCRIPTION:A&E｜For nine months of the year\, the peaceful towns around c
- entral Missouri’s Lake of the Ozarks are home to just a few thousand res
- idents. However\, when summer arrives\, millions of tourists flock to the 
- area\, seeking fun on the water and vibrant nightlife in the bars. This su
- rge transforms the sere
+DESCRIPTION:平台：A&E / 北京时间：2026-12-24 11:00 / For nine month
+ s of the year\, the peaceful towns around central Missouri’s Lake of the
+  Ozarks are home to just a few thousand residents. However\, when summer a
+ rrives\, millions of tourists flock to the 
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-280685-ozark-law/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-280685-2027-01-06@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270106T220000
-DTEND:20270106T230000
+UID:tv-280685-2027-01-07@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270107T030000Z
+DTEND:20270107T040000Z
 SUMMARY:[剧] Ozark Law S03E09 One Bad Mistake
-DESCRIPTION:A&E｜For nine months of the year\, the peaceful towns around c
- entral Missouri’s Lake of the Ozarks are home to just a few thousand res
- idents. However\, when summer arrives\, millions of tourists flock to the 
- area\, seeking fun on the water and vibrant nightlife in the bars. This su
- rge transforms the sere
+DESCRIPTION:平台：A&E / 北京时间：2027-01-07 11:00 / For nine month
+ s of the year\, the peaceful towns around central Missouri’s Lake of the
+  Ozarks are home to just a few thousand residents. However\, when summer a
+ rrives\, millions of tourists flock to the 
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-280685-ozark-law/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-280685-2027-01-13@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270113T220000
-DTEND:20270113T230000
+UID:tv-280685-2027-01-14@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270114T030000Z
+DTEND:20270114T040000Z
 SUMMARY:[剧] Ozark Law S03E10 Boats\, Booze & Bears
-DESCRIPTION:A&E｜For nine months of the year\, the peaceful towns around c
- entral Missouri’s Lake of the Ozarks are home to just a few thousand res
- idents. However\, when summer arrives\, millions of tourists flock to the 
- area\, seeking fun on the water and vibrant nightlife in the bars. This su
- rge transforms the sere
+DESCRIPTION:平台：A&E / 北京时间：2027-01-14 11:00 / For nine month
+ s of the year\, the peaceful towns around central Missouri’s Lake of the
+  Ozarks are home to just a few thousand residents. However\, when summer a
+ rrives\, millions of tourists flock to the 
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-280685-ozark-law/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-280685-2027-01-20@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270120T220000
-DTEND:20270120T230000
+UID:tv-280685-2027-01-21@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270121T030000Z
+DTEND:20270121T040000Z
 SUMMARY:[剧] Ozark Law S03E11 Labor Day Unleashed
-DESCRIPTION:A&E｜For nine months of the year\, the peaceful towns around c
- entral Missouri’s Lake of the Ozarks are home to just a few thousand res
- idents. However\, when summer arrives\, millions of tourists flock to the 
- area\, seeking fun on the water and vibrant nightlife in the bars. This su
- rge transforms the sere
+DESCRIPTION:平台：A&E / 北京时间：2027-01-21 11:00 / For nine month
+ s of the year\, the peaceful towns around central Missouri’s Lake of the
+  Ozarks are home to just a few thousand residents. However\, when summer a
+ rrives\, millions of tourists flock to the 
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-280685-ozark-law/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-280685-2027-01-27@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270127T220000
-DTEND:20270127T230000
+UID:tv-280685-2027-01-28@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270128T030000Z
+DTEND:20270128T040000Z
 SUMMARY:[剧] Ozark Law S03E12 Summer's Last Ride
-DESCRIPTION:A&E｜For nine months of the year\, the peaceful towns around c
- entral Missouri’s Lake of the Ozarks are home to just a few thousand res
- idents. However\, when summer arrives\, millions of tourists flock to the 
- area\, seeking fun on the water and vibrant nightlife in the bars. This su
- rge transforms the sere
+DESCRIPTION:平台：A&E / 北京时间：2027-01-28 11:00 / For nine month
+ s of the year\, the peaceful towns around central Missouri’s Lake of the
+  Ozarks are home to just a few thousand residents. However\, when summer a
+ rrives\, millions of tourists flock to the 
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-280685-ozark-law/
 END:VEVENT
 END:VCALENDAR

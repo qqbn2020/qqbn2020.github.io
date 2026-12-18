@@ -4,17 +4,20 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 美国大师
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-15069-2026-12-29@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261229T210000
-DTEND:20261229T220000
+UID:tv-15069-2026-12-30@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261230T020000Z
+DTEND:20261230T030000Z
 SUMMARY:[剧] 美国大师 S41E01 第 1 集
-DESCRIPTION:PBS｜《美国大师》是PBS电视台推出的人物传记系
- 列节目，聚焦于那些在美国文化版图上留下不朽印记的
- 文学巨匠、音乐传奇、视觉与表演艺术家、戏剧大师、
- 电影制作人及其他领域杰出人物。
+DESCRIPTION:平台：PBS / 北京时间：2026-12-30 10:00 / 《美国大
+ 师》是PBS电视台推出的人物传记系列节目，聚焦于那些
+ 在美国文化版图上留下不朽印记的文学巨匠、音乐传奇
+ 、视觉与表演艺术家、戏剧大师、电影制作人及其他领
+ 域杰出人物。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-15069-american-masters/
 END:VEVENT
 END:VCALENDAR

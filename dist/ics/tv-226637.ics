@@ -4,49 +4,58 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 潜能探案组
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-226637-2027-01-05@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270105T210100
-DTEND:20270105T220100
+UID:tv-226637-2027-01-06@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270106T020100Z
+DTEND:20270106T030100Z
 SUMMARY:[剧] 潜能探案组 S03E01 第 1 集
-DESCRIPTION:ABC｜摩根是一位头脑非凡的单身妈妈，她非常规
- 的探案秘诀让她与一位循规蹈矩但经验丰富的侦探建立
- 了不寻常且势不可挡的合作伙伴关系。
+DESCRIPTION:平台：ABC / 北京时间：2027-01-06 10:01 / 摩根是一
+ 位头脑非凡的单身妈妈，她非常规的探案秘诀让她与一
+ 位循规蹈矩但经验丰富的侦探建立了不寻常且势不可挡
+ 的合作伙伴关系。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-226637-high-potential/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-226637-2027-01-12@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270112T210000
-DTEND:20270112T220000
+UID:tv-226637-2027-01-13@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270113T020000Z
+DTEND:20270113T030000Z
 SUMMARY:[剧] 潜能探案组 S03E02 第 2 集
-DESCRIPTION:ABC｜摩根是一位头脑非凡的单身妈妈，她非常规
- 的探案秘诀让她与一位循规蹈矩但经验丰富的侦探建立
- 了不寻常且势不可挡的合作伙伴关系。
+DESCRIPTION:平台：ABC / 北京时间：2027-01-13 10:00 / 摩根是一
+ 位头脑非凡的单身妈妈，她非常规的探案秘诀让她与一
+ 位循规蹈矩但经验丰富的侦探建立了不寻常且势不可挡
+ 的合作伙伴关系。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-226637-high-potential/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-226637-2027-01-19@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:[剧] 潜能探案组 S03E03 第 3 集
-DESCRIPTION:ABC｜摩根是一位头脑非凡的单身妈妈，她非常规
- 的探案秘诀让她与一位循规蹈矩但经验丰富的侦探建立
- 了不寻常且势不可挡的合作伙伴关系。
+DESCRIPTION:平台：ABC / 日期：2027-01-19（北京时间） / 摩根
+ 是一位头脑非凡的单身妈妈，她非常规的探案秘诀让她
+ 与一位循规蹈矩但经验丰富的侦探建立了不寻常且势不
+ 可挡的合作伙伴关系。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-226637-high-potential/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-226637-2027-01-26@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:[剧] 潜能探案组 S03E04 第 4 集
-DESCRIPTION:ABC｜摩根是一位头脑非凡的单身妈妈，她非常规
- 的探案秘诀让她与一位循规蹈矩但经验丰富的侦探建立
- 了不寻常且势不可挡的合作伙伴关系。
+DESCRIPTION:平台：ABC / 日期：2027-01-26（北京时间） / 摩根
+ 是一位头脑非凡的单身妈妈，她非常规的探案秘诀让她
+ 与一位循规蹈矩但经验丰富的侦探建立了不寻常且势不
+ 可挡的合作伙伴关系。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-226637-high-potential/
 END:VEVENT
 END:VCALENDAR

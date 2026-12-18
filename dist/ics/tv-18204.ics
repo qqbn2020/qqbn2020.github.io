@@ -4,25 +4,31 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 新泽西娇妻
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-18204-2027-01-19@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:[剧] 新泽西娇妻 S15E01 第1集
-DESCRIPTION:Bravo｜第十五季首播，新的一季开始，名媛们的
- 故事继续。
+DESCRIPTION:平台：Bravo / 日期：2027-01-19（北京时间） / 第十
+ 五季首播，新的一季开始，名媛们的故事继续。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-18204-the-real-housewives-of-new-je
+ rsey/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-18204-2027-01-26@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:[剧] 新泽西娇妻 S15E02 第 2 集
-DESCRIPTION:Bravo｜新泽西州花园州的富太们，友情、家庭、
- 权力斗争和没完没了的drama。
+DESCRIPTION:平台：Bravo / 日期：2027-01-26（北京时间） / 新泽
+ 西州花园州的富太们，友情、家庭、权力斗争和没完没
+ 了的drama。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-18204-the-real-housewives-of-new-je
+ rsey/
 END:VEVENT
 END:VCALENDAR

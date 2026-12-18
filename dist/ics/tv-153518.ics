@@ -4,15 +4,18 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Ghost Files
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-153518-2027-01-07@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:[剧] Ghost Files S07E01 第 1 集
-DESCRIPTION:YouTube｜Paranormal believer Ryan and his skeptic friend Shane
-  investigate the world’s most haunted places.
+DESCRIPTION:平台：YouTube / 日期：2027-01-07（北京时间） / Para
+ normal believer Ryan and his skeptic friend Shane investigate the world’
+ s most haunted places.
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-153518-ghost-files/
 END:VEVENT
 END:VCALENDAR

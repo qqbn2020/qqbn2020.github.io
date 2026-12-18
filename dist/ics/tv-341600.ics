@@ -4,38 +4,45 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 莎莉希的12个圣诞游戏
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-341600-2026-12-26@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:[剧] 莎莉希的12个圣诞游戏 S01E05 第 5 集
-DESCRIPTION:Netflix｜在这场精彩绝伦的比赛中，莎莉希·马特
- 和伙伴们一边争夺堆积如山的礼物，一边全力阻止冒牌
- 货偷走所有礼物。
+DESCRIPTION:平台：Netflix / 日期：2026-12-26（北京时间） / 在
+ 这场精彩绝伦的比赛中，莎莉希·马特和伙伴们一边争夺
+ 堆积如山的礼物，一边全力阻止冒牌货偷走所有礼物。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-341600-salishs-12-games-of-christma
+ s/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-341600-2027-01-02@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:[剧] 莎莉希的12个圣诞游戏 S01E06 第 6 集
-DESCRIPTION:Netflix｜在这场精彩绝伦的比赛中，莎莉希·马特
- 和伙伴们一边争夺堆积如山的礼物，一边全力阻止冒牌
- 货偷走所有礼物。
+DESCRIPTION:平台：Netflix / 日期：2027-01-02（北京时间） / 在
+ 这场精彩绝伦的比赛中，莎莉希·马特和伙伴们一边争夺
+ 堆积如山的礼物，一边全力阻止冒牌货偷走所有礼物。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-341600-salishs-12-games-of-christma
+ s/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-341600-2027-01-09@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:[剧] 莎莉希的12个圣诞游戏 S01E07 第 7 集
-DESCRIPTION:Netflix｜在这场精彩绝伦的比赛中，莎莉希·马特
- 和伙伴们一边争夺堆积如山的礼物，一边全力阻止冒牌
- 货偷走所有礼物。
+DESCRIPTION:平台：Netflix / 日期：2027-01-09（北京时间） / 在
+ 这场精彩绝伦的比赛中，莎莉希·马特和伙伴们一边争夺
+ 堆积如山的礼物，一边全力阻止冒牌货偷走所有礼物。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-341600-salishs-12-games-of-christma
+ s/
 END:VEVENT
 END:VCALENDAR

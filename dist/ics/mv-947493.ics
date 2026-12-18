@@ -4,18 +4,21 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 钢铁男孩
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-947493@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:[电影] 钢铁男孩
-DESCRIPTION:院线｜20世纪80年代的法国乡村，10岁的克里斯托
- 夫生活在传统严苛的家庭中。身体突然失去平衡，迫使
- 他佩戴沉重的铁质矫形支架，也让他开始接触音乐，结
- 识新朋友。在成长过程中，他逐渐寻找自我，也重新审
- 视与父亲之间的关系。
+DESCRIPTION:平台：院线 / 日期：2027-01-22（北京时间） / 20世
+ 纪80年代的法国乡村，10岁的克里斯托夫生活在传统严苛
+ 的家庭中。身体突然失去平衡，迫使他佩戴沉重的铁质
+ 矫形支架，也让他开始接触音乐，结识新朋友。在成长
+ 过程中，他逐渐寻找自我，也重新审视与父亲之间的关
+ 系。
 CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-947493-le-corset/
 END:VEVENT
 END:VCALENDAR

@@ -1,5 +1,5 @@
 /* tv-date service worker — versioned cache, offline fallback, asset SWR */
-var CACHE = 'tvdate-efc7e140';
+var CACHE = 'tvdate-2c8b3e99';
 var CORE = [
   './',
   './index.html',
@@ -39,8 +39,22 @@ function isAsset(url) {
 function cachePut(req, res) {
   if (res && res.ok && res.type === 'basic') {
     var copy = res.clone();
-    caches.open(CACHE).then(function (c) { c.put(req, copy); }).catch(function () {});
+    caches.open(CACHE).then(function (c) {
+      return c.put(req, copy).then(function () { return trim(c); });
+    }).catch(function () {});
   }
+}
+
+// posters are content-hashed per rebuild, so without a cap the cache grows with
+// every build forever. ~240 entries covers a full scroll-through of the archive.
+var MAX_ENTRIES = 240;
+function trim(cache) {
+  return cache.keys().then(function (keys) {
+    if (keys.length <= MAX_ENTRIES) return;
+    return Promise.all(keys.slice(0, keys.length - MAX_ENTRIES).map(function (k) {
+      return cache.delete(k);
+    }));
+  }).catch(function () {});
 }
 
 self.addEventListener('fetch', function (event) {

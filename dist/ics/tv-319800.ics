@@ -4,17 +4,20 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 海军罪案调查处：纽约
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-319800-2027-01-12@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:[剧] 海军罪案调查处：纽约 S01E09 第 9 集
-DESCRIPTION:CBS｜　海军犯罪调查处探员Sam Hanna回到家乡纽约
- 市，加入当地分部，与一位不羁的探员搭档，并协助领
- 导一支新团队，执行高风险任务，以保卫这座全球最重
- 要的城市和港口之一。
+DESCRIPTION:平台：CBS / 日期：2027-01-12（北京时间） / 　海
+ 军犯罪调查处探员Sam Hanna回到家乡纽约市，加入当地分
+ 部，与一位不羁的探员搭档，并协助领导一支新团队，
+ 执行高风险任务，以保卫这座全球最重要的城市和港口
+ 之一。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-319800-ncis-new-york/
 END:VEVENT
 END:VCALENDAR

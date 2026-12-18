@@ -5,18 +5,21 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Dick Clark's New Year's Rockin' Eve with Ryan 
  Seacrest
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-1944-2026-12-31@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[剧] Dick Clark's New Year's Rockin' Eve with Ryan Seacrest S54E01
  –E02 本日上线 2 集
-DESCRIPTION:ABC｜A much cherished annual tradition since 1972\, the show i
- ncludes special musical performances\, reports on New Year’s celebration
- s from around the globe and the traditional countdown to midnight along wi
- th the iconic Times Square ball drop.
+DESCRIPTION:平台：ABC / 日期：2026-12-31（北京时间） / A much c
+ herished annual tradition since 1972\, the show includes special musical p
+ erformances\, reports on New Year’s celebrations from around the globe a
+ nd the traditional countdown to midnight along w
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-1944-dick-clarks-new-years-rockin-e
+ ve-with-ry/
 END:VEVENT
 END:VCALENDAR

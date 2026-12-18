@@ -4,17 +4,20 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 革命的预演
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-1666864@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:[电影] 革命的预演
-DESCRIPTION:院线｜导演佩加·阿汉加兰妮通过五位亲人和人
- 生导师的故事，结合私人档案、家庭录像、街头抗议影
- 像、报纸及录音，回溯伊朗自1979年以来四十余年的历史
- ，描绘政治压迫下的集体记忆与革命希望。
+DESCRIPTION:平台：院线 / 日期：2027-01-08（北京时间） / 导
+ 演佩加·阿汉加兰妮通过五位亲人和人生导师的故事，结
+ 合私人档案、家庭录像、街头抗议影像、报纸及录音，
+ 回溯伊朗自1979年以来四十余年的历史，描绘政治压迫下
+ 的集体记忆与革命希望。
 CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1666864-x/
 END:VEVENT
 END:VCALENDAR

@@ -4,31 +4,34 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 寻踪者
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-211288-2027-01-17@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270117T210000
-DTEND:20270117T220000
+UID:tv-211288-2027-01-18@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270118T020000Z
+DTEND:20270118T030000Z
 SUMMARY:[剧] 寻踪者 S04E10 第 10 集
-DESCRIPTION:CBS｜改编自杰弗里·迪弗的畅销小说《The Never Gam
- e》。科尔特·肖是一名独行生存专家，游走各地寻找失
- 踪者并领取悬赏。他凭借敏锐直觉、特殊技能和团队协
- 助，调查危险案件、揭开隐藏真相，为陷入困境的人带
- 来答案。
+DESCRIPTION:平台：CBS / 北京时间：2027-01-18 10:00 / 改编自杰
+ 弗里·迪弗的畅销小说《The Never Game》。科尔特·肖是一
+ 名独行生存专家，游走各地寻找失踪者并领取悬赏。他
+ 凭借敏锐直觉、特殊技能和团队协助，调查危险案件、
+ 揭开隐藏真相，为陷入困境的人带来答案。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-211288-tracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-211288-2027-01-24@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270124T210000
-DTEND:20270124T220000
+UID:tv-211288-2027-01-25@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270125T020000Z
+DTEND:20270125T030000Z
 SUMMARY:[剧] 寻踪者 S04E11
-DESCRIPTION:CBS｜改编自杰弗里·迪弗的畅销小说《The Never Gam
- e》。科尔特·肖是一名独行生存专家，游走各地寻找失
- 踪者并领取悬赏。他凭借敏锐直觉、特殊技能和团队协
- 助，调查危险案件、揭开隐藏真相，为陷入困境的人带
- 来答案。
+DESCRIPTION:平台：CBS / 北京时间：2027-01-25 10:00 / 改编自杰
+ 弗里·迪弗的畅销小说《The Never Game》。科尔特·肖是一
+ 名独行生存专家，游走各地寻找失踪者并领取悬赏。他
+ 凭借敏锐直觉、特殊技能和团队协助，调查危险案件、
+ 揭开隐藏真相，为陷入困境的人带来答案。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-211288-tracker/
 END:VEVENT
 END:VCALENDAR

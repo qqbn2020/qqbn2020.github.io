@@ -4,26 +4,31 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 12 12 12
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-254630-2026-12-17@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:[剧] 12 12 12 S01E07 同道中人
-DESCRIPTION:Apple TV｜杰克和保罗终于要面对真相。
+DESCRIPTION:平台：Apple TV / 日期：2026-12-17（北京时间） / 杰
+ 克和保罗终于要面对真相。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-254630-12-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-254630-2026-12-24@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:[剧] 12 12 12 S01E08 第 8 集
-DESCRIPTION:Apple TV｜一宗劫案，经历12个月密谋、12小时行动
- 。盗贼若在12天内逃过法网，就会从此逍遥法外。故事横
- 跨三条惊心动魄的时间线，一名联邦探员与一名职业罪
- 犯在欧洲展开生死追逐。
+DESCRIPTION:平台：Apple TV / 日期：2026-12-24（北京时间） / 一
+ 宗劫案，经历12个月密谋、12小时行动。盗贼若在12天内
+ 逃过法网，就会从此逍遥法外。故事横跨三条惊心动魄
+ 的时间线，一名联邦探员与一名职业罪犯在欧洲展开生
+ 死追逐。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-254630-12-12-12/
 END:VEVENT
 END:VCALENDAR

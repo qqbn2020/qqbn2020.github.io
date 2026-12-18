@@ -4,61 +4,66 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 此乃佛州
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-273801-2026-12-18@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261218T220000
-DTEND:20261218T230000
+UID:tv-273801-2026-12-19@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261219T030000Z
+DTEND:20261219T040000Z
 SUMMARY:[剧] 此乃佛州 S03E03 第 3 集
-DESCRIPTION:HBO｜这一离经叛道的深夜搞笑剧集取材自真实事
- 件，将阳光之州一些不可思议的新闻事件搬上屏幕。这
- 一爆笑且出位的剧集风格既出圈又搞怪，涵盖各色主题
- ：从美人鱼到女巫、极端幻想，和兼具幽默感和爱心的
- 野兔。这部剧集是给佛罗里达州，这个被人误解的神奇
- 之地的一封情书。
+DESCRIPTION:平台：HBO / 北京时间：2026-12-19 11:00 / 这一离经
+ 叛道的深夜搞笑剧集取材自真实事件，将阳光之州一些
+ 不可思议的新闻事件搬上屏幕。这一爆笑且出位的剧集
+ 风格既出圈又搞怪，涵盖各色主题：从美人鱼到女巫、
+ 极端幻想，和兼具幽默感和爱心的野兔。这部剧集是给
+ 佛罗里达州，这个被人误解的神奇之地的一封情书。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-273801-its-florida-man/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-273801-2026-12-25@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261225T221500
-DTEND:20261225T231500
+UID:tv-273801-2026-12-26@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261226T031500Z
+DTEND:20261226T041500Z
 SUMMARY:[剧] 此乃佛州 S03E04 第 4 集
-DESCRIPTION:HBO｜这一离经叛道的深夜搞笑剧集取材自真实事
- 件，将阳光之州一些不可思议的新闻事件搬上屏幕。这
- 一爆笑且出位的剧集风格既出圈又搞怪，涵盖各色主题
- ：从美人鱼到女巫、极端幻想，和兼具幽默感和爱心的
- 野兔。这部剧集是给佛罗里达州，这个被人误解的神奇
- 之地的一封情书。
+DESCRIPTION:平台：HBO / 北京时间：2026-12-26 11:15 / 这一离经
+ 叛道的深夜搞笑剧集取材自真实事件，将阳光之州一些
+ 不可思议的新闻事件搬上屏幕。这一爆笑且出位的剧集
+ 风格既出圈又搞怪，涵盖各色主题：从美人鱼到女巫、
+ 极端幻想，和兼具幽默感和爱心的野兔。这部剧集是给
+ 佛罗里达州，这个被人误解的神奇之地的一封情书。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-273801-its-florida-man/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-273801-2027-01-01@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270101T220000
-DTEND:20270101T230000
+UID:tv-273801-2027-01-02@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270102T030000Z
+DTEND:20270102T040000Z
 SUMMARY:[剧] 此乃佛州 S03E05 第 5 集
-DESCRIPTION:HBO｜这一离经叛道的深夜搞笑剧集取材自真实事
- 件，将阳光之州一些不可思议的新闻事件搬上屏幕。这
- 一爆笑且出位的剧集风格既出圈又搞怪，涵盖各色主题
- ：从美人鱼到女巫、极端幻想，和兼具幽默感和爱心的
- 野兔。这部剧集是给佛罗里达州，这个被人误解的神奇
- 之地的一封情书。
+DESCRIPTION:平台：HBO / 北京时间：2027-01-02 11:00 / 这一离经
+ 叛道的深夜搞笑剧集取材自真实事件，将阳光之州一些
+ 不可思议的新闻事件搬上屏幕。这一爆笑且出位的剧集
+ 风格既出圈又搞怪，涵盖各色主题：从美人鱼到女巫、
+ 极端幻想，和兼具幽默感和爱心的野兔。这部剧集是给
+ 佛罗里达州，这个被人误解的神奇之地的一封情书。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-273801-its-florida-man/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-273801-2027-01-08@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270108T220000
-DTEND:20270108T230000
+UID:tv-273801-2027-01-09@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270109T030000Z
+DTEND:20270109T040000Z
 SUMMARY:[剧] 此乃佛州 S03E06 第 6 集
-DESCRIPTION:HBO｜这一离经叛道的深夜搞笑剧集取材自真实事
- 件，将阳光之州一些不可思议的新闻事件搬上屏幕。这
- 一爆笑且出位的剧集风格既出圈又搞怪，涵盖各色主题
- ：从美人鱼到女巫、极端幻想，和兼具幽默感和爱心的
- 野兔。这部剧集是给佛罗里达州，这个被人误解的神奇
- 之地的一封情书。
+DESCRIPTION:平台：HBO / 北京时间：2027-01-09 11:00 / 这一离经
+ 叛道的深夜搞笑剧集取材自真实事件，将阳光之州一些
+ 不可思议的新闻事件搬上屏幕。这一爆笑且出位的剧集
+ 风格既出圈又搞怪，涵盖各色主题：从美人鱼到女巫、
+ 极端幻想，和兼具幽默感和爱心的野兔。这部剧集是给
+ 佛罗里达州，这个被人误解的神奇之地的一封情书。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-273801-its-florida-man/
 END:VEVENT
 END:VCALENDAR

@@ -4,21 +4,23 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 美国好声音
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-37678-2026-12-14@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261214T210000
-DTEND:20261214T222300
+UID:tv-37678-2026-12-15@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261215T020000Z
+DTEND:20261215T032300Z
 SUMMARY:[剧] 美国好声音 S30E17 第 17 集
-DESCRIPTION:NBC｜《美国好声音》（The Voice）这档选秀节目移
- 植自欧洲的《荷兰好声音》。由美国大腕明星担任导师
- ，他们分别是亚当·莱文、布雷克·谢尔顿、克里斯蒂娜
- ·阿奎莱拉、法瑞尔·威廉姆斯、席洛·格林、格温·史蒂
- 芬妮、亚瑟小子、夏奇拉、艾丽西亚·凯斯、麦莉·塞勒
- 斯以及詹妮弗·哈德森、凯莉·克莱森导师们将为美国找
- 到下一个超赞声音，最终冠军将得到环球唱片公司的合
- 约。
+DESCRIPTION:平台：NBC / 北京时间：2026-12-15 10:00 / 《美国好
+ 声音》（The Voice）这档选秀节目移植自欧洲的《荷兰好
+ 声音》。由美国大腕明星担任导师，他们分别是亚当·莱
+ 文、布雷克·谢尔顿、克里斯蒂娜·阿奎莱拉、法瑞尔·
+ 威廉姆斯、席洛·格林、格温·史蒂芬妮、亚瑟小子、夏
+ 奇拉、艾丽西亚·凯斯、麦莉·塞勒斯以及詹妮弗·哈德
+ 森、凯莉·克莱森导师们将为美国找到下一个超赞声音，
+ 最终冠军将得到环球唱片公司的合约。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-37678-the-voice/
 END:VEVENT
 END:VCALENDAR

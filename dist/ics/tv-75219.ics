@@ -4,47 +4,54 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 紧急呼救
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-75219-2027-01-07@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270107T200000
-DTEND:20270107T210000
+UID:tv-75219-2027-01-08@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270108T010000Z
+DTEND:20270108T020000Z
 SUMMARY:[剧] 紧急呼救 S10E07 第 7 集
-DESCRIPTION:ABC｜这部剧讲述了包括警察、消防员和调遣员在
- 内的急救人员的高压经历，他们遇到的最可怕、令人震
- 惊和惊心动魄的情境。这些急救人员必须努力在拯救最
- 脆弱的人与解决他们自己生活中的问题之间取得平衡。
- 该节目取材于生活中急救人员经常面临的难以预料的、
- 令人紧张却又振奋人心的现实事件。
+DESCRIPTION:平台：ABC / 北京时间：2027-01-08 09:00 / 这部剧讲
+ 述了包括警察、消防员和调遣员在内的急救人员的高压
+ 经历，他们遇到的最可怕、令人震惊和惊心动魄的情境
+ 。这些急救人员必须努力在拯救最脆弱的人与解决他们
+ 自己生活中的问题之间取得平衡。该节目取材于生活中
+ 急救人员经常面临的难以预料的、令人紧张却又振奋人
+ 心的现实事件。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-75219-9-1-1/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-75219-2027-01-14@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270114T200000
-DTEND:20270114T210000
+UID:tv-75219-2027-01-15@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270115T010000Z
+DTEND:20270115T020000Z
 SUMMARY:[剧] 紧急呼救 S10E08 第 8 集
-DESCRIPTION:ABC｜这部剧讲述了包括警察、消防员和调遣员在
- 内的急救人员的高压经历，他们遇到的最可怕、令人震
- 惊和惊心动魄的情境。这些急救人员必须努力在拯救最
- 脆弱的人与解决他们自己生活中的问题之间取得平衡。
- 该节目取材于生活中急救人员经常面临的难以预料的、
- 令人紧张却又振奋人心的现实事件。
+DESCRIPTION:平台：ABC / 北京时间：2027-01-15 09:00 / 这部剧讲
+ 述了包括警察、消防员和调遣员在内的急救人员的高压
+ 经历，他们遇到的最可怕、令人震惊和惊心动魄的情境
+ 。这些急救人员必须努力在拯救最脆弱的人与解决他们
+ 自己生活中的问题之间取得平衡。该节目取材于生活中
+ 急救人员经常面临的难以预料的、令人紧张却又振奋人
+ 心的现实事件。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-75219-9-1-1/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-75219-2027-01-21@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270121T200000
-DTEND:20270121T210000
+UID:tv-75219-2027-01-22@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270122T010000Z
+DTEND:20270122T020000Z
 SUMMARY:[剧] 紧急呼救 S10E09 Happy Accidents
-DESCRIPTION:ABC｜这部剧讲述了包括警察、消防员和调遣员在
- 内的急救人员的高压经历，他们遇到的最可怕、令人震
- 惊和惊心动魄的情境。这些急救人员必须努力在拯救最
- 脆弱的人与解决他们自己生活中的问题之间取得平衡。
- 该节目取材于生活中急救人员经常面临的难以预料的、
- 令人紧张却又振奋人心的现实事件。
+DESCRIPTION:平台：ABC / 北京时间：2027-01-22 09:00 / 这部剧讲
+ 述了包括警察、消防员和调遣员在内的急救人员的高压
+ 经历，他们遇到的最可怕、令人震惊和惊心动魄的情境
+ 。这些急救人员必须努力在拯救最脆弱的人与解决他们
+ 自己生活中的问题之间取得平衡。该节目取材于生活中
+ 急救人员经常面临的难以预料的、令人紧张却又振奋人
+ 心的现实事件。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-75219-9-1-1/
 END:VEVENT
 END:VCALENDAR

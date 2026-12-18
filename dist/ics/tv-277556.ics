@@ -4,15 +4,18 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · The Real Finding Nemo
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-277556-2027-01-21@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:[剧] The Real Finding Nemo S01E01 第 1 集
-DESCRIPTION:National Geographic｜The series will explore dynamics of life 
- on the reef and beyond via a clown fish.
+DESCRIPTION:平台：National Geographic / 日期：2027-01-21（北京时
+ 间） / The series will explore dynamics of life on the reef and beyond v
+ ia a clown fish.
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-277556-the-real-finding-nemo/
 END:VEVENT
 END:VCALENDAR

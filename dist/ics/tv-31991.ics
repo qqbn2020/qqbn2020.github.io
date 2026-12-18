@@ -4,89 +4,97 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · WWE NXT
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-31991-2026-12-15@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261215T200000
-DTEND:20261215T211700
+UID:tv-31991-2026-12-16@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261216T010000Z
+DTEND:20261216T021700Z
 SUMMARY:[剧] WWE NXT S20E50 第 50 集
-DESCRIPTION:USA Network｜WWE NXT是WWE旗下的发展联盟节目，展示
- 新一代摔角明星的成长之路。选手们以英雄或反派的角
- 色登场，通过一系列剧情矛盾最终在摔角比赛中一决高
- 下。
+DESCRIPTION:平台：USA Network / 北京时间：2026-12-16 09:00 / WWE NX
+ T是WWE旗下的发展联盟节目，展示新一代摔角明星的成长
+ 之路。选手们以英雄或反派的角色登场，通过一系列剧
+ 情矛盾最终在摔角比赛中一决高下。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-31991-wwe-nxt/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-31991-2026-12-22@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261222T200000
-DTEND:20261222T210000
+UID:tv-31991-2026-12-23@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261223T010000Z
+DTEND:20261223T020000Z
 SUMMARY:[剧] WWE NXT S20E51 第 51 集
-DESCRIPTION:USA Network｜WWE NXT是WWE旗下的发展联盟节目，展示
- 新一代摔角明星的成长之路。选手们以英雄或反派的角
- 色登场，通过一系列剧情矛盾最终在摔角比赛中一决高
- 下。
+DESCRIPTION:平台：USA Network / 北京时间：2026-12-23 09:00 / WWE NX
+ T是WWE旗下的发展联盟节目，展示新一代摔角明星的成长
+ 之路。选手们以英雄或反派的角色登场，通过一系列剧
+ 情矛盾最终在摔角比赛中一决高下。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-31991-wwe-nxt/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-31991-2026-12-29@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261229T200000
-DTEND:20261229T210000
+UID:tv-31991-2026-12-30@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261230T010000Z
+DTEND:20261230T020000Z
 SUMMARY:[剧] WWE NXT S20E52 第 52 集
-DESCRIPTION:USA Network｜WWE NXT是WWE旗下的发展联盟节目，展示
- 新一代摔角明星的成长之路。选手们以英雄或反派的角
- 色登场，通过一系列剧情矛盾最终在摔角比赛中一决高
- 下。
+DESCRIPTION:平台：USA Network / 北京时间：2026-12-30 09:00 / WWE NX
+ T是WWE旗下的发展联盟节目，展示新一代摔角明星的成长
+ 之路。选手们以英雄或反派的角色登场，通过一系列剧
+ 情矛盾最终在摔角比赛中一决高下。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-31991-wwe-nxt/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-31991-2027-01-05@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:[剧] WWE NXT S21E01 第 1 集
-DESCRIPTION:USA Network｜WWE NXT是WWE旗下的发展联盟节目，展示
- 新一代摔角明星的成长之路。选手们以英雄或反派的角
- 色登场，通过一系列剧情矛盾最终在摔角比赛中一决高
- 下。
+DESCRIPTION:平台：USA Network / 日期：2027-01-05（北京时间） / 
+ WWE NXT是WWE旗下的发展联盟节目，展示新一代摔角明星的
+ 成长之路。选手们以英雄或反派的角色登场，通过一系
+ 列剧情矛盾最终在摔角比赛中一决高下。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-31991-wwe-nxt/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-31991-2027-01-12@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:[剧] WWE NXT S21E02 第 2 集
-DESCRIPTION:USA Network｜WWE NXT是WWE旗下的发展联盟节目，展示
- 新一代摔角明星的成长之路。选手们以英雄或反派的角
- 色登场，通过一系列剧情矛盾最终在摔角比赛中一决高
- 下。
+DESCRIPTION:平台：USA Network / 日期：2027-01-12（北京时间） / 
+ WWE NXT是WWE旗下的发展联盟节目，展示新一代摔角明星的
+ 成长之路。选手们以英雄或反派的角色登场，通过一系
+ 列剧情矛盾最终在摔角比赛中一决高下。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-31991-wwe-nxt/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-31991-2027-01-19@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:[剧] WWE NXT S21E03 第 3 集
-DESCRIPTION:USA Network｜WWE NXT是WWE旗下的发展联盟节目，展示
- 新一代摔角明星的成长之路。选手们以英雄或反派的角
- 色登场，通过一系列剧情矛盾最终在摔角比赛中一决高
- 下。
+DESCRIPTION:平台：USA Network / 日期：2027-01-19（北京时间） / 
+ WWE NXT是WWE旗下的发展联盟节目，展示新一代摔角明星的
+ 成长之路。选手们以英雄或反派的角色登场，通过一系
+ 列剧情矛盾最终在摔角比赛中一决高下。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-31991-wwe-nxt/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-31991-2027-01-26@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:[剧] WWE NXT S21E04 第 4 集
-DESCRIPTION:USA Network｜WWE NXT是WWE旗下的发展联盟节目，展示
- 新一代摔角明星的成长之路。选手们以英雄或反派的角
- 色登场，通过一系列剧情矛盾最终在摔角比赛中一决高
- 下。
+DESCRIPTION:平台：USA Network / 日期：2027-01-26（北京时间） / 
+ WWE NXT是WWE旗下的发展联盟节目，展示新一代摔角明星的
+ 成长之路。选手们以英雄或反派的角色登场，通过一系
+ 列剧情矛盾最终在摔角比赛中一决高下。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-31991-wwe-nxt/
 END:VEVENT
 END:VCALENDAR

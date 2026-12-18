@@ -4,44 +4,51 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 鬼屋欢乐送
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-126027-2027-01-21@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270121T203000
-DTEND:20270121T213000
+UID:tv-126027-2027-01-22@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270122T013000Z
+DTEND:20270122T023000Z
 SUMMARY:[剧] 鬼屋欢乐送 S06E05 伍德斯通迷幻
-DESCRIPTION:CBS｜改编自英国BBC同名喜剧剧集《鬼屋欢乐送》
- 。萨曼莎和杰伊继承了一座破旧庄园，决定将其改建为
- 民宿，却发现这里住着一群来自不同时代的鬼魂。一次
- 意外后，萨曼莎获得了看见并听见鬼魂的能力，一段人
- 鬼共处的生活就此展开。
+DESCRIPTION:平台：CBS / 北京时间：2027-01-22 09:30 / 改编自英
+ 国BBC同名喜剧剧集《鬼屋欢乐送》。萨曼莎和杰伊继承
+ 了一座破旧庄园，决定将其改建为民宿，却发现这里住
+ 着一群来自不同时代的鬼魂。一次意外后，萨曼莎获得
+ 了看见并听见鬼魂的能力，一段人鬼共处的生活就此展
+ 开。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-126027-ghosts/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-126027-2027-01-25@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270125T200000
-DTEND:20270125T210000
+UID:tv-126027-2027-01-26@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270126T010000Z
+DTEND:20270126T020000Z
 SUMMARY:[剧] 鬼屋欢乐送 S06E06 第一百集
-DESCRIPTION:CBS｜改编自英国BBC同名喜剧剧集《鬼屋欢乐送》
- 。萨曼莎和杰伊继承了一座破旧庄园，决定将其改建为
- 民宿，却发现这里住着一群来自不同时代的鬼魂。一次
- 意外后，萨曼莎获得了看见并听见鬼魂的能力，一段人
- 鬼共处的生活就此展开。
+DESCRIPTION:平台：CBS / 北京时间：2027-01-26 09:00 / 改编自英
+ 国BBC同名喜剧剧集《鬼屋欢乐送》。萨曼莎和杰伊继承
+ 了一座破旧庄园，决定将其改建为民宿，却发现这里住
+ 着一群来自不同时代的鬼魂。一次意外后，萨曼莎获得
+ 了看见并听见鬼魂的能力，一段人鬼共处的生活就此展
+ 开。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-126027-ghosts/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-126027-2027-01-28@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270128T203000
-DTEND:20270128T213000
+UID:tv-126027-2027-01-29@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270129T013000Z
+DTEND:20270129T023000Z
 SUMMARY:[剧] 鬼屋欢乐送 S06E07 恐怖波平斯
-DESCRIPTION:CBS｜改编自英国BBC同名喜剧剧集《鬼屋欢乐送》
- 。萨曼莎和杰伊继承了一座破旧庄园，决定将其改建为
- 民宿，却发现这里住着一群来自不同时代的鬼魂。一次
- 意外后，萨曼莎获得了看见并听见鬼魂的能力，一段人
- 鬼共处的生活就此展开。
+DESCRIPTION:平台：CBS / 北京时间：2027-01-29 09:30 / 改编自英
+ 国BBC同名喜剧剧集《鬼屋欢乐送》。萨曼莎和杰伊继承
+ 了一座破旧庄园，决定将其改建为民宿，却发现这里住
+ 着一群来自不同时代的鬼魂。一次意外后，萨曼莎获得
+ 了看见并听见鬼魂的能力，一段人鬼共处的生活就此展
+ 开。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-126027-ghosts/
 END:VEVENT
 END:VCALENDAR

@@ -4,17 +4,20 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 懦夫
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-1437981@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[电影] 懦夫
-DESCRIPTION:院线｜1916年，第一次世界大战期间，皮埃尔加
- 入比利时前线部队，渴望证明自己的勇气。在后方负责
- 补给的弗朗西斯组织演出，为士兵鼓舞士气。战火纷飞
- 之际，两人试图寻找片刻喘息，逃离战争的残酷。
+DESCRIPTION:平台：院线 / 日期：2026-12-25（北京时间） / 1916
+ 年，第一次世界大战期间，皮埃尔加入比利时前线部队
+ ，渴望证明自己的勇气。在后方负责补给的弗朗西斯组
+ 织演出，为士兵鼓舞士气。战火纷飞之际，两人试图寻
+ 找片刻喘息，逃离战争的残酷。
 CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1437981-les-braves/
 END:VEVENT
 END:VCALENDAR

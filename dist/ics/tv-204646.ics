@@ -4,31 +4,32 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · On Patrol: Live
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-204646-2026-12-18@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261218T210000
-DTEND:20261218T231200
+UID:tv-204646-2026-12-19@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261219T020000Z
+DTEND:20261219T041200Z
 SUMMARY:[剧] On Patrol: Live S05E41 第 41 集
-DESCRIPTION:Reelz｜"On Patrol: Live" follows police officers and sheriff's
-  deputies from diverse agencies in different cities across the country for
-  three hours. Program hosts Dan Abrams\, retired Tulsa Police Department S
- gt. Sean "Sticks" Larkin and Deputy Sheriff Curtis Wilson provide minute-b
- y-minute perspecti
+DESCRIPTION:平台：Reelz / 北京时间：2026-12-19 10:00 / "On Patrol: 
+ Live" follows police officers and sheriff's deputies from diverse agencies
+  in different cities across the country for three hours. Program hosts Dan
+  Abrams\, retired Tulsa Police Department
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-204646-on-patrol-live/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-204646-2026-12-19@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261219T210000
-DTEND:20261219T231200
+UID:tv-204646-2026-12-20@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261220T020000Z
+DTEND:20261220T041200Z
 SUMMARY:[剧] On Patrol: Live S05E42 第 42 集
-DESCRIPTION:Reelz｜"On Patrol: Live" follows police officers and sheriff's
-  deputies from diverse agencies in different cities across the country for
-  three hours. Program hosts Dan Abrams\, retired Tulsa Police Department S
- gt. Sean "Sticks" Larkin and Deputy Sheriff Curtis Wilson provide minute-b
- y-minute perspecti
+DESCRIPTION:平台：Reelz / 北京时间：2026-12-20 10:00 / "On Patrol: 
+ Live" follows police officers and sheriff's deputies from diverse agencies
+  in different cities across the country for three hours. Program hosts Dan
+  Abrams\, retired Tulsa Police Department
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-204646-on-patrol-live/
 END:VEVENT
 END:VCALENDAR

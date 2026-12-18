@@ -4,21 +4,24 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 最后一名：约翰·塔格尔的故事
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-1372443@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[电影] 最后一名：约翰·塔格尔的故事
-DESCRIPTION:院线｜　　影片讲述了约翰·塔格尔的真实故事
- 。作为1983年NFL选秀最后一轮、最后一位被选中的球员，
- 他从一开始就被认为是个彻头彻尾的“局外人”。但这
- 位真正的弱者并没有被命运定义——无论是在球场上还
- 是场下，他都一次次打破预期，为当时刚刚执教球队的
- 主教练比尔·帕塞尔斯、意外邂逅的恋人以及纽约巨人队
- 带来了希望，也证明了非凡的希望与坚持，即使面对最
- 艰难的挑战，也依然能够创造奇迹。
+DESCRIPTION:平台：院线 / 日期：2026-12-25（北京时间） / 　
+ 　影片讲述了约翰·塔格尔的真实故事。作为1983年NFL选
+ 秀最后一轮、最后一位被选中的球员，他从一开始就被
+ 认为是个彻头彻尾的“局外人”。但这位真正的弱者并
+ 没有被命运定义——无论是在球场上还是场下，他都一
+ 次次打破预期，为当时刚刚执教球队的主教练比尔·帕塞
+ 尔斯、意外邂逅的恋人以及纽约巨人队带来了希望，也
+ 证明了非凡的希望与坚持，即使面对最艰难的挑战，也
+ 依然能够创造奇迹。
 CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1372443-mr-irrelevant/
 END:VEVENT
 END:VCALENDAR

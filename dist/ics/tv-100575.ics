@@ -4,16 +4,19 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Tyler Perry's Ruthless
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-100575-2026-12-15@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[剧] Tyler Perry's Ruthless S06E14 第 14 集
-DESCRIPTION:BET+｜A spinoff of "The Oval\," follows Ruth Truesdale as she'
- s forced to play nice with a scandalous religious cult of powerful sex cra
- zed fanatics in the hopes of freeing herself and her daughter.
+DESCRIPTION:平台：BET+ / 日期：2026-12-15（北京时间） / A spino
+ ff of "The Oval\," follows Ruth Truesdale as she's forced to play nice wit
+ h a scandalous religious cult of powerful sex crazed fanatics in the hopes
+  of freeing herself and her daughter.
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-100575-tyler-perrys-ruthless/
 END:VEVENT
 END:VCALENDAR

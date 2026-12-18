@@ -4,70 +4,58 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Inside Edition
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-1148-2026-12-14@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:[剧] Inside Edition S39E66 第 66 集
-DESCRIPTION:Syndication｜Inside Edition is a thirty-minute American televi
- sion syndicated news program. The show was originally a mix of tabloid cri
- me stories\, investigations\, and celebrity gossip.\n\nThe first anchor co
- rrespondent of the program was David Frost\, who was replaced after approx
- imately three weeks wi
-CATEGORIES:剧集
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-1148-2026-12-15@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[剧] Inside Edition S39E67 第 67 集
-DESCRIPTION:Syndication｜Inside Edition is a thirty-minute American televi
- sion syndicated news program. The show was originally a mix of tabloid cri
- me stories\, investigations\, and celebrity gossip.\n\nThe first anchor co
- rrespondent of the program was David Frost\, who was replaced after approx
- imately three weeks wi
+DESCRIPTION:平台：Syndication / 日期：2026-12-15（北京时间） / 
+ Inside Edition is a thirty-minute American television syndicated news prog
+ ram. The show was originally a mix of tabloid crime stories\, investigatio
+ ns\, and celebrity gossip.\n\nThe first anchor correspon
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-1148-inside-edition/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-1148-2026-12-16@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:[剧] Inside Edition S39E68 第 68 集
-DESCRIPTION:Syndication｜Inside Edition is a thirty-minute American televi
- sion syndicated news program. The show was originally a mix of tabloid cri
- me stories\, investigations\, and celebrity gossip.\n\nThe first anchor co
- rrespondent of the program was David Frost\, who was replaced after approx
- imately three weeks wi
+DESCRIPTION:平台：Syndication / 日期：2026-12-16（北京时间） / 
+ Inside Edition is a thirty-minute American television syndicated news prog
+ ram. The show was originally a mix of tabloid crime stories\, investigatio
+ ns\, and celebrity gossip.\n\nThe first anchor correspon
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-1148-inside-edition/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-1148-2026-12-17@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:[剧] Inside Edition S39E69 第 69 集
-DESCRIPTION:Syndication｜Inside Edition is a thirty-minute American televi
- sion syndicated news program. The show was originally a mix of tabloid cri
- me stories\, investigations\, and celebrity gossip.\n\nThe first anchor co
- rrespondent of the program was David Frost\, who was replaced after approx
- imately three weeks wi
+DESCRIPTION:平台：Syndication / 日期：2026-12-17（北京时间） / 
+ Inside Edition is a thirty-minute American television syndicated news prog
+ ram. The show was originally a mix of tabloid crime stories\, investigatio
+ ns\, and celebrity gossip.\n\nThe first anchor correspon
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-1148-inside-edition/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-1148-2026-12-18@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:[剧] Inside Edition S39E70 第 70 集
-DESCRIPTION:Syndication｜Inside Edition is a thirty-minute American televi
- sion syndicated news program. The show was originally a mix of tabloid cri
- me stories\, investigations\, and celebrity gossip.\n\nThe first anchor co
- rrespondent of the program was David Frost\, who was replaced after approx
- imately three weeks wi
+DESCRIPTION:平台：Syndication / 日期：2026-12-18（北京时间） / 
+ Inside Edition is a thirty-minute American television syndicated news prog
+ ram. The show was originally a mix of tabloid crime stories\, investigatio
+ ns\, and celebrity gossip.\n\nThe first anchor correspon
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-1148-inside-edition/
 END:VEVENT
 END:VCALENDAR

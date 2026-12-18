@@ -4,21 +4,24 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 爱达荷惊魂夜：校园谋杀案
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-293691-2026-12-28@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:[剧] 爱达荷惊魂夜：校园谋杀案 S02E01–E03 本日上
  线 3 集
-DESCRIPTION:Prime Video｜这部纪录片深度复盘了那场震惊世界
- 的惨剧。它不仅记录了案发当晚那令人窒息的几小时，
- 还通过独家采访、警方的执法记录仪视频以及法庭资料
- ，还原了长达数月的缉凶过程。纪录片重点探讨了现代
- 技术（如 DNA 谱系学和监控追踪）如何在破解此案中发挥
- 关键作用，同时也反思了社交媒体上的“网络私刑”和
- 民间侦探如何干扰了真实的司法进程。
+DESCRIPTION:平台：Prime Video / 日期：2026-12-28（北京时间） / 
+ 这部纪录片深度复盘了那场震惊世界的惨剧。它不仅记
+ 录了案发当晚那令人窒息的几小时，还通过独家采访、
+ 警方的执法记录仪视频以及法庭资料，还原了长达数月
+ 的缉凶过程。纪录片重点探讨了现代技术（如 DNA 谱系学
+ 和监控追踪）如何在破解此案中发挥关键作用，同时也
+ 反思了社交媒体上的“网络私刑”和民间侦探如何干扰
+ 了真实的司法进程。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-293691-one-night-in-idaho/
 END:VEVENT
 END:VCALENDAR

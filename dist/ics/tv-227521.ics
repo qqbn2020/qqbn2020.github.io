@@ -4,71 +4,80 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 丹·艾克罗伊德讲述奇闻异事
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-227521-2026-12-18@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261218T210000
-DTEND:20261218T214100
+UID:tv-227521-2026-12-19@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261219T020000Z
+DTEND:20261219T024100Z
 SUMMARY:[剧] 丹·艾克罗伊德讲述奇闻异事 S04E11 第 11 集
-DESCRIPTION:History｜每一集都如同打开了一个充满奇闻趣事
- 的柜子，揭示人类历史上最离奇却真实的故事，并通过
- 动态重现、引人入胜的图片和引人入胜的档案资料，将
- 这些故事鲜活地呈现在观众面前。从波士顿大洪水，到
- 一位男子被闪电击中不止一次、两次，而是七次却幸存
- 下来，这些看似荒诞的故事都真实发生过，我们的专家
- 团队将深入挖掘历史记录，向您讲述这些故事的来龙去
- 脉。
+DESCRIPTION:平台：History / 北京时间：2026-12-19 10:00 / 每一集
+ 都如同打开了一个充满奇闻趣事的柜子，揭示人类历史
+ 上最离奇却真实的故事，并通过动态重现、引人入胜的
+ 图片和引人入胜的档案资料，将这些故事鲜活地呈现在
+ 观众面前。从波士顿大洪水，到一位男子被闪电击中不
+ 止一次、两次，而是七次却幸存下来，这些看似荒诞的
+ 故事都真实发生过，我们的专家团队将深入挖掘历史记
+ 录，向您讲述这些故事的来龙去脉。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-227521-the-unbelievable-with-dan-ay
+ kroyd/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-227521-2027-01-01@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270101T210000
-DTEND:20270101T220000
+UID:tv-227521-2027-01-02@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270102T020000Z
+DTEND:20270102T030000Z
 SUMMARY:[剧] 丹·艾克罗伊德讲述奇闻异事 S04E12 Treacherous Tre
  ks
-DESCRIPTION:History｜每一集都如同打开了一个充满奇闻趣事
- 的柜子，揭示人类历史上最离奇却真实的故事，并通过
- 动态重现、引人入胜的图片和引人入胜的档案资料，将
- 这些故事鲜活地呈现在观众面前。从波士顿大洪水，到
- 一位男子被闪电击中不止一次、两次，而是七次却幸存
- 下来，这些看似荒诞的故事都真实发生过，我们的专家
- 团队将深入挖掘历史记录，向您讲述这些故事的来龙去
- 脉。
+DESCRIPTION:平台：History / 北京时间：2027-01-02 10:00 / 每一集
+ 都如同打开了一个充满奇闻趣事的柜子，揭示人类历史
+ 上最离奇却真实的故事，并通过动态重现、引人入胜的
+ 图片和引人入胜的档案资料，将这些故事鲜活地呈现在
+ 观众面前。从波士顿大洪水，到一位男子被闪电击中不
+ 止一次、两次，而是七次却幸存下来，这些看似荒诞的
+ 故事都真实发生过，我们的专家团队将深入挖掘历史记
+ 录，向您讲述这些故事的来龙去脉。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-227521-the-unbelievable-with-dan-ay
+ kroyd/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-227521-2027-01-08@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270108T210000
-DTEND:20270108T220000
+UID:tv-227521-2027-01-09@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270109T020000Z
+DTEND:20270109T030000Z
 SUMMARY:[剧] 丹·艾克罗伊德讲述奇闻异事 S04E13 Shockingly Clos
  e Calls
-DESCRIPTION:History｜每一集都如同打开了一个充满奇闻趣事
- 的柜子，揭示人类历史上最离奇却真实的故事，并通过
- 动态重现、引人入胜的图片和引人入胜的档案资料，将
- 这些故事鲜活地呈现在观众面前。从波士顿大洪水，到
- 一位男子被闪电击中不止一次、两次，而是七次却幸存
- 下来，这些看似荒诞的故事都真实发生过，我们的专家
- 团队将深入挖掘历史记录，向您讲述这些故事的来龙去
- 脉。
+DESCRIPTION:平台：History / 北京时间：2027-01-09 10:00 / 每一集
+ 都如同打开了一个充满奇闻趣事的柜子，揭示人类历史
+ 上最离奇却真实的故事，并通过动态重现、引人入胜的
+ 图片和引人入胜的档案资料，将这些故事鲜活地呈现在
+ 观众面前。从波士顿大洪水，到一位男子被闪电击中不
+ 止一次、两次，而是七次却幸存下来，这些看似荒诞的
+ 故事都真实发生过，我们的专家团队将深入挖掘历史记
+ 录，向您讲述这些故事的来龙去脉。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-227521-the-unbelievable-with-dan-ay
+ kroyd/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-227521-2027-01-15@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270115T210000
-DTEND:20270115T220000
+UID:tv-227521-2027-01-16@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270116T020000Z
+DTEND:20270116T030000Z
 SUMMARY:[剧] 丹·艾克罗伊德讲述奇闻异事 S04E14 Madd Money
-DESCRIPTION:History｜每一集都如同打开了一个充满奇闻趣事
- 的柜子，揭示人类历史上最离奇却真实的故事，并通过
- 动态重现、引人入胜的图片和引人入胜的档案资料，将
- 这些故事鲜活地呈现在观众面前。从波士顿大洪水，到
- 一位男子被闪电击中不止一次、两次，而是七次却幸存
- 下来，这些看似荒诞的故事都真实发生过，我们的专家
- 团队将深入挖掘历史记录，向您讲述这些故事的来龙去
- 脉。
+DESCRIPTION:平台：History / 北京时间：2027-01-16 10:00 / 每一集
+ 都如同打开了一个充满奇闻趣事的柜子，揭示人类历史
+ 上最离奇却真实的故事，并通过动态重现、引人入胜的
+ 图片和引人入胜的档案资料，将这些故事鲜活地呈现在
+ 观众面前。从波士顿大洪水，到一位男子被闪电击中不
+ 止一次、两次，而是七次却幸存下来，这些看似荒诞的
+ 故事都真实发生过，我们的专家团队将深入挖掘历史记
+ 录，向您讲述这些故事的来龙去脉。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-227521-the-unbelievable-with-dan-ay
+ kroyd/
 END:VEVENT
 END:VCALENDAR

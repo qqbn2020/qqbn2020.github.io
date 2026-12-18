@@ -4,57 +4,58 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Extracted
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-278639-2027-01-08@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:[剧] Extracted S03E01 第 1 集
-DESCRIPTION:FOX｜12 untrained competitors attempt to survive extremely gru
- eling conditions\, perilous terrain\, and the threat of fearsome predators
-  in the unforgiving Canadian wilderness. Meanwhile\, some miles away\, the
- ir family members are locked down at a secluded headquarters watching them
-  navigate their dange
+DESCRIPTION:平台：FOX / 日期：2027-01-08（北京时间） / 12 untra
+ ined competitors attempt to survive extremely grueling conditions\, perilo
+ us terrain\, and the threat of fearsome predators in the unforgiving Canad
+ ian wilderness. Meanwhile\, some miles away\, th
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-278639-extracted/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-278639-2027-01-15@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:[剧] Extracted S03E02 第 2 集
-DESCRIPTION:FOX｜12 untrained competitors attempt to survive extremely gru
- eling conditions\, perilous terrain\, and the threat of fearsome predators
-  in the unforgiving Canadian wilderness. Meanwhile\, some miles away\, the
- ir family members are locked down at a secluded headquarters watching them
-  navigate their dange
+DESCRIPTION:平台：FOX / 日期：2027-01-15（北京时间） / 12 untra
+ ined competitors attempt to survive extremely grueling conditions\, perilo
+ us terrain\, and the threat of fearsome predators in the unforgiving Canad
+ ian wilderness. Meanwhile\, some miles away\, th
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-278639-extracted/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-278639-2027-01-21@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270121T210000
-DTEND:20270121T220000
+UID:tv-278639-2027-01-22@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270122T020000Z
+DTEND:20270122T030000Z
 SUMMARY:[剧] Extracted S03E03
-DESCRIPTION:FOX｜12 untrained competitors attempt to survive extremely gru
- eling conditions\, perilous terrain\, and the threat of fearsome predators
-  in the unforgiving Canadian wilderness. Meanwhile\, some miles away\, the
- ir family members are locked down at a secluded headquarters watching them
-  navigate their dange
+DESCRIPTION:平台：FOX / 北京时间：2027-01-22 10:00 / 12 untrained c
+ ompetitors attempt to survive extremely grueling conditions\, perilous ter
+ rain\, and the threat of fearsome predators in the unforgiving Canadian wi
+ lderness. Meanwhile\, some miles away\, th
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-278639-extracted/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-278639-2027-01-28@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270128T210000
-DTEND:20270128T220000
+UID:tv-278639-2027-01-29@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270129T020000Z
+DTEND:20270129T030000Z
 SUMMARY:[剧] Extracted S03E04
-DESCRIPTION:FOX｜12 untrained competitors attempt to survive extremely gru
- eling conditions\, perilous terrain\, and the threat of fearsome predators
-  in the unforgiving Canadian wilderness. Meanwhile\, some miles away\, the
- ir family members are locked down at a secluded headquarters watching them
-  navigate their dange
+DESCRIPTION:平台：FOX / 北京时间：2027-01-29 10:00 / 12 untrained c
+ ompetitors attempt to survive extremely grueling conditions\, perilous ter
+ rain\, and the threat of fearsome predators in the unforgiving Canadian wi
+ lderness. Meanwhile\, some miles away\, th
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-278639-extracted/
 END:VEVENT
 END:VCALENDAR

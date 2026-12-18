@@ -4,31 +4,36 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 探索未知
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-61833-2026-12-30@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261230T210000
-DTEND:20261230T214200
+UID:tv-61833-2026-12-31@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261231T020000Z
+DTEND:20261231T024200Z
 SUMMARY:[剧] 探索未知 S19E01 第 1 集
-DESCRIPTION:Travel Channel｜《探索未知》是由Ping Pong Productions
- 制作的美国真人实境电视连续剧，紧接着是探险家兼电
- 视节目主持人乔什·盖茨（Josh Gates）在调查谜团和传奇
- 故事之后。该系列于2015年1月8日首播，最初在旅游频道
- 播出，然后在2018年移至探索频道。
+DESCRIPTION:平台：Travel Channel / 北京时间：2026-12-31 10:00 / 《
+ 探索未知》是由Ping Pong Productions制作的美国真人实境电
+ 视连续剧，紧接着是探险家兼电视节目主持人乔什·盖茨
+ （Josh Gates）在调查谜团和传奇故事之后。该系列于2015年
+ 1月8日首播，最初在旅游频道播出，然后在2018年移至探
+ 索频道。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-61833-expedition-unknown/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-61833-2027-01-06@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270106T210000
-DTEND:20270106T214200
+UID:tv-61833-2027-01-07@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270107T020000Z
+DTEND:20270107T024200Z
 SUMMARY:[剧] 探索未知 S19E02 第 2 集
-DESCRIPTION:Travel Channel｜《探索未知》是由Ping Pong Productions
- 制作的美国真人实境电视连续剧，紧接着是探险家兼电
- 视节目主持人乔什·盖茨（Josh Gates）在调查谜团和传奇
- 故事之后。该系列于2015年1月8日首播，最初在旅游频道
- 播出，然后在2018年移至探索频道。
+DESCRIPTION:平台：Travel Channel / 北京时间：2027-01-07 10:00 / 《
+ 探索未知》是由Ping Pong Productions制作的美国真人实境电
+ 视连续剧，紧接着是探险家兼电视节目主持人乔什·盖茨
+ （Josh Gates）在调查谜团和传奇故事之后。该系列于2015年
+ 1月8日首播，最初在旅游频道播出，然后在2018年移至探
+ 索频道。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-61833-expedition-unknown/
 END:VEVENT
 END:VCALENDAR

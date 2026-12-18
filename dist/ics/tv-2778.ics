@@ -4,115 +4,123 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Wheel of Fortune
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-2778-2026-12-14@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:[剧] Wheel of Fortune S44E71 第 71 集
-DESCRIPTION:NBC｜This game show sees contestants solve word puzzles\, simi
- lar to those used in Hangman\, to win cash and prizes determined by spinni
- ng a giant carnival wheel.
-CATEGORIES:剧集
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-2778-2026-12-15@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[剧] Wheel of Fortune S44E72 第 72 集
-DESCRIPTION:NBC｜This game show sees contestants solve word puzzles\, simi
- lar to those used in Hangman\, to win cash and prizes determined by spinni
- ng a giant carnival wheel.
+DESCRIPTION:平台：NBC / 日期：2026-12-15（北京时间） / This gam
+ e show sees contestants solve word puzzles\, similar to those used in Hang
+ man\, to win cash and prizes determined by spinning a giant carnival wheel
+ .
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-2778-wheel-of-fortune/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-2778-2026-12-16@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:[剧] Wheel of Fortune S44E73 第 73 集
-DESCRIPTION:NBC｜This game show sees contestants solve word puzzles\, simi
- lar to those used in Hangman\, to win cash and prizes determined by spinni
- ng a giant carnival wheel.
+DESCRIPTION:平台：NBC / 日期：2026-12-16（北京时间） / This gam
+ e show sees contestants solve word puzzles\, similar to those used in Hang
+ man\, to win cash and prizes determined by spinning a giant carnival wheel
+ .
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-2778-wheel-of-fortune/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-2778-2026-12-17@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:[剧] Wheel of Fortune S44E74 第 74 集
-DESCRIPTION:NBC｜This game show sees contestants solve word puzzles\, simi
- lar to those used in Hangman\, to win cash and prizes determined by spinni
- ng a giant carnival wheel.
+DESCRIPTION:平台：NBC / 日期：2026-12-17（北京时间） / This gam
+ e show sees contestants solve word puzzles\, similar to those used in Hang
+ man\, to win cash and prizes determined by spinning a giant carnival wheel
+ .
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-2778-wheel-of-fortune/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-2778-2026-12-18@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:[剧] Wheel of Fortune S44E75 第 75 集
-DESCRIPTION:NBC｜This game show sees contestants solve word puzzles\, simi
- lar to those used in Hangman\, to win cash and prizes determined by spinni
- ng a giant carnival wheel.
+DESCRIPTION:平台：NBC / 日期：2026-12-18（北京时间） / This gam
+ e show sees contestants solve word puzzles\, similar to those used in Hang
+ man\, to win cash and prizes determined by spinning a giant carnival wheel
+ .
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-2778-wheel-of-fortune/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-2778-2026-12-21@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:[剧] Wheel of Fortune S44E76 第 76 集
-DESCRIPTION:NBC｜This game show sees contestants solve word puzzles\, simi
- lar to those used in Hangman\, to win cash and prizes determined by spinni
- ng a giant carnival wheel.
+DESCRIPTION:平台：NBC / 日期：2026-12-21（北京时间） / This gam
+ e show sees contestants solve word puzzles\, similar to those used in Hang
+ man\, to win cash and prizes determined by spinning a giant carnival wheel
+ .
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-2778-wheel-of-fortune/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-2778-2026-12-22@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:[剧] Wheel of Fortune S44E77 第 77 集
-DESCRIPTION:NBC｜This game show sees contestants solve word puzzles\, simi
- lar to those used in Hangman\, to win cash and prizes determined by spinni
- ng a giant carnival wheel.
+DESCRIPTION:平台：NBC / 日期：2026-12-22（北京时间） / This gam
+ e show sees contestants solve word puzzles\, similar to those used in Hang
+ man\, to win cash and prizes determined by spinning a giant carnival wheel
+ .
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-2778-wheel-of-fortune/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-2778-2026-12-23@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[剧] Wheel of Fortune S44E78 第 78 集
-DESCRIPTION:NBC｜This game show sees contestants solve word puzzles\, simi
- lar to those used in Hangman\, to win cash and prizes determined by spinni
- ng a giant carnival wheel.
+DESCRIPTION:平台：NBC / 日期：2026-12-23（北京时间） / This gam
+ e show sees contestants solve word puzzles\, similar to those used in Hang
+ man\, to win cash and prizes determined by spinning a giant carnival wheel
+ .
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-2778-wheel-of-fortune/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-2778-2026-12-24@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:[剧] Wheel of Fortune S44E79 第 79 集
-DESCRIPTION:NBC｜This game show sees contestants solve word puzzles\, simi
- lar to those used in Hangman\, to win cash and prizes determined by spinni
- ng a giant carnival wheel.
+DESCRIPTION:平台：NBC / 日期：2026-12-24（北京时间） / This gam
+ e show sees contestants solve word puzzles\, similar to those used in Hang
+ man\, to win cash and prizes determined by spinning a giant carnival wheel
+ .
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-2778-wheel-of-fortune/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-2778-2026-12-25@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[剧] Wheel of Fortune S44E80 第 80 集
-DESCRIPTION:NBC｜This game show sees contestants solve word puzzles\, simi
- lar to those used in Hangman\, to win cash and prizes determined by spinni
- ng a giant carnival wheel.
+DESCRIPTION:平台：NBC / 日期：2026-12-25（北京时间） / This gam
+ e show sees contestants solve word puzzles\, similar to those used in Hang
+ man\, to win cash and prizes determined by spinning a giant carnival wheel
+ .
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-2778-wheel-of-fortune/
 END:VEVENT
 END:VCALENDAR

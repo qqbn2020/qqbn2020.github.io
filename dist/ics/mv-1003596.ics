@@ -4,17 +4,20 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 复仇者联盟5
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-1003596@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:[电影] 复仇者联盟5
-DESCRIPTION:院线｜来自三个截然不同宇宙、深受喜爱的英雄
- 们，被命运推向一场生死对决，并共同面对前所未见、
- 足以威胁万物存亡的终极危机。漫威电影宇宙的多重宇
- 宙传奇将由此翻开全新篇章。
+DESCRIPTION:平台：院线 / 日期：2026-12-18（北京时间） / 来
+ 自三个截然不同宇宙、深受喜爱的英雄们，被命运推向
+ 一场生死对决，并共同面对前所未见、足以威胁万物存
+ 亡的终极危机。漫威电影宇宙的多重宇宙传奇将由此翻
+ 开全新篇章。
 CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1003596-avengers-doomsday/
 END:VEVENT
 END:VCALENDAR

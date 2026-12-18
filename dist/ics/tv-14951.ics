@@ -4,41 +4,45 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 自然
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-14951-2027-01-13@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270113T200000
-DTEND:20270113T210000
+UID:tv-14951-2027-01-14@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270114T010000Z
+DTEND:20270114T020000Z
 SUMMARY:[剧] 自然 S45E06 第 6 集
-DESCRIPTION:PBS｜　　《自然》是一部野生动物纪录片，自198
- 2年以来就一直在PBS播出。 《自然》赢得了无数艾美奖。
-  纪录片探索了许多不同的动物，植物以及自然世界的其
- 他方面。
+DESCRIPTION:平台：PBS / 北京时间：2027-01-14 09:00 / 　　《自
+ 然》是一部野生动物纪录片，自1982年以来就一直在PBS播
+ 出。 《自然》赢得了无数艾美奖。 纪录片探索了许多不
+ 同的动物，植物以及自然世界的其他方面。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-14951-nature/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-14951-2027-01-20@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270120T200000
-DTEND:20270120T210000
+UID:tv-14951-2027-01-21@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270121T010000Z
+DTEND:20270121T020000Z
 SUMMARY:[剧] 自然 S45E07 第 7 集
-DESCRIPTION:PBS｜　　《自然》是一部野生动物纪录片，自198
- 2年以来就一直在PBS播出。 《自然》赢得了无数艾美奖。
-  纪录片探索了许多不同的动物，植物以及自然世界的其
- 他方面。
+DESCRIPTION:平台：PBS / 北京时间：2027-01-21 09:00 / 　　《自
+ 然》是一部野生动物纪录片，自1982年以来就一直在PBS播
+ 出。 《自然》赢得了无数艾美奖。 纪录片探索了许多不
+ 同的动物，植物以及自然世界的其他方面。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-14951-nature/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-14951-2027-01-27@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270127T200000
-DTEND:20270127T210000
+UID:tv-14951-2027-01-28@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270128T010000Z
+DTEND:20270128T020000Z
 SUMMARY:[剧] 自然 S45E08 第 8 集
-DESCRIPTION:PBS｜　　《自然》是一部野生动物纪录片，自198
- 2年以来就一直在PBS播出。 《自然》赢得了无数艾美奖。
-  纪录片探索了许多不同的动物，植物以及自然世界的其
- 他方面。
+DESCRIPTION:平台：PBS / 北京时间：2027-01-28 09:00 / 　　《自
+ 然》是一部野生动物纪录片，自1982年以来就一直在PBS播
+ 出。 《自然》赢得了无数艾美奖。 纪录片探索了许多不
+ 同的动物，植物以及自然世界的其他方面。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-14951-nature/
 END:VEVENT
 END:VCALENDAR

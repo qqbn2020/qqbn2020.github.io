@@ -4,17 +4,20 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 造雨人
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-256711-2026-12-18@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261218T220000
-DTEND:20261218T230000
+UID:tv-256711-2026-12-19@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261219T030000Z
+DTEND:20261219T040000Z
 SUMMARY:[剧] 造雨人 S02E10 第 10 集
-DESCRIPTION:USA Network｜改编自约翰·格里森姆的同名小说。
- 年轻律师鲁迪·贝勒与布鲁瑟·斯通、迪克·希夫莱特联
- 手，在复杂的法律纠纷中挑战强大势力，揭露案件背后
- 的阴谋，在法庭上为委托人争取正义。
+DESCRIPTION:平台：USA Network / 北京时间：2026-12-19 11:00 / 改编
+ 自约翰·格里森姆的同名小说。年轻律师鲁迪·贝勒与布
+ 鲁瑟·斯通、迪克·希夫莱特联手，在复杂的法律纠纷中
+ 挑战强大势力，揭露案件背后的阴谋，在法庭上为委托
+ 人争取正义。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-256711-the-rainmaker/
 END:VEVENT
 END:VCALENDAR

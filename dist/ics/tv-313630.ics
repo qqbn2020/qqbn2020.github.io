@@ -4,16 +4,19 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 永属于你
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-313630-2027-01-25@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270125T203000
-DTEND:20270125T213000
+UID:tv-313630-2027-01-26@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270126T013000Z
+DTEND:20270126T023000Z
 SUMMARY:[剧] 永属于你 S01E10 第 10 集
-DESCRIPTION:CBS｜一部讲述永恒爱情的故事，讲述了一对结婚
- 已有五百年之久的吸血鬼夫妇，以及他们努力接受与自
- 己女儿交往的人类男子的经历。
+DESCRIPTION:平台：CBS / 北京时间：2027-01-26 09:30 / 一部讲述
+ 永恒爱情的故事，讲述了一对结婚已有五百年之久的吸
+ 血鬼夫妇，以及他们努力接受与自己女儿交往的人类男
+ 子的经历。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-313630-eternally-yours/
 END:VEVENT
 END:VCALENDAR

@@ -4,16 +4,19 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 泰迪熊：动画版
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-291074-2026-12-17@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:[剧] 泰迪熊：动画版 S01E01–E08 本日上线 8 集
-DESCRIPTION:Peacock｜该剧为电影《泰迪熊》的续集，设定在
- 十二年后，泰迪和约翰这对好友邻居都有家庭，日常婚
- 姻、育儿、成年人生活充满挑战。
+DESCRIPTION:平台：Peacock / 日期：2026-12-17（北京时间） / 该
+ 剧为电影《泰迪熊》的续集，设定在十二年后，泰迪和
+ 约翰这对好友邻居都有家庭，日常婚姻、育儿、成年人
+ 生活充满挑战。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-291074-ted-the-animated-series/
 END:VEVENT
 END:VCALENDAR

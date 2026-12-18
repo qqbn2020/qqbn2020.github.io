@@ -4,18 +4,20 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 克拉丽莎
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-1630464@qqbn2020.github.io
-DTSTAMP:20261217T205442Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:[电影] 克拉丽莎
-DESCRIPTION:院线｜尼日利亚拉各斯名媛克拉丽莎准备在自家
- 举办派对，她意外地遇到了昔日亲密的儿时好友。一夜
- 之间，众人回忆起过往，错综复杂的关系、炽热的爱情
- 、隐秘的渴望和逝去的梦想，最终汇成一场苦乐参半的
- 回忆。
+DESCRIPTION:平台：院线 / 日期：2026-12-18（北京时间） / 尼
+ 日利亚拉各斯名媛克拉丽莎准备在自家举办派对，她意
+ 外地遇到了昔日亲密的儿时好友。一夜之间，众人回忆
+ 起过往，错综复杂的关系、炽热的爱情、隐秘的渴望和
+ 逝去的梦想，最终汇成一场苦乐参半的回忆。
 CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1630464-clarissa/
 END:VEVENT
 END:VCALENDAR

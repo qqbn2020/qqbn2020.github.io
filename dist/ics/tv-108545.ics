@@ -4,18 +4,20 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 3 Body Problem
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-108545-2027-01-14@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:[剧] 3 Body Problem S02E01–E06 本日上线 6 集
-DESCRIPTION:Netflix｜在1960年代的中国，一位年轻女性做出了
- 一个重大决定。这个决定穿越时空掀起波澜，影响着一
- 群身处当下的优秀科学家。随着自然规律在他们眼前瓦
- 解，这五位前同事重聚，共同面对人类历史上最大的威
- 胁。
+DESCRIPTION:平台：Netflix / 日期：2027-01-14（北京时间） / 在1
+ 960年代的中国，一位年轻女性做出了一个重大决定。这
+ 个决定穿越时空掀起波澜，影响着一群身处当下的优秀
+ 科学家。随着自然规律在他们眼前瓦解，这五位前同事
+ 重聚，共同面对人类历史上最大的威胁。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-108545-3-body-problem/
 END:VEVENT
 END:VCALENDAR

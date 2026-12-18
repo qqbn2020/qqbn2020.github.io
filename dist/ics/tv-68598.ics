@@ -4,39 +4,42 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 假日烘焙冠军赛
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-68598-2026-12-14@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261214T200000
-DTEND:20261214T212500
+UID:tv-68598-2026-12-15@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261215T010000Z
+DTEND:20261215T022500Z
 SUMMARY:[剧] 假日烘焙冠军赛 S13E07 第 7 集
-DESCRIPTION:Food Network｜这一美味的节日传统始于 2014 年。在
- 这档 Food Network 的经典竞赛节目中，八位家庭烘焙师齐聚
- 一堂，通过一系列艰难的挑战来庆祝感恩节、光明节和
- 圣诞节的喜悦。\n\n在每一集中，选手们都面临着以节日
- 传统为灵感的烘焙考验——从制作完美的感恩节派到充
- 满创意的圣诞饼干。他们的作品将由一支严苛但公正的
- 专家评委团进行评判。每周都会有一名烘焙师被淘汰，
- 直到最后一位站立者赢得“节日烘焙冠军”的头衔以及 5
- 0\,000 美元的甜蜜大奖。
+DESCRIPTION:平台：Food Network / 北京时间：2026-12-15 09:00 / 这
+ 一美味的节日传统始于 2014 年。在这档 Food Network 的经典
+ 竞赛节目中，八位家庭烘焙师齐聚一堂，通过一系列艰
+ 难的挑战来庆祝感恩节、光明节和圣诞节的喜悦。\n\n在
+ 每一集中，选手们都面临着以节日传统为灵感的烘焙考
+ 验——从制作完美的感恩节派到充满创意的圣诞饼干。
+ 他们的作品将由一支严苛但公正的专家评委团进行评判
+ 。每周都会有一名烘焙师被淘汰，直到最后一位站立者
+ 赢得“节日烘焙冠军”的头衔以及 
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-68598-holiday-baking-championship/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-68598-2026-12-21@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261221T200000
-DTEND:20261221T212500
+UID:tv-68598-2026-12-22@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261222T010000Z
+DTEND:20261222T022500Z
 SUMMARY:[剧] 假日烘焙冠军赛 S13E08 第 8 集
-DESCRIPTION:Food Network｜这一美味的节日传统始于 2014 年。在
- 这档 Food Network 的经典竞赛节目中，八位家庭烘焙师齐聚
- 一堂，通过一系列艰难的挑战来庆祝感恩节、光明节和
- 圣诞节的喜悦。\n\n在每一集中，选手们都面临着以节日
- 传统为灵感的烘焙考验——从制作完美的感恩节派到充
- 满创意的圣诞饼干。他们的作品将由一支严苛但公正的
- 专家评委团进行评判。每周都会有一名烘焙师被淘汰，
- 直到最后一位站立者赢得“节日烘焙冠军”的头衔以及 5
- 0\,000 美元的甜蜜大奖。
+DESCRIPTION:平台：Food Network / 北京时间：2026-12-22 09:00 / 这
+ 一美味的节日传统始于 2014 年。在这档 Food Network 的经典
+ 竞赛节目中，八位家庭烘焙师齐聚一堂，通过一系列艰
+ 难的挑战来庆祝感恩节、光明节和圣诞节的喜悦。\n\n在
+ 每一集中，选手们都面临着以节日传统为灵感的烘焙考
+ 验——从制作完美的感恩节派到充满创意的圣诞饼干。
+ 他们的作品将由一支严苛但公正的专家评委团进行评判
+ 。每周都会有一名烘焙师被淘汰，直到最后一位站立者
+ 赢得“节日烘焙冠军”的头衔以及 
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-68598-holiday-baking-championship/
 END:VEVENT
 END:VCALENDAR

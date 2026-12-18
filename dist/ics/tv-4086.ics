@@ -4,17 +4,19 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 舌尖上的美国
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-4086-2026-12-18@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261218T210000
-DTEND:20261218T220000
+UID:tv-4086-2026-12-19@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261219T020000Z
+DTEND:20261219T030000Z
 SUMMARY:[剧] 舌尖上的美国 S57E09 第 9 集
-DESCRIPTION:Food Network｜主持人盖伊·费里（Guy Fieri）踏上跨
- 国公路之旅，探访美国一些经典的 "油腻勺子 "餐馆：小
- 餐馆、汽车餐厅和潜水餐馆，这些餐馆几十年来一直经
- 营得有声有色。
+DESCRIPTION:平台：Food Network / 北京时间：2026-12-19 10:00 / 主
+ 持人盖伊·费里（Guy Fieri）踏上跨国公路之旅，探访美国
+ 一些经典的 "油腻勺子 "餐馆：小餐馆、汽车餐厅和潜水
+ 餐馆，这些餐馆几十年来一直经营得有声有色。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-4086-diners-drive-ins-and-dives/
 END:VEVENT
 END:VCALENDAR

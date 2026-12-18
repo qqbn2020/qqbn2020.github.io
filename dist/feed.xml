@@ -1,113 +1,114 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel>
-<title>追剧日历</title>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>追剧日历 · 北京时间排期</title>
 <link>https://qqbn2020.github.io/</link>
-<description>剧集更新与院线新片的播出日历，每日自动更新。含今日可看、接下来一周排期、单片时间表与日历订阅。</description>
+<description>剧集更新与院线新片的播出日历，所有时间均为北京时间，每日自动更新。含今日可看、接下来一周排期、单片时间表与日历订阅。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 18 Dec 2026 01:18:56 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 02:12:07 GMT</lastBuildDate>
+<atom:link href="https://qqbn2020.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
-  <title>2026年12月17日 周四 剧集更新与电影上映（19 条）</title>
-  <link>https://qqbn2020.github.io/day/2026-12-17/</link>
-  <guid isPermaLink="true">https://qqbn2020.github.io/day/2026-12-17/</guid>
-  <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-  <description>Next Level Baker S02E05–E06、Southern Charm S12E06、TNA iMPACT! S23E51、Pistachios&#39; Iris、关键角色 S04E47、ROH on HonorClub S04E50</description>
-</item>
-<item>
-  <title>2026年12月18日 周五 剧集更新与电影上映（28 条）</title>
+  <title>2026年12月18日 周五 剧集更新与电影上映（20 条）</title>
   <link>https://qqbn2020.github.io/day/2026-12-18/</link>
   <guid isPermaLink="true">https://qqbn2020.github.io/day/2026-12-18/</guid>
-  <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+  <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+  <description>Next Level Baker S02E05–E06、Southern Charm S12E06、TNA iMPACT! S23E51、沙丘3、行走之人、复仇者联盟5</description>
+</item>
+<item>
+  <title>2026年12月19日 周六 剧集更新与电影上映（16 条）</title>
+  <link>https://qqbn2020.github.io/day/2026-12-19/</link>
+  <guid isPermaLink="true">https://qqbn2020.github.io/day/2026-12-19/</guid>
+  <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
   <description>脱衣舞俱乐部 S03E04、WWE SmackDown S28E51、治安官之乡 S02E08、阿拉斯加大淘金 S17E12、烈焰国度 S05E08、On Patrol: Live S05E41</description>
 </item>
 <item>
-  <title>2026年12月19日 周六 剧集更新与电影上映（10 条）</title>
-  <link>https://qqbn2020.github.io/day/2026-12-19/</link>
-  <guid isPermaLink="true">https://qqbn2020.github.io/day/2026-12-19/</guid>
-  <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-  <description>Christopher Kimball&#39;s Milk Street Television S10E16、Svengoolie S32E57、爱情与婚姻：亨茨维尔 S12E15、On Patrol: Live S05E42、Storage Wars S19E04、Shirley</description>
-</item>
-<item>
-  <title>2026年12月20日 周日 剧集更新与电影上映（15 条）</title>
+  <title>2026年12月20日 周日 剧集更新与电影上映（9 条）</title>
   <link>https://qqbn2020.github.io/day/2026-12-20/</link>
   <guid isPermaLink="true">https://qqbn2020.github.io/day/2026-12-20/</guid>
-  <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-  <description>辛普森一家 S38E12、离开美国结婚去 S08E12、Baddies USA S03E08、波托马克娇妻 S11E11、动物管制官 S05E11、镀金时代 S04E08</description>
+  <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
+  <description>Christopher Kimball&#39;s Milk Street Television S10E16、爱情与婚姻：亨茨维尔 S12E15、On Patrol: Live S05E42、Storage Wars S19E04、Svengoolie S31E65–S32E57、嗜血法医：杀魔复生 S02E08</description>
 </item>
 <item>
-  <title>2026年12月21日 周一 剧集更新与电影上映（12 条）</title>
+  <title>2026年12月21日 周一 剧集更新与电影上映（15 条）</title>
   <link>https://qqbn2020.github.io/day/2026-12-21/</link>
   <guid isPermaLink="true">https://qqbn2020.github.io/day/2026-12-21/</guid>
-  <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-  <description>假日烘焙冠军赛 S13E08、到美国结婚去:猎爱 S02E12、甲板之下 S13E11、圣丹尼斯医院 S03E07、雷吉·丁金斯的兴衰 S02E07、90 Day: Florida S01E02</description>
+  <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+  <description>辛普森一家 S38E12、离开美国结婚去 S08E12、Baddies USA S03E08、波托马克娇妻 S11E11、动物管制官 S05E11、镀金时代 S04E08</description>
 </item>
 <item>
   <title>2026年12月22日 周二 剧集更新与电影上映（20 条）</title>
   <link>https://qqbn2020.github.io/day/2026-12-22/</link>
   <guid isPermaLink="true">https://qqbn2020.github.io/day/2026-12-22/</guid>
-  <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+  <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+  <description>假日烘焙冠军赛 S13E08、到美国结婚去:猎爱 S02E12、甲板之下 S13E11、圣丹尼斯医院 S03E07、雷吉·丁金斯的兴衰 S02E07、90 Day: Florida S01E02</description>
+</item>
+<item>
+  <title>2026年12月23日 周三 剧集更新与电影上映（17 条）</title>
+  <link>https://qqbn2020.github.io/day/2026-12-23/</link>
+  <guid isPermaLink="true">https://qqbn2020.github.io/day/2026-12-23/</guid>
+  <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
   <description>烈酒私酿者 S16E12、WWE NXT S20E51、纽约娇妻 S16E15、橡树岛诅咒之谜 S14E07、小小强森一家亲 S18E06、My Big Fat Fabulous Life S14E07</description>
 </item>
 <item>
-  <title>2026年12月23日 周三 剧集更新与电影上映（15 条）</title>
-  <link>https://qqbn2020.github.io/day/2026-12-23/</link>
-  <guid isPermaLink="true">https://qqbn2020.github.io/day/2026-12-23/</guid>
-  <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-  <description>全精英摔跤劲爆赛：爆裂 S08E51、盐湖城娇妻 S07E15、Alaska State Troopers S09E08、Ozark Law S03E08、体内的怪物 S09E07、愤怒的小鸟3</description>
-</item>
-<item>
-  <title>2026年12月24日 周四 剧集更新与电影上映（13 条）</title>
+  <title>2026年12月24日 周四 剧集更新与电影上映（16 条）</title>
   <link>https://qqbn2020.github.io/day/2026-12-24/</link>
   <guid isPermaLink="true">https://qqbn2020.github.io/day/2026-12-24/</guid>
-  <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-  <description>Southern Charm S12E07、TNA iMPACT! S23E52、国王、దాదా、A GRCmas Carol、ROH on HonorClub S04E51</description>
+  <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+  <description>全精英摔跤劲爆赛：爆裂 S08E51、盐湖城娇妻 S07E15、Alaska State Troopers S09E08、Ozark Law S03E08、体内的怪物 S09E07、国王</description>
 </item>
 <item>
-  <title>2026年12月25日 周五 剧集更新与电影上映（17 条）</title>
+  <title>2026年12月25日 周五 剧集更新与电影上映（16 条）</title>
   <link>https://qqbn2020.github.io/day/2026-12-25/</link>
   <guid isPermaLink="true">https://qqbn2020.github.io/day/2026-12-25/</guid>
-  <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-  <description>脱衣舞俱乐部 S03E05、WWE SmackDown S28E52、此乃佛州 S03E04、懦夫、勇敢者游戏3：失控世界、狼人</description>
+  <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+  <description>Southern Charm S12E07、TNA iMPACT! S23E52、懦夫、勇敢者游戏3：失控世界、狼人、最后一名：约翰·塔格尔的故事</description>
 </item>
 <item>
-  <title>2026年12月26日 周六 剧集更新与电影上映（6 条）</title>
+  <title>2026年12月26日 周六 剧集更新与电影上映（7 条）</title>
   <link>https://qqbn2020.github.io/day/2026-12-26/</link>
   <guid isPermaLink="true">https://qqbn2020.github.io/day/2026-12-26/</guid>
-  <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-  <description>Christopher Kimball&#39;s Milk Street Television S10E17、All Elite Wrestling: Collision S04E59、Svengoolie S32E59、莎莉希的12个圣诞游戏 S01E05、美国试验厨房 S27E12、House Hunters S282E05</description>
+  <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
+  <description>脱衣舞俱乐部 S03E05、WWE SmackDown S28E52、此乃佛州 S03E04、Svengoolie S32E59、莎莉希的12个圣诞游戏 S01E05、美国试验厨房 S27E12</description>
 </item>
 <item>
-  <title>2026年12月27日 周日 剧集更新与电影上映（12 条）</title>
+  <title>2026年12月27日 周日 剧集更新与电影上映（8 条）</title>
   <link>https://qqbn2020.github.io/day/2026-12-27/</link>
   <guid isPermaLink="true">https://qqbn2020.github.io/day/2026-12-27/</guid>
-  <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+  <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+  <description>Christopher Kimball&#39;s Milk Street Television S10E17、All Elite Wrestling: Collision S04E59、嗜血法医：杀魔复生 S02E09、肯尼迪中心荣誉奖 S49E01、黄蜂 S04E06、Fox NFL Sunday S33E19</description>
+</item>
+<item>
+  <title>2026年12月28日 周一 剧集更新与电影上映（12 条）</title>
+  <link>https://qqbn2020.github.io/day/2026-12-28/</link>
+  <guid isPermaLink="true">https://qqbn2020.github.io/day/2026-12-28/</guid>
+  <pubDate>Sun, 27 Dec 2026 16:00:00 GMT</pubDate>
   <description>辛普森一家 S38E13、离开美国结婚去 S08E13、Baddies USA S03E09、动物管制官 S05E12、三明治兄弟 S03E13、格里姆斯堡 S03E13</description>
 </item>
 <item>
-  <title>2026年12月28日 周一 剧集更新与电影上映（9 条）</title>
-  <link>https://qqbn2020.github.io/day/2026-12-28/</link>
-  <guid isPermaLink="true">https://qqbn2020.github.io/day/2026-12-28/</guid>
-  <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-  <description>到美国结婚去:猎爱 S02E13、甲板之下 S13E12、Harlan Coben&#39;s Final Twist S02E12、Make Some Noise S05E07、Rescue 911 S08E01、爱达荷惊魂夜：校园谋杀案 S02E01–E03</description>
-</item>
-<item>
-  <title>2026年12月29日 周二 剧集更新与电影上映（13 条）</title>
+  <title>2026年12月29日 周二 剧集更新与电影上映（11 条）</title>
   <link>https://qqbn2020.github.io/day/2026-12-29/</link>
   <guid isPermaLink="true">https://qqbn2020.github.io/day/2026-12-29/</guid>
-  <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-  <description>烈酒私酿者 S16E13、WWE NXT S20E52、纽约娇妻 S16E16、美国大师 S41E01、My Big Fat Fabulous Life S14E08、大楼里只有谋杀 S06E06</description>
+  <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+  <description>到美国结婚去:猎爱 S02E13、甲板之下 S13E12、Harlan Coben&#39;s Final Twist S02E12、大楼里只有谋杀 S06E06、Stick S02E10、橡树岛诅咒之谜 S14E08</description>
 </item>
 <item>
-  <title>2026年12月30日 周三 剧集更新与电影上映（14 条）</title>
+  <title>2026年12月30日 周三 剧集更新与电影上映（16 条）</title>
   <link>https://qqbn2020.github.io/day/2026-12-30/</link>
   <guid isPermaLink="true">https://qqbn2020.github.io/day/2026-12-30/</guid>
-  <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-  <description>急救精英 S16E10、探索未知 S19E01、体内的怪物 S09E08、蓦然回首、Apophis 2029、Sisters</description>
+  <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+  <description>烈酒私酿者 S16E13、WWE NXT S20E52、纽约娇妻 S16E16、美国大师 S41E01、My Big Fat Fabulous Life S14E08、蓦然回首</description>
 </item>
 <item>
-  <title>2026年12月31日 周四 剧集更新与电影上映（9 条）</title>
+  <title>2026年12月31日 周四 剧集更新与电影上映（10 条）</title>
   <link>https://qqbn2020.github.io/day/2026-12-31/</link>
   <guid isPermaLink="true">https://qqbn2020.github.io/day/2026-12-31/</guid>
-  <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-  <description>Southern Charm S12E08、TNA iMPACT! S23E53、3xHelô、Limerence、The Selling Stage、ROH on HonorClub S04E52</description>
+  <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+  <description>急救精英 S16E10、探索未知 S19E01、体内的怪物 S09E08、3xHelô、Limerence、The Selling Stage</description>
+</item>
+<item>
+  <title>2027年1月1日 周五 剧集更新与电影上映（15 条）</title>
+  <link>https://qqbn2020.github.io/day/2027-01-01/</link>
+  <guid isPermaLink="true">https://qqbn2020.github.io/day/2027-01-01/</guid>
+  <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+  <description>Southern Charm S12E08、TNA iMPACT! S23E53、Pendulum、Rocky Wake、Bleeders、Jean</description>
 </item>
 </channel></rss>

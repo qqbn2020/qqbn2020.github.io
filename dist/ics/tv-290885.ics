@@ -4,71 +4,77 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Wife Swap: The Real Housewives Edition
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-290885-2026-12-30@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:[剧] Wife Swap: The Real Housewives Edition S02E01–E02 本日上
  线 2 集
-DESCRIPTION:Bravo｜When a “Real Housewife” takes off her stilettos and
-  steps into a real housewife’s shoes\, all bets are off as two of entert
- ainment’s most iconic franchises are mashed up leading to laugh-out-loud
-  moments\, personal epiphanies and an opportunity to see if the grass is t
- ruly greener.
+DESCRIPTION:平台：Bravo / 日期：2026-12-30（北京时间） / When a
+  “Real Housewife” takes off her stilettos and steps into a real housew
+ ife’s shoes\, all bets are off as two of entertainment’s most iconic f
+ ranchises are mashed up leading to laugh-out-loud momen
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-290885-wife-swap-the-real-housewive
+ s-edition/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-290885-2027-01-06@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:[剧] Wife Swap: The Real Housewives Edition S02E03 第 3 集
-DESCRIPTION:Bravo｜When a “Real Housewife” takes off her stilettos and
-  steps into a real housewife’s shoes\, all bets are off as two of entert
- ainment’s most iconic franchises are mashed up leading to laugh-out-loud
-  moments\, personal epiphanies and an opportunity to see if the grass is t
- ruly greener.
+DESCRIPTION:平台：Bravo / 日期：2027-01-06（北京时间） / When a
+  “Real Housewife” takes off her stilettos and steps into a real housew
+ ife’s shoes\, all bets are off as two of entertainment’s most iconic f
+ ranchises are mashed up leading to laugh-out-loud momen
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-290885-wife-swap-the-real-housewive
+ s-edition/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-290885-2027-01-13@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:[剧] Wife Swap: The Real Housewives Edition S02E04 第 4 集
-DESCRIPTION:Bravo｜When a “Real Housewife” takes off her stilettos and
-  steps into a real housewife’s shoes\, all bets are off as two of entert
- ainment’s most iconic franchises are mashed up leading to laugh-out-loud
-  moments\, personal epiphanies and an opportunity to see if the grass is t
- ruly greener.
+DESCRIPTION:平台：Bravo / 日期：2027-01-13（北京时间） / When a
+  “Real Housewife” takes off her stilettos and steps into a real housew
+ ife’s shoes\, all bets are off as two of entertainment’s most iconic f
+ ranchises are mashed up leading to laugh-out-loud momen
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-290885-wife-swap-the-real-housewive
+ s-edition/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-290885-2027-01-20@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:[剧] Wife Swap: The Real Housewives Edition S02E05 第 5 集
-DESCRIPTION:Bravo｜When a “Real Housewife” takes off her stilettos and
-  steps into a real housewife’s shoes\, all bets are off as two of entert
- ainment’s most iconic franchises are mashed up leading to laugh-out-loud
-  moments\, personal epiphanies and an opportunity to see if the grass is t
- ruly greener.
+DESCRIPTION:平台：Bravo / 日期：2027-01-20（北京时间） / When a
+  “Real Housewife” takes off her stilettos and steps into a real housew
+ ife’s shoes\, all bets are off as two of entertainment’s most iconic f
+ ranchises are mashed up leading to laugh-out-loud momen
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-290885-wife-swap-the-real-housewive
+ s-edition/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-290885-2027-01-27@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:[剧] Wife Swap: The Real Housewives Edition S02E06 第 6 集
-DESCRIPTION:Bravo｜When a “Real Housewife” takes off her stilettos and
-  steps into a real housewife’s shoes\, all bets are off as two of entert
- ainment’s most iconic franchises are mashed up leading to laugh-out-loud
-  moments\, personal epiphanies and an opportunity to see if the grass is t
- ruly greener.
+DESCRIPTION:平台：Bravo / 日期：2027-01-27（北京时间） / When a
+  “Real Housewife” takes off her stilettos and steps into a real housew
+ ife’s shoes\, all bets are off as two of entertainment’s most iconic f
+ ranchises are mashed up leading to laugh-out-loud momen
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-290885-wife-swap-the-real-housewive
+ s-edition/
 END:VEVENT
 END:VCALENDAR

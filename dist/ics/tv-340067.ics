@@ -4,44 +4,45 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · History's Mystery Files
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-340067-2026-12-15@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[剧] History's Mystery Files S01E06 第 6 集
-DESCRIPTION:History｜History has spent decades investigating the mysteries
-  that challenge what we know about the past\, and what we think is possibl
- e. HISTORY'S MYSTERY FILES revisits the most unforgettable cases\, from sa
- cred discoveries and bizarre weapons to unsolved disappearances and high s
- trangeness. Hosted 
+DESCRIPTION:平台：History / 日期：2026-12-15（北京时间） / Hist
+ ory has spent decades investigating the mysteries that challenge what we k
+ now about the past\, and what we think is possible. HISTORY'S MYSTERY FILE
+ S revisits the most unforgettable cases\, from sac
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-340067-historys-mystery-files/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-340067-2026-12-22@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:[剧] History's Mystery Files S01E07 第 7 集
-DESCRIPTION:History｜History has spent decades investigating the mysteries
-  that challenge what we know about the past\, and what we think is possibl
- e. HISTORY'S MYSTERY FILES revisits the most unforgettable cases\, from sa
- cred discoveries and bizarre weapons to unsolved disappearances and high s
- trangeness. Hosted 
+DESCRIPTION:平台：History / 日期：2026-12-22（北京时间） / Hist
+ ory has spent decades investigating the mysteries that challenge what we k
+ now about the past\, and what we think is possible. HISTORY'S MYSTERY FILE
+ S revisits the most unforgettable cases\, from sac
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-340067-historys-mystery-files/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-340067-2026-12-29@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:[剧] History's Mystery Files S01E08 第 8 集
-DESCRIPTION:History｜History has spent decades investigating the mysteries
-  that challenge what we know about the past\, and what we think is possibl
- e. HISTORY'S MYSTERY FILES revisits the most unforgettable cases\, from sa
- cred discoveries and bizarre weapons to unsolved disappearances and high s
- trangeness. Hosted 
+DESCRIPTION:平台：History / 日期：2026-12-29（北京时间） / Hist
+ ory has spent decades investigating the mysteries that challenge what we k
+ now about the past\, and what we think is possible. HISTORY'S MYSTERY FILE
+ S revisits the most unforgettable cases\, from sac
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-340067-historys-mystery-files/
 END:VEVENT
 END:VCALENDAR

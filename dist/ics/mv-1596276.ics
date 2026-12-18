@@ -4,16 +4,18 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 执守此山
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-1596276@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:[电影] 执守此山
-DESCRIPTION:院线｜在黑山偏远山区，牧羊母女格拉与13岁的
- 娜达奋力守护祖传牧场，抵制将这片土地改建为北约军
- 事训练场的计划。
+DESCRIPTION:平台：院线 / 日期：2026-12-16（北京时间） / 在
+ 黑山偏远山区，牧羊母女格拉与13岁的娜达奋力守护祖传
+ 牧场，抵制将这片土地改建为北约军事训练场的计划。
 CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1596276-planina/
 END:VEVENT
 END:VCALENDAR

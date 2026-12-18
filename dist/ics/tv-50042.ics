@@ -4,49 +4,58 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 甲板之下
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-50042-2026-12-14@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261214T200000
-DTEND:20261214T204200
+UID:tv-50042-2026-12-15@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261215T010000Z
+DTEND:20261215T014200Z
 SUMMARY:[剧] 甲板之下 S13E10 第 10 集
-DESCRIPTION:Bravo｜职场恋情、苛刻客人和一波波的闹剧威胁
- 着欢快的航程，而在豪华游艇上工作的年轻船员们也同
- 时在海上应对生活的方方面面。
+DESCRIPTION:平台：Bravo / 北京时间：2026-12-15 09:00 / 职场恋情
+ 、苛刻客人和一波波的闹剧威胁着欢快的航程，而在豪
+ 华游艇上工作的年轻船员们也同时在海上应对生活的方
+ 方面面。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-50042-below-deck/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-50042-2026-12-21@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261221T200000
-DTEND:20261221T204200
+UID:tv-50042-2026-12-22@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261222T010000Z
+DTEND:20261222T014200Z
 SUMMARY:[剧] 甲板之下 S13E11 第 11 集
-DESCRIPTION:Bravo｜职场恋情、苛刻客人和一波波的闹剧威胁
- 着欢快的航程，而在豪华游艇上工作的年轻船员们也同
- 时在海上应对生活的方方面面。
+DESCRIPTION:平台：Bravo / 北京时间：2026-12-22 09:00 / 职场恋情
+ 、苛刻客人和一波波的闹剧威胁着欢快的航程，而在豪
+ 华游艇上工作的年轻船员们也同时在海上应对生活的方
+ 方面面。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-50042-below-deck/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-50042-2026-12-28@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261228T200000
-DTEND:20261228T204200
+UID:tv-50042-2026-12-29@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261229T010000Z
+DTEND:20261229T014200Z
 SUMMARY:[剧] 甲板之下 S13E12 第 12 集
-DESCRIPTION:Bravo｜职场恋情、苛刻客人和一波波的闹剧威胁
- 着欢快的航程，而在豪华游艇上工作的年轻船员们也同
- 时在海上应对生活的方方面面。
+DESCRIPTION:平台：Bravo / 北京时间：2026-12-29 09:00 / 职场恋情
+ 、苛刻客人和一波波的闹剧威胁着欢快的航程，而在豪
+ 华游艇上工作的年轻船员们也同时在海上应对生活的方
+ 方面面。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-50042-below-deck/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-50042-2027-01-04@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270104T200000
-DTEND:20270104T204200
+UID:tv-50042-2027-01-05@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270105T010000Z
+DTEND:20270105T014200Z
 SUMMARY:[剧] 甲板之下 S13E13 第 13 集
-DESCRIPTION:Bravo｜职场恋情、苛刻客人和一波波的闹剧威胁
- 着欢快的航程，而在豪华游艇上工作的年轻船员们也同
- 时在海上应对生活的方方面面。
+DESCRIPTION:平台：Bravo / 北京时间：2027-01-05 09:00 / 职场恋情
+ 、苛刻客人和一波波的闹剧威胁着欢快的航程，而在豪
+ 华游艇上工作的年轻船员们也同时在海上应对生活的方
+ 方面面。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-50042-below-deck/
 END:VEVENT
 END:VCALENDAR

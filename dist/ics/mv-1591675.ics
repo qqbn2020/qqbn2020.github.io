@@ -4,17 +4,19 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 蓦然回首
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-1591675@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:[电影] 蓦然回首
-DESCRIPTION:院线｜电影将细腻描绘藤野与京本从小学一路走
- 过的13年，更以藤本树的家乡——秋田县仁贺保市为中心
- 拍摄，让作品浸润在最纯粹的光影里，饱览陪伴主角成
- 长的四季风景。
+DESCRIPTION:平台：院线 / 日期：2026-12-30（北京时间） / 电
+ 影将细腻描绘藤野与京本从小学一路走过的13年，更以藤
+ 本树的家乡——秋田县仁贺保市为中心拍摄，让作品浸
+ 润在最纯粹的光影里，饱览陪伴主角成长的四季风景。
 CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1591675-x/
 END:VEVENT
 END:VCALENDAR

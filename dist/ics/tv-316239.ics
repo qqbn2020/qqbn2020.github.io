@@ -4,15 +4,17 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Toonout
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-316239-2027-01-20@qqbn2020.github.io
-DTSTAMP:20261217T205442Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:[剧] Toonout S01E18 第 18 集
-DESCRIPTION:Dropout｜Original animated shorts created by independent artis
- ts.
+DESCRIPTION:平台：Dropout / 日期：2027-01-20（北京时间） / Orig
+ inal animated shorts created by independent artists.
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-316239-toonout/
 END:VEVENT
 END:VCALENDAR

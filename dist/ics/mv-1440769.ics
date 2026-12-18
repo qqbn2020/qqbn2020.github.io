@@ -4,16 +4,19 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 养蜂人2
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-1440769@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:[电影] 养蜂人2
-DESCRIPTION:院线｜　　“养蜂人”秘密组织背弃初衷、企图
- 夺取国家政府控制权，克莱被迫再度投身战局，迎战造
- 就了自己的这一组织。
+DESCRIPTION:平台：院线 / 日期：2027-01-15（北京时间） / 　
+ 　“养蜂人”秘密组织背弃初衷、企图夺取国家政府控
+ 制权，克莱被迫再度投身战局，迎战造就了自己的这一
+ 组织。
 CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1440769-the-beekeeper-2/
 END:VEVENT
 END:VCALENDAR

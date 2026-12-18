@@ -4,17 +4,20 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 行走之人
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-1154730@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:[电影] 行走之人
-DESCRIPTION:院线｜一群法国高中生前往那不勒斯进行游学，
- 探访庞贝古城遗迹和维苏威火山下石化的遗体。在那里
- ，他们身不由己地堕入眩晕的深渊。一个接一个，他们
- 被欲望与愤怒所裹挟，直至彻底臣服。
+DESCRIPTION:平台：院线 / 日期：2026-12-18（北京时间） / 一
+ 群法国高中生前往那不勒斯进行游学，探访庞贝古城遗
+ 迹和维苏威火山下石化的遗体。在那里，他们身不由己
+ 地堕入眩晕的深渊。一个接一个，他们被欲望与愤怒所
+ 裹挟，直至彻底臣服。
 CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1154730-la-gradiva/
 END:VEVENT
 END:VCALENDAR

@@ -4,29 +4,34 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 神经漫游者
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-215528-2027-01-21@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:[剧] 神经漫游者 S01E01–E02 本日上线 2 集
-DESCRIPTION:Apple TV｜改编自威廉·吉布森的同名科幻小说。
- 一位声名扫地的顶级黑客凯斯与一名刀锋女刺客莫莉受
- 雇执行一场生死攸关的劫案，目标是一个坐拥巨额财富
- 、并誓死守护秘密的强大企业王朝。
+DESCRIPTION:平台：Apple TV / 日期：2027-01-21（北京时间） / 改
+ 编自威廉·吉布森的同名科幻小说。一位声名扫地的顶级
+ 黑客凯斯与一名刀锋女刺客莫莉受雇执行一场生死攸关
+ 的劫案，目标是一个坐拥巨额财富、并誓死守护秘密的
+ 强大企业王朝。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-215528-neuromancer/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-215528-2027-01-28@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:[剧] 神经漫游者 S01E03 第 3 集
-DESCRIPTION:Apple TV｜改编自威廉·吉布森的同名科幻小说。
- 一位声名扫地的顶级黑客凯斯与一名刀锋女刺客莫莉受
- 雇执行一场生死攸关的劫案，目标是一个坐拥巨额财富
- 、并誓死守护秘密的强大企业王朝。
+DESCRIPTION:平台：Apple TV / 日期：2027-01-28（北京时间） / 改
+ 编自威廉·吉布森的同名科幻小说。一位声名扫地的顶级
+ 黑客凯斯与一名刀锋女刺客莫莉受雇执行一场生死攸关
+ 的劫案，目标是一个坐拥巨额财富、并誓死守护秘密的
+ 强大企业王朝。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-215528-neuromancer/
 END:VEVENT
 END:VCALENDAR

@@ -4,53 +4,62 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 治安官之乡
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-253391-2026-12-18@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261218T200000
-DTEND:20261218T210000
+UID:tv-253391-2026-12-19@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261219T010000Z
+DTEND:20261219T020000Z
 SUMMARY:[剧] 治安官之乡 S02E08 第 8 集
-DESCRIPTION:CBS｜《烈焰国度》衍生剧。直率的治安官米奇・
- 福克斯驻守埃奇沃特小镇，巡逻侦办罪案，同时兼顾家
- 庭难题。她既要面对有前科、私种大麻的父亲韦斯，也
- 要守护宣誓捍卫的社区，应对持续升级的犯罪危机。
+DESCRIPTION:平台：CBS / 北京时间：2026-12-19 09:00 / 《烈焰国
+ 度》衍生剧。直率的治安官米奇・福克斯驻守埃奇沃特
+ 小镇，巡逻侦办罪案，同时兼顾家庭难题。她既要面对
+ 有前科、私种大麻的父亲韦斯，也要守护宣誓捍卫的社
+ 区，应对持续升级的犯罪危机。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-253391-sheriff-country/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-253391-2027-01-08@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270108T200000
-DTEND:20270108T210000
+UID:tv-253391-2027-01-09@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270109T010000Z
+DTEND:20270109T020000Z
 SUMMARY:[剧] 治安官之乡 S02E09 第 9 集
-DESCRIPTION:CBS｜《烈焰国度》衍生剧。直率的治安官米奇・
- 福克斯驻守埃奇沃特小镇，巡逻侦办罪案，同时兼顾家
- 庭难题。她既要面对有前科、私种大麻的父亲韦斯，也
- 要守护宣誓捍卫的社区，应对持续升级的犯罪危机。
+DESCRIPTION:平台：CBS / 北京时间：2027-01-09 09:00 / 《烈焰国
+ 度》衍生剧。直率的治安官米奇・福克斯驻守埃奇沃特
+ 小镇，巡逻侦办罪案，同时兼顾家庭难题。她既要面对
+ 有前科、私种大麻的父亲韦斯，也要守护宣誓捍卫的社
+ 区，应对持续升级的犯罪危机。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-253391-sheriff-country/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-253391-2027-01-15@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270115T200000
-DTEND:20270115T210000
+UID:tv-253391-2027-01-16@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270116T010000Z
+DTEND:20270116T020000Z
 SUMMARY:[剧] 治安官之乡 S02E10 第 10 集
-DESCRIPTION:CBS｜《烈焰国度》衍生剧。直率的治安官米奇・
- 福克斯驻守埃奇沃特小镇，巡逻侦办罪案，同时兼顾家
- 庭难题。她既要面对有前科、私种大麻的父亲韦斯，也
- 要守护宣誓捍卫的社区，应对持续升级的犯罪危机。
+DESCRIPTION:平台：CBS / 北京时间：2027-01-16 09:00 / 《烈焰国
+ 度》衍生剧。直率的治安官米奇・福克斯驻守埃奇沃特
+ 小镇，巡逻侦办罪案，同时兼顾家庭难题。她既要面对
+ 有前科、私种大麻的父亲韦斯，也要守护宣誓捍卫的社
+ 区，应对持续升级的犯罪危机。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-253391-sheriff-country/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-253391-2027-01-22@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270122T200000
-DTEND:20270122T210000
+UID:tv-253391-2027-01-23@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270123T010000Z
+DTEND:20270123T020000Z
 SUMMARY:[剧] 治安官之乡 S02E11 第 11 集
-DESCRIPTION:CBS｜《烈焰国度》衍生剧。直率的治安官米奇・
- 福克斯驻守埃奇沃特小镇，巡逻侦办罪案，同时兼顾家
- 庭难题。她既要面对有前科、私种大麻的父亲韦斯，也
- 要守护宣誓捍卫的社区，应对持续升级的犯罪危机。
+DESCRIPTION:平台：CBS / 北京时间：2027-01-23 09:00 / 《烈焰国
+ 度》衍生剧。直率的治安官米奇・福克斯驻守埃奇沃特
+ 小镇，巡逻侦办罪案，同时兼顾家庭难题。她既要面对
+ 有前科、私种大麻的父亲韦斯，也要守护宣誓捍卫的社
+ 区，应对持续升级的犯罪危机。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-253391-sheriff-country/
 END:VEVENT
 END:VCALENDAR

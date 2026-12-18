@@ -4,28 +4,33 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 乔治和曼迪的头婚生活
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-243875-2027-01-14@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270114T200000
-DTEND:20270114T210000
+UID:tv-243875-2027-01-15@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270115T010000Z
+DTEND:20270115T020000Z
 SUMMARY:[剧] 乔治和曼迪的头婚生活 S03E10–E11 本日上线 2 
  集
-DESCRIPTION:CBS｜《小谢尔顿》的衍生剧集。乔治和曼迪在德
- 克萨斯州抚养他们的年轻家庭，同时应对成年、育儿和
- 婚姻的挑战。
+DESCRIPTION:平台：CBS / 北京时间：2027-01-15 09:00 / 《小谢尔
+ 顿》的衍生剧集。乔治和曼迪在德克萨斯州抚养他们的
+ 年轻家庭，同时应对成年、育儿和婚姻的挑战。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-243875-georgie-mandys-first-marriag
+ e/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-243875-2027-01-21@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270121T200000
-DTEND:20270121T203000
+UID:tv-243875-2027-01-22@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270122T010000Z
+DTEND:20270122T013000Z
 SUMMARY:[剧] 乔治和曼迪的头婚生活 S03E12
-DESCRIPTION:CBS｜《小谢尔顿》的衍生剧集。乔治和曼迪在德
- 克萨斯州抚养他们的年轻家庭，同时应对成年、育儿和
- 婚姻的挑战。
+DESCRIPTION:平台：CBS / 北京时间：2027-01-22 09:00 / 《小谢尔
+ 顿》的衍生剧集。乔治和曼迪在德克萨斯州抚养他们的
+ 年轻家庭，同时应对成年、育儿和婚姻的挑战。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-243875-georgie-mandys-first-marriag
+ e/
 END:VEVENT
 END:VCALENDAR

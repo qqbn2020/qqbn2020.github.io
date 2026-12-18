@@ -4,31 +4,36 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 老练律师
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-226174-2027-01-21@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270121T210000
-DTEND:20270121T220000
+UID:tv-226174-2027-01-22@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270122T020000Z
+DTEND:20270122T030000Z
 SUMMARY:[剧] 老练律师 S03E01 第 1 集
-DESCRIPTION:CBS｜在年轻时取得成功后，由奥斯卡和艾美奖得
- 主凯西·贝茨饰演的才华横溢的七旬老人玛德琳·马特洛
- 克重新加入了一家享有盛誉的律师事务所的工作队伍，
- 在那里她利用她低调的举止和狡猾的策略赢得了案件并
- 从内部揭露了腐败。灵感来自同名经典电视连续剧。
+DESCRIPTION:平台：CBS / 北京时间：2027-01-22 10:00 / 在年轻时
+ 取得成功后，由奥斯卡和艾美奖得主凯西·贝茨饰演的才
+ 华横溢的七旬老人玛德琳·马特洛克重新加入了一家享有
+ 盛誉的律师事务所的工作队伍，在那里她利用她低调的
+ 举止和狡猾的策略赢得了案件并从内部揭露了腐败。灵
+ 感来自同名经典电视连续剧。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-226174-matlock/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-226174-2027-01-28@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270128T220000
-DTEND:20270128T230000
+UID:tv-226174-2027-01-29@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270129T030000Z
+DTEND:20270129T040000Z
 SUMMARY:[剧] 老练律师 S03E03 Who's The Man
-DESCRIPTION:CBS｜在年轻时取得成功后，由奥斯卡和艾美奖得
- 主凯西·贝茨饰演的才华横溢的七旬老人玛德琳·马特洛
- 克重新加入了一家享有盛誉的律师事务所的工作队伍，
- 在那里她利用她低调的举止和狡猾的策略赢得了案件并
- 从内部揭露了腐败。灵感来自同名经典电视连续剧。
+DESCRIPTION:平台：CBS / 北京时间：2027-01-29 11:00 / 在年轻时
+ 取得成功后，由奥斯卡和艾美奖得主凯西·贝茨饰演的才
+ 华横溢的七旬老人玛德琳·马特洛克重新加入了一家享有
+ 盛誉的律师事务所的工作队伍，在那里她利用她低调的
+ 举止和狡猾的策略赢得了案件并从内部揭露了腐败。灵
+ 感来自同名经典电视连续剧。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-226174-matlock/
 END:VEVENT
 END:VCALENDAR

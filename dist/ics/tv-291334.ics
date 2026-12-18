@@ -4,55 +4,71 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 雷吉·丁金斯的兴衰
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-291334-2026-12-14@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261214T203000
-DTEND:20261214T205200
+UID:tv-291334-2026-12-15@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261215T013000Z
+DTEND:20261215T015200Z
 SUMMARY:[剧] 雷吉·丁金斯的兴衰 S02E06 第 6 集
-DESCRIPTION:NBC｜讲述一位被联盟禁赛的NFL超级巨星雇佣了一
- 位电影制作人拍摄一部关于他生活的纪录片。
+DESCRIPTION:平台：NBC / 北京时间：2026-12-15 09:30 / 讲述一位
+ 被联盟禁赛的NFL超级巨星雇佣了一位电影制作人拍摄一
+ 部关于他生活的纪录片。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-291334-the-fall-and-rise-of-reggie-
+ dinkins/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-291334-2026-12-21@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261221T203000
-DTEND:20261221T213000
+UID:tv-291334-2026-12-22@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261222T013000Z
+DTEND:20261222T023000Z
 SUMMARY:[剧] 雷吉·丁金斯的兴衰 S02E07 第 7 集
-DESCRIPTION:NBC｜讲述一位被联盟禁赛的NFL超级巨星雇佣了一
- 位电影制作人拍摄一部关于他生活的纪录片。
+DESCRIPTION:平台：NBC / 北京时间：2026-12-22 09:30 / 讲述一位
+ 被联盟禁赛的NFL超级巨星雇佣了一位电影制作人拍摄一
+ 部关于他生活的纪录片。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-291334-the-fall-and-rise-of-reggie-
+ dinkins/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-291334-2027-01-04@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270104T203000
-DTEND:20270104T213000
+UID:tv-291334-2027-01-05@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270105T013000Z
+DTEND:20270105T023000Z
 SUMMARY:[剧] 雷吉·丁金斯的兴衰 S02E08 第 8 集
-DESCRIPTION:NBC｜讲述一位被联盟禁赛的NFL超级巨星雇佣了一
- 位电影制作人拍摄一部关于他生活的纪录片。
+DESCRIPTION:平台：NBC / 北京时间：2027-01-05 09:30 / 讲述一位
+ 被联盟禁赛的NFL超级巨星雇佣了一位电影制作人拍摄一
+ 部关于他生活的纪录片。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-291334-the-fall-and-rise-of-reggie-
+ dinkins/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-291334-2027-01-11@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270111T203000
-DTEND:20270111T210000
+UID:tv-291334-2027-01-12@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270112T013000Z
+DTEND:20270112T020000Z
 SUMMARY:[剧] 雷吉·丁金斯的兴衰 S02E09
-DESCRIPTION:NBC｜讲述一位被联盟禁赛的NFL超级巨星雇佣了一
- 位电影制作人拍摄一部关于他生活的纪录片。
+DESCRIPTION:平台：NBC / 北京时间：2027-01-12 09:30 / 讲述一位
+ 被联盟禁赛的NFL超级巨星雇佣了一位电影制作人拍摄一
+ 部关于他生活的纪录片。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-291334-the-fall-and-rise-of-reggie-
+ dinkins/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-291334-2027-01-18@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270118T203000
-DTEND:20270118T210000
+UID:tv-291334-2027-01-19@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270119T013000Z
+DTEND:20270119T020000Z
 SUMMARY:[剧] 雷吉·丁金斯的兴衰 S02E10
-DESCRIPTION:NBC｜讲述一位被联盟禁赛的NFL超级巨星雇佣了一
- 位电影制作人拍摄一部关于他生活的纪录片。
+DESCRIPTION:平台：NBC / 北京时间：2027-01-19 09:30 / 讲述一位
+ 被联盟禁赛的NFL超级巨星雇佣了一位电影制作人拍摄一
+ 部关于他生活的纪录片。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-291334-the-fall-and-rise-of-reggie-
+ dinkins/
 END:VEVENT
 END:VCALENDAR

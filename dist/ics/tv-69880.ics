@@ -4,45 +4,46 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · My Big Fat Fabulous Life
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-69880-2026-12-15@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261215T220000
-DTEND:20261215T230000
+UID:tv-69880-2026-12-16@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261216T030000Z
+DTEND:20261216T040000Z
 SUMMARY:[剧] My Big Fat Fabulous Life S14E06 第 6 集
-DESCRIPTION:TLC｜Dancing her way through the haters\, Whitney Way Thore is
-  embracing her body in a world that judges people by their size. She navig
- ates both career challenges and relationship snafus with her vivacious per
- sonality\, a sense of humor and an abundance of courage.\n\nThis series fo
- llows Whitney who was
+DESCRIPTION:平台：TLC / 北京时间：2026-12-16 11:00 / Dancing her wa
+ y through the haters\, Whitney Way Thore is embracing her body in a world 
+ that judges people by their size. She navigates both career challenges and
+  relationship snafus with her vivacious
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-69880-my-big-fat-fabulous-life/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-69880-2026-12-22@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261222T220000
-DTEND:20261222T230000
+UID:tv-69880-2026-12-23@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261223T030000Z
+DTEND:20261223T040000Z
 SUMMARY:[剧] My Big Fat Fabulous Life S14E07 Put Your Clothes in the Close
  t
-DESCRIPTION:TLC｜Dancing her way through the haters\, Whitney Way Thore is
-  embracing her body in a world that judges people by their size. She navig
- ates both career challenges and relationship snafus with her vivacious per
- sonality\, a sense of humor and an abundance of courage.\n\nThis series fo
- llows Whitney who was
+DESCRIPTION:平台：TLC / 北京时间：2026-12-23 11:00 / Dancing her wa
+ y through the haters\, Whitney Way Thore is embracing her body in a world 
+ that judges people by their size. She navigates both career challenges and
+  relationship snafus with her vivacious
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-69880-my-big-fat-fabulous-life/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-69880-2026-12-29@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261229T220000
-DTEND:20261229T230000
+UID:tv-69880-2026-12-30@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261230T030000Z
+DTEND:20261230T040000Z
 SUMMARY:[剧] My Big Fat Fabulous Life S14E08 Not a Clue What I Am Doing
-DESCRIPTION:TLC｜Dancing her way through the haters\, Whitney Way Thore is
-  embracing her body in a world that judges people by their size. She navig
- ates both career challenges and relationship snafus with her vivacious per
- sonality\, a sense of humor and an abundance of courage.\n\nThis series fo
- llows Whitney who was
+DESCRIPTION:平台：TLC / 北京时间：2026-12-30 11:00 / Dancing her wa
+ y through the haters\, Whitney Way Thore is embracing her body in a world 
+ that judges people by their size. She navigates both career challenges and
+  relationship snafus with her vivacious
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-69880-my-big-fat-fabulous-life/
 END:VEVENT
 END:VCALENDAR

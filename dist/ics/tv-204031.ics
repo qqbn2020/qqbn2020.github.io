@@ -4,45 +4,42 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Make Some Noise
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-204031-2026-12-14@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:[剧] Make Some Noise S05E06 第 6 集
-DESCRIPTION:Dropout｜A Dropout TV game show spun off from Gamechanger in w
- hich talented improvisors compete to bring silly prompts to life.
-CATEGORIES:剧集
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-204031-2026-12-28@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:[剧] Make Some Noise S05E07 第 7 集
-DESCRIPTION:Dropout｜A Dropout TV game show spun off from Gamechanger in w
- hich talented improvisors compete to bring silly prompts to life.
+DESCRIPTION:平台：Dropout / 日期：2026-12-28（北京时间） / A Dr
+ opout TV game show spun off from Gamechanger in which talented improvisors
+  compete to bring silly prompts to life.
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-204031-make-some-noise/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-204031-2027-01-11@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[剧] Make Some Noise S05E08 第 8 集
-DESCRIPTION:Dropout｜A Dropout TV game show spun off from Gamechanger in w
- hich talented improvisors compete to bring silly prompts to life.
+DESCRIPTION:平台：Dropout / 日期：2027-01-11（北京时间） / A Dr
+ opout TV game show spun off from Gamechanger in which talented improvisors
+  compete to bring silly prompts to life.
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-204031-make-some-noise/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-204031-2027-01-25@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:[剧] Make Some Noise S05E09 第 9 集
-DESCRIPTION:Dropout｜A Dropout TV game show spun off from Gamechanger in w
- hich talented improvisors compete to bring silly prompts to life.
+DESCRIPTION:平台：Dropout / 日期：2027-01-25（北京时间） / A Dr
+ opout TV game show spun off from Gamechanger in which talented improvisors
+  compete to bring silly prompts to life.
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-204031-make-some-noise/
 END:VEVENT
 END:VCALENDAR

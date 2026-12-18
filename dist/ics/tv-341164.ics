@@ -4,18 +4,20 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · OOBAH: Scams for a Better Tomorrow
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-341164-2026-12-20@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261220T230000
-DTEND:20261221T000000
+UID:tv-341164-2026-12-21@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261221T040000Z
+DTEND:20261221T050000Z
 SUMMARY:[剧] OOBAH: Scams for a Better Tomorrow S01E05 第 5 集
-DESCRIPTION:HBO｜Oobah Butler sets his sights on the world’s biggest ind
- ustries and most powerful institutions. To infiltrate the worlds of wine\,
-  wellness\, royalty\, and more\, Oobah hatches elaborate and increasingly 
- audacious schemes by gaming online reviews\, assuming made-up personas\, a
- nd launching fake compani
+DESCRIPTION:平台：HBO / 北京时间：2026-12-21 12:00 / Oobah Butler s
+ ets his sights on the world’s biggest industries and most powerful insti
+ tutions. To infiltrate the worlds of wine\, wellness\, royalty\, and more\
+ , Oobah hatches elaborate and increasingly a
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-341164-oobah-scams-for-a-better-tom
+ orrow/
 END:VEVENT
 END:VCALENDAR

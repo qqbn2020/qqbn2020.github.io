@@ -4,15 +4,18 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Without A Recipe
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-240444-2026-12-19@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:[剧] Without A Recipe S10E07 第 7 集
-DESCRIPTION:YouTube｜The Try Guys compete against each other to try and cr
- eate foods without a recipe.
+DESCRIPTION:平台：YouTube / 日期：2026-12-19（北京时间） / The 
+ Try Guys compete against each other to try and create foods without a reci
+ pe.
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-240444-without-a-recipe/
 END:VEVENT
 END:VCALENDAR

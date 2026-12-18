@@ -4,53 +4,62 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 匹兹堡医护前线
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-250307-2027-01-07@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:[剧] 匹兹堡医护前线 S03E01 第 1 集
-DESCRIPTION:Max｜聚焦匹兹堡创伤医疗中心急诊科的一群医护
- 人员，他们每天在人员短缺、资源紧张和高强度救治中
- 争分夺秒。医生、护士和实习生不仅要面对生死攸关的
- 急救，也要处理各自的压力、创伤与人生困境。
+DESCRIPTION:平台：Max / 日期：2027-01-07（北京时间） / 聚焦
+ 匹兹堡创伤医疗中心急诊科的一群医护人员，他们每天
+ 在人员短缺、资源紧张和高强度救治中争分夺秒。医生
+ 、护士和实习生不仅要面对生死攸关的急救，也要处理
+ 各自的压力、创伤与人生困境。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-250307-the-pitt/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-250307-2027-01-14@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:[剧] 匹兹堡医护前线 S03E02 第 2 集
-DESCRIPTION:Max｜聚焦匹兹堡创伤医疗中心急诊科的一群医护
- 人员，他们每天在人员短缺、资源紧张和高强度救治中
- 争分夺秒。医生、护士和实习生不仅要面对生死攸关的
- 急救，也要处理各自的压力、创伤与人生困境。
+DESCRIPTION:平台：Max / 日期：2027-01-14（北京时间） / 聚焦
+ 匹兹堡创伤医疗中心急诊科的一群医护人员，他们每天
+ 在人员短缺、资源紧张和高强度救治中争分夺秒。医生
+ 、护士和实习生不仅要面对生死攸关的急救，也要处理
+ 各自的压力、创伤与人生困境。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-250307-the-pitt/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-250307-2027-01-21@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:[剧] 匹兹堡医护前线 S03E03 第 3 集
-DESCRIPTION:Max｜聚焦匹兹堡创伤医疗中心急诊科的一群医护
- 人员，他们每天在人员短缺、资源紧张和高强度救治中
- 争分夺秒。医生、护士和实习生不仅要面对生死攸关的
- 急救，也要处理各自的压力、创伤与人生困境。
+DESCRIPTION:平台：Max / 日期：2027-01-21（北京时间） / 聚焦
+ 匹兹堡创伤医疗中心急诊科的一群医护人员，他们每天
+ 在人员短缺、资源紧张和高强度救治中争分夺秒。医生
+ 、护士和实习生不仅要面对生死攸关的急救，也要处理
+ 各自的压力、创伤与人生困境。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-250307-the-pitt/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-250307-2027-01-28@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:[剧] 匹兹堡医护前线 S03E04 第 4 集
-DESCRIPTION:Max｜聚焦匹兹堡创伤医疗中心急诊科的一群医护
- 人员，他们每天在人员短缺、资源紧张和高强度救治中
- 争分夺秒。医生、护士和实习生不仅要面对生死攸关的
- 急救，也要处理各自的压力、创伤与人生困境。
+DESCRIPTION:平台：Max / 日期：2027-01-28（北京时间） / 聚焦
+ 匹兹堡创伤医疗中心急诊科的一群医护人员，他们每天
+ 在人员短缺、资源紧张和高强度救治中争分夺秒。医生
+ 、护士和实习生不仅要面对生死攸关的急救，也要处理
+ 各自的压力、创伤与人生困境。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-250307-the-pitt/
 END:VEVENT
 END:VCALENDAR

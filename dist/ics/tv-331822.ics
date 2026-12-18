@@ -4,16 +4,19 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 加州阳光少女
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-331822-2026-12-15@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[剧] 加州阳光少女 S01E01–E10 本日上线 10 集
-DESCRIPTION:Netflix｜突然从纽约搬到加州，积极进取的奥利
- 维亚来到了山谷高中，在那里，网红莱利和爱马的泰勒
- 搅乱了她的大一生活。
+DESCRIPTION:平台：Netflix / 日期：2026-12-15（北京时间） / 突
+ 然从纽约搬到加州，积极进取的奥利维亚来到了山谷高
+ 中，在那里，网红莱利和爱马的泰勒搅乱了她的大一生
+ 活。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-331822-sunshine-girls/
 END:VEVENT
 END:VCALENDAR

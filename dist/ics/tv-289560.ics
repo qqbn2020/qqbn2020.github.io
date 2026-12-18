@@ -4,29 +4,34 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 中央情报局
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-289560-2026-12-14@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20261214T210100
-DTEND:20261214T214400
+UID:tv-289560-2026-12-15@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20261215T020100Z
+DTEND:20261215T024400Z
 SUMMARY:[剧] 中央情报局 S02E10 第 10 集
-DESCRIPTION:CBS｜秘密的中情局/联邦调查局联合小组中，特
- 立独行的中情局特工科林·格拉斯与循规蹈矩的联邦调查
- 局特工比尔·古德曼搭档，在纽约执行秘密行动，调查国
- 际阴谋、恐怖组织和地缘政治秘密。
+DESCRIPTION:平台：CBS / 北京时间：2026-12-15 10:01 / 秘密的中
+ 情局/联邦调查局联合小组中，特立独行的中情局特工科
+ 林·格拉斯与循规蹈矩的联邦调查局特工比尔·古德曼搭
+ 档，在纽约执行秘密行动，调查国际阴谋、恐怖组织和
+ 地缘政治秘密。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-289560-cia/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-289560-2027-01-25@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART:20270125T220000
-DTEND:20270125T224300
+UID:tv-289560-2027-01-26@qqbn2020.github.io
+DTSTAMP:20261218T021207Z
+DTSTART:20270126T030000Z
+DTEND:20270126T034300Z
 SUMMARY:[剧] 中央情报局 S02E11 第 11 集
-DESCRIPTION:CBS｜秘密的中情局/联邦调查局联合小组中，特
- 立独行的中情局特工科林·格拉斯与循规蹈矩的联邦调查
- 局特工比尔·古德曼搭档，在纽约执行秘密行动，调查国
- 际阴谋、恐怖组织和地缘政治秘密。
+DESCRIPTION:平台：CBS / 北京时间：2027-01-26 11:00 / 秘密的中
+ 情局/联邦调查局联合小组中，特立独行的中情局特工科
+ 林·格拉斯与循规蹈矩的联邦调查局特工比尔·古德曼搭
+ 档，在纽约执行秘密行动，调查国际阴谋、恐怖组织和
+ 地缘政治秘密。
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-289560-cia/
 END:VEVENT
 END:VCALENDAR

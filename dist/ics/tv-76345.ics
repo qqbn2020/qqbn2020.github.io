@@ -4,25 +4,28 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · On Cinema
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-76345-2026-12-16@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:[剧] On Cinema S17E09 第 9 集
-DESCRIPTION:Adult Swim｜Tim Heidecker reviews the latest movies in theater
- s with a special guest.
+DESCRIPTION:平台：Adult Swim / 日期：2026-12-16（北京时间） / T
+ im Heidecker reviews the latest movies in theaters with a special guest.
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-76345-on-cinema/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-76345-2026-12-23@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[剧] On Cinema S17E10 第 10 集
-DESCRIPTION:Adult Swim｜Tim Heidecker reviews the latest movies in theater
- s with a special guest.
+DESCRIPTION:平台：Adult Swim / 日期：2026-12-23（北京时间） / T
+ im Heidecker reviews the latest movies in theaters with a special guest.
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-76345-on-cinema/
 END:VEVENT
 END:VCALENDAR

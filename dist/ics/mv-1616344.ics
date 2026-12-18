@@ -4,18 +4,21 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · 美国玩偶屋
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-1616344@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:[电影] 美国玩偶屋
-DESCRIPTION:院线｜莎拉继承了童年时的家，希望摆脱城市生
- 活中的成瘾问题与债务，重新开始。然而，一名精神失
- 常的邻居因莎拉酷似自己已故的母亲而对她产生病态执
- 念。随着执念逐渐演变为暴力，莎拉的朋友接连失踪，
- 她也被卷入一场血腥的圣诞噩梦。
+DESCRIPTION:平台：院线 / 日期：2027-01-15（北京时间） / 莎
+ 拉继承了童年时的家，希望摆脱城市生活中的成瘾问题
+ 与债务，重新开始。然而，一名精神失常的邻居因莎拉
+ 酷似自己已故的母亲而对她产生病态执念。随着执念逐
+ 渐演变为暴力，莎拉的朋友接连失踪，她也被卷入一场
+ 血腥的圣诞噩梦。
 CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1616344-american-dollhouse/
 END:VEVENT
 END:VCALENDAR

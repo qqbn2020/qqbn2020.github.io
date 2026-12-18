@@ -4,17 +4,19 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · She's Fine
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-320582-2027-01-26@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T021207Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:[剧] She's Fine S01E01–E02 本日上线 2 集
-DESCRIPTION:Apple TV｜Fresh off a messy divorce\, Heidi sets out to secure
-  a lively second act for herself and her kids. But when she stumbles into 
- coordinating her father's retirement community sex dates\, Heidi is forced
-  into an unlikely alliance with his girlfriend’s perpetually single son.
+DESCRIPTION:平台：Apple TV / 日期：2027-01-26（北京时间） / Fre
+ sh off a messy divorce\, Heidi sets out to secure a lively second act for 
+ herself and her kids. But when she stumbles into coordinating her father's
+  retirement community sex dates\, Heidi is forced i
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-320582-shes-fine/
 END:VEVENT
 END:VCALENDAR
