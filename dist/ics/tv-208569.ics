@@ -7,10 +7,25 @@ X-WR-CALNAME:追剧日历 · 神探特伦特
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-208569-2027-01-05@qqbn2020.github.io
-DTSTAMP:20261217T205442Z
+DTSTAMP:20261218T011856Z
 DTSTART:20270105T200000
 DTEND:20270105T210000
 SUMMARY:[剧] 神探特伦特 S05E01 第 1 集
+DESCRIPTION:ABC｜本剧改编自卡琳·斯劳特所著的《纽约时报
+ 》畅销小说“威尔·特伦特系列”。佐治亚调查局（GBI）
+ 的特别探员威尔·特伦特自出生起就被遗弃，随后被送往
+ 亚特兰大的寄养家庭，由于寄养系统已不堪重负，他历
+ 经磨难，最终长大成人。如今，威尔·特伦特决心凭借独
+ 特的破案手法来确保其他人不会像他一样惨遭抛弃。威
+ 尔是局里破案率最高的探员。
+CATEGORIES:剧集
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-208569-2027-01-12@qqbn2020.github.io
+DTSTAMP:20261218T011856Z
+DTSTART:20270112T200000
+DTEND:20270112T210000
+SUMMARY:[剧] 神探特伦特 S05E02 You're the Best One Around
 DESCRIPTION:ABC｜本剧改编自卡琳·斯劳特所著的《纽约时报
  》畅销小说“威尔·特伦特系列”。佐治亚调查局（GBI）
  的特别探员威尔·特伦特自出生起就被遗弃，随后被送往
