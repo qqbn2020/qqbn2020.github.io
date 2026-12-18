@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-208569-2027-01-06@qqbn2020.github.io
-DTSTAMP:20261218T045756Z
+DTSTAMP:20261218T090801Z
 DTSTART:20270106T010000Z
 DTEND:20270106T020000Z
 SUMMARY:[剧] 神探特伦特 S05E01 第 1 集
@@ -25,11 +25,45 @@ URL:https://qqbn2020.github.io/title/tv-208569-will-trent/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-208569-2027-01-13@qqbn2020.github.io
-DTSTAMP:20261218T045756Z
+DTSTAMP:20261218T090801Z
 DTSTART:20270113T010000Z
 DTEND:20270113T020000Z
-SUMMARY:[剧] 神探特伦特 S05E02 You're the Best One Around
+SUMMARY:[剧] 神探特伦特 S05E02 You're the Best Around
 DESCRIPTION:平台：ABC / 北京时间：2027-01-13 09:00 / 本剧改编
+ 自卡琳·斯劳特所著的《纽约时报》畅销小说“威尔·特
+ 伦特系列”。佐治亚调查局（GBI）的特别探员威尔·特伦
+ 特自出生起就被遗弃，随后被送往亚特兰大的寄养家庭
+ ，由于寄养系统已不堪重负，他历经磨难，最终长大成
+ 人。如今，威尔·特伦特决心凭借独特的破案手法来确保
+ 其他人不会像他一样惨遭抛弃。威尔是局里破案率最高
+ 的探员。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-208569-will-trent/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-208569-2027-01-20@qqbn2020.github.io
+DTSTAMP:20261218T090801Z
+DTSTART:20270120T010000Z
+DTEND:20270120T020000Z
+SUMMARY:[剧] 神探特伦特 S05E03 Today's Your Lucky Day
+DESCRIPTION:平台：ABC / 北京时间：2027-01-20 09:00 / 本剧改编
+ 自卡琳·斯劳特所著的《纽约时报》畅销小说“威尔·特
+ 伦特系列”。佐治亚调查局（GBI）的特别探员威尔·特伦
+ 特自出生起就被遗弃，随后被送往亚特兰大的寄养家庭
+ ，由于寄养系统已不堪重负，他历经磨难，最终长大成
+ 人。如今，威尔·特伦特决心凭借独特的破案手法来确保
+ 其他人不会像他一样惨遭抛弃。威尔是局里破案率最高
+ 的探员。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-208569-will-trent/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-208569-2027-01-27@qqbn2020.github.io
+DTSTAMP:20261218T090801Z
+DTSTART:20270127T010000Z
+DTEND:20270127T020000Z
+SUMMARY:[剧] 神探特伦特 S05E04 Wheels on the Bus
+DESCRIPTION:平台：ABC / 北京时间：2027-01-27 09:00 / 本剧改编
  自卡琳·斯劳特所著的《纽约时报》畅销小说“威尔·特
  伦特系列”。佐治亚调查局（GBI）的特别探员威尔·特伦
  特自出生起就被遗弃，随后被送往亚特兰大的寄养家庭
