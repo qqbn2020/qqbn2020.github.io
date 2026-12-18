@@ -4,18 +4,19 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Dad's House
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-321109-2027-01-08@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T165749Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:[剧] Dad's House S01E01–E08 本日上线 8 集
-DESCRIPTION:Netflix｜In a small-town suburban Australia\, Sean\, a 13-year
- -old child of divorce\, spends every second weekend with his laidback\, bu
- t well-meaning dad\, Ian. Cramming quality dad-time into a single weekend 
- is already a tall order — but Ian has a remarkable gift for making it so
-  much harder than it nee
+DESCRIPTION:平台：Netflix / 日期：2027-01-08（北京时间） / In a
+  small-town suburban Australia\, Sean\, a 13-year-old child of divorce\, s
+ pends every second weekend with his laidback\, but well-meaning dad\, Ian.
+  Cramming quality dad-time into a single weekend is a
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-321109-dads-house/
 END:VEVENT
 END:VCALENDAR

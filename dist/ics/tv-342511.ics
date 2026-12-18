@@ -3,17 +3,25 @@ VERSION:2.0
 PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:追剧日历 · Raising the Cannons
+X-WR-CALNAME:追剧日历 · 尼克·卡农当爸趣
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-342511-2026-12-18@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261218T165749Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:[剧] Raising the Cannons S01E01 第 1 集
-DESCRIPTION:Netflix｜Nick Cannon has spent decades entertaining the world.
-  Now he’s letting cameras into the one role that matters most to him: fa
- therhood.
+SUMMARY:[剧] 尼克·卡农当爸趣 S01E01–E08 本日上线 8 集
+DESCRIPTION:平台：Netflix / 日期：2026-12-18（北京时间） / 尼
+ 克·卡农数十年以来一直为全球观众带去欢乐。如今，镜
+ 头将聚焦于他心中最重要的身份：父亲。\n\n这部纪录剧
+ 集，将带观众近距离窥见他极具颠覆性的非常规生活：
+ 他要抚养 12 名孩子，和六位不同的母亲共同育儿。你将
+ 见到一个前所未见的尼克・卡农：内心柔软、处境复杂
+ ，并且真心实意地陪伴在所爱之人身边 —— 当然，也少
+ 不了他标志性的幽默风格。\n\n从百万级商务会议，到半
+ 夜起来给孩子换尿布，这位全球知名艺人在独一无二
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-342511-raising-the-cannons/
 END:VEVENT
 END:VCALENDAR

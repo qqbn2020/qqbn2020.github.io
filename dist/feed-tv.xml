@@ -4,15 +4,8 @@
 <link>https://qqbn2020.github.io/</link>
 <description>美剧与剧集的北京时间播出排期。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 18 Dec 2026 13:17:27 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 16:57:49 GMT</lastBuildDate>
 <atom:link href="https://qqbn2020.github.io/feed-tv.xml" rel="self" type="application/rss+xml"/>
-<item>
-  <title>2026年12月18日 周五 剧集更新（12 条）</title>
-  <link>https://qqbn2020.github.io/day/2026-12-18/</link>
-  <guid isPermaLink="true">https://qqbn2020.github.io/day/2026-12-18/</guid>
-  <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
-  <description>Next Level Baker S02E05–E06、Southern Charm S12E06、TNA iMPACT! S23E51、弗里斯科之王 S01E01–E02、塔尔萨之王 S04E10、On Patrol: First Shift S05E41</description>
-</item>
 <item>
   <title>2026年12月19日 周六 剧集更新（15 条）</title>
   <link>https://qqbn2020.github.io/day/2026-12-19/</link>
@@ -42,7 +35,7 @@
   <description>假日烘焙冠军赛 S13E08、到美国结婚去:猎爱 S02E12、甲板之下 S13E11、圣丹尼斯医院 S03E07、雷吉·丁金斯的兴衰 S02E07、90 Day: Florida S01E02</description>
 </item>
 <item>
-  <title>2026年12月23日 周三 剧集更新（16 条）</title>
+  <title>2026年12月23日 周三 剧集更新（15 条）</title>
   <link>https://qqbn2020.github.io/day/2026-12-23/</link>
   <guid isPermaLink="true">https://qqbn2020.github.io/day/2026-12-23/</guid>
   <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
@@ -110,5 +103,12 @@
   <guid isPermaLink="true">https://qqbn2020.github.io/day/2027-01-01/</guid>
   <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
   <description>TNA iMPACT! S23E53、弗里斯科之王 S01E04、抢答 S43E80、TNA Xplosion S24E01、The Twin S01E01–E06、Mark Rober&#39;s SCHOOLED! S01E01–E04</description>
+</item>
+<item>
+  <title>2027年1月2日 周六 剧集更新（9 条）</title>
+  <link>https://qqbn2020.github.io/day/2027-01-02/</link>
+  <guid isPermaLink="true">https://qqbn2020.github.io/day/2027-01-02/</guid>
+  <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+  <description>全精英摔跤劲爆赛：爆裂 S09E01、脱衣舞俱乐部 S03E06、WWE SmackDown S29E01、阿拉斯加大淘金 S17E13、丹·艾克罗伊德讲述奇闻异事 S04E12、伟大的表演艺术 S54E07</description>
 </item>
 </channel></rss>

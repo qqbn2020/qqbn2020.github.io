@@ -4,15 +4,8 @@
 <link>https://qqbn2020.github.io/</link>
 <description>院线电影的北京时间上映排期。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 18 Dec 2026 13:17:27 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 16:57:49 GMT</lastBuildDate>
 <atom:link href="https://qqbn2020.github.io/feed-movie.xml" rel="self" type="application/rss+xml"/>
-<item>
-  <title>2026年12月18日 周五 电影上映（7 条）</title>
-  <link>https://qqbn2020.github.io/day/2026-12-18/</link>
-  <guid isPermaLink="true">https://qqbn2020.github.io/day/2026-12-18/</guid>
-  <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
-  <description>沙丘3、行走之人、复仇者联盟5、克拉丽莎、Prodigal Son、Without a Trace</description>
-</item>
 <item>
   <title>2026年12月19日 周六 电影上映（1 条）</title>
   <link>https://qqbn2020.github.io/day/2026-12-19/</link>
@@ -75,5 +68,12 @@
   <guid isPermaLink="true">https://qqbn2020.github.io/day/2027-01-01/</guid>
   <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
   <description>Pendulum、Rocky Wake、Bleeders、Jean、Clementine Rodeo、UK Holiday</description>
+</item>
+<item>
+  <title>2027年1月2日 周六 电影上映（1 条）</title>
+  <link>https://qqbn2020.github.io/day/2027-01-02/</link>
+  <guid isPermaLink="true">https://qqbn2020.github.io/day/2027-01-02/</guid>
+  <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+  <description>Cut to Red</description>
 </item>
 </channel></rss>
