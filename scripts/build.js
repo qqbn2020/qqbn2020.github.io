@@ -781,9 +781,8 @@ ${ahead.map((d) => chanRow({
     title: `${fmtShort(d)} <span class="dweek">${weekdayOf(d)}</span>`,
     rel: relDay(d),
     meta: `${(byDate.get(d) || []).length} 条`,
-    moreHref: `day/${d}/`,
+    // the whole day is on the page: no cap, no "全部" detour
     items: byDate.get(d) || [],
-    limit: 14,
   })).join('')}
 ${!ahead.length ? '<p class="muted">今天之后暂时没有排期，可以先看完整月历。</p>' : ''}
 
