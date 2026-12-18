@@ -1,5 +1,5 @@
 /* tv-date service worker — versioned cache, offline fallback, asset SWR */
-var CACHE = 'tvdate-78ed500d';
+var CACHE = 'tvdate-8cdc0dd0';
 var CORE = [
   './',
   './index.html',
