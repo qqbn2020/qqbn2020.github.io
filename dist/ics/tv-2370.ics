@@ -7,58 +7,44 @@ X-WR-CALNAME:追剧日历 · 地狱厨房
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-2370-2026-12-17@qqbn2020.github.io
-DTSTAMP:20261218T024609Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+UID:tv-2370-2027-01-15@qqbn2020.github.io
+DTSTAMP:20261218T045756Z
+DTSTART:20270115T010000Z
+DTEND:20270115T020000Z
 SUMMARY:[剧] 地狱厨房 S25E12 第 12 集
-DESCRIPTION:平台：FOX / 日期：2026-12-17（北京时间） / 《地
- 狱厨房》（Hell's Kitchen）是美国一个烹饪实境秀的电视节
- 目（以英国独立电视台的同名节目为蓝本），主持人为
- 戈登·拉姆齐于美国的福斯广播公司播出，在台湾由Star W
- orld和FOX娱乐台代理播出。
+DESCRIPTION:平台：FOX / 北京时间：2027-01-15 09:00 / 《地狱厨
+ 房》（Hell's Kitchen）是美国一个烹饪实境秀的电视节目（
+ 以英国独立电视台的同名节目为蓝本），主持人为戈登·
+ 拉姆齐于美国的福斯广播公司播出，在台湾由Star World和F
+ OX娱乐台代理播出。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-2370-hells-kitchen/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-2370-2027-01-14@qqbn2020.github.io
-DTSTAMP:20261218T024609Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
+UID:tv-2370-2027-01-22@qqbn2020.github.io
+DTSTAMP:20261218T045756Z
+DTSTART:20270122T010000Z
+DTEND:20270122T020000Z
 SUMMARY:[剧] 地狱厨房 S25E13 第 13 集
-DESCRIPTION:平台：FOX / 日期：2027-01-14（北京时间） / 《地
- 狱厨房》（Hell's Kitchen）是美国一个烹饪实境秀的电视节
- 目（以英国独立电视台的同名节目为蓝本），主持人为
- 戈登·拉姆齐于美国的福斯广播公司播出，在台湾由Star W
- orld和FOX娱乐台代理播出。
+DESCRIPTION:平台：FOX / 北京时间：2027-01-22 09:00 / 《地狱厨
+ 房》（Hell's Kitchen）是美国一个烹饪实境秀的电视节目（
+ 以英国独立电视台的同名节目为蓝本），主持人为戈登·
+ 拉姆齐于美国的福斯广播公司播出，在台湾由Star World和F
+ OX娱乐台代理播出。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-2370-hells-kitchen/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-2370-2027-01-21@qqbn2020.github.io
-DTSTAMP:20261218T024609Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
+UID:tv-2370-2027-01-29@qqbn2020.github.io
+DTSTAMP:20261218T045756Z
+DTSTART:20270129T010000Z
+DTEND:20270129T020000Z
 SUMMARY:[剧] 地狱厨房 S25E14 第 14 集
-DESCRIPTION:平台：FOX / 日期：2027-01-21（北京时间） / 《地
- 狱厨房》（Hell's Kitchen）是美国一个烹饪实境秀的电视节
- 目（以英国独立电视台的同名节目为蓝本），主持人为
- 戈登·拉姆齐于美国的福斯广播公司播出，在台湾由Star W
- orld和FOX娱乐台代理播出。
-CATEGORIES:剧集
-URL:https://qqbn2020.github.io/title/tv-2370-hells-kitchen/
-END:VEVENT
-BEGIN:VEVENT
-UID:tv-2370-2027-01-28@qqbn2020.github.io
-DTSTAMP:20261218T024609Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
-SUMMARY:[剧] 地狱厨房 S25E15 第 15 集
-DESCRIPTION:平台：FOX / 日期：2027-01-28（北京时间） / 《地
- 狱厨房》（Hell's Kitchen）是美国一个烹饪实境秀的电视节
- 目（以英国独立电视台的同名节目为蓝本），主持人为
- 戈登·拉姆齐于美国的福斯广播公司播出，在台湾由Star W
- orld和FOX娱乐台代理播出。
+DESCRIPTION:平台：FOX / 北京时间：2027-01-29 09:00 / 《地狱厨
+ 房》（Hell's Kitchen）是美国一个烹饪实境秀的电视节目（
+ 以英国独立电视台的同名节目为蓝本），主持人为戈登·
+ 拉姆齐于美国的福斯广播公司播出，在台湾由Star World和F
+ OX娱乐台代理播出。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-2370-hells-kitchen/
 END:VEVENT

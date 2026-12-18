@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Half as Interesting
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-320458-2026-12-17@qqbn2020.github.io
+DTSTAMP:20261218T045756Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:[剧] Half as Interesting S10E45 第 45 集
+DESCRIPTION:平台：Nebula / 日期：2026-12-17（北京时间） / Half 
+ as Interesting is an entertaining\, fact-based\, educational series coveri
+ ng diverse topics of general interest presented in a somewhat humorous\, q
+ uirky style. Topics range from curious to weird an
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-320458-half-as-interesting/
+END:VEVENT
+END:VCALENDAR

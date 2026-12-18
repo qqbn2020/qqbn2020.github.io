@@ -3,24 +3,18 @@ VERSION:2.0
 PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:追剧日历 · 反常的世界
+X-WR-CALNAME:追剧日历 · 陌生的土地
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-289729-2026-12-17@qqbn2020.github.io
-DTSTAMP:20261218T024609Z
+DTSTAMP:20261218T045756Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:[剧] 反常的世界 S01E01–E08 本日上线 8 集
-DESCRIPTION:平台：Netflix / 日期：2026-12-17（北京时间） / 改
- 编自Jhumpa Lahiri的同名短故事集。\n\n　　《反常的世界》
- 是一部充满文化活力的史诗戏剧，讲述了一个紧密团结
- 的印度裔美国人社区在爱情、欲望和归属感中前行的故
- 事。本剧充满了细微差别、激情和令人难忘的角色，它
- 邀请观众走进马萨诸塞州剑桥内精英又孤立的印度裔美
- 国人社区。当一位忠诚的妻子与她失散多年的爱人之间
- 一段命运多舛的恋情被曝光时，丑闻由此而生，而在这
- 个紧密相连的移民社区中，新的战线也随之划定
+SUMMARY:[剧] 陌生的土地 S01E01–E08 本日上线 8 集
+DESCRIPTION:平台：Netflix / 日期：2026-12-17（北京时间） / 一
+ 场健康危机迫使这位尽职尽责的母亲及其家人回到美国
+ ，面对颠覆其印度裔\n\n美国社区的隐藏欲望。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-289729-unaccustomed-earth/
 END:VEVENT
