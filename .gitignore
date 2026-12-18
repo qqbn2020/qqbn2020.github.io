@@ -10,10 +10,12 @@ node_modules/
 # data/ subdir is still ignored by the data/ rule below.
 dist-demo/
 data/
-# dist/data holds runtime data; keep only the tracked sitemap lastmod map
+# dist/data holds runtime data; keep only the tracked lastmod map and the
+# build-health baseline (the publish guard compares against the previous build)
 !dist/data/
 dist/data/*
 !dist/data/lastmod.json
+!dist/data/health.json
 .cache/
 *.log
 
@@ -23,3 +25,6 @@ Thumbs.db
 
 # local workspace / agent notes — not part of the project
 .workbuddy/
+
+# generated design previews (node scripts/preview-samples.mjs output)
+preview/

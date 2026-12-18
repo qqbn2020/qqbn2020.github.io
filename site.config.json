@@ -1,9 +1,10 @@
 {
   "name": "追剧日历",
   "tagline": "剧集与电影播出日历",
-  "description": "剧集更新与院线新片的播出日历，每日自动更新。含今日可看、接下来一周排期、单片时间表与日历订阅。",
+  "description": "剧集更新与院线新片的播出日历，所有时间均为北京时间，每日自动更新。含今日可看、接下来一周排期、单片时间表与日历订阅。",
   "lang": "zh-CN",
-  "timezone": "America/New_York",
+  "timezone": "Asia/Shanghai",
+  "sourceTimezone": "America/New_York",
   "window": {
     "back": 3,
     "forward": 42
@@ -15,6 +16,9 @@
     "Game Show"
   ],
   "maxDaysPerWindow": 18,
+  "minEntries": 80,
+  "minTitles": 60,
+  "maxSitemapUrls": 600,
   "indexNow": {
     "key": "ff12f1e7558bd74c97aed556e6d30440"
   },
@@ -24,10 +28,10 @@
   },
   "promo": {
     "enabled": true,
-    "label": "微信公众号",
-    "slogan": "好戏即将登场，所有影视新消息，在这里抢先看。",
-    "qr": "assets/wechat-qr.jpg",
-    "alt": "微信公众号二维码"
+    "label": "扫码看今天更新",
+    "slogan": "剧集与院线新片，每天自动更新，时间均为北京时间。",
+    "qr": "assets/wechat-qr.png",
+    "alt": "追剧日历二维码"
   },
   "attribution": {
     "tmdb": "This product uses the TMDB API but is not endorsed or certified by TMDB.",

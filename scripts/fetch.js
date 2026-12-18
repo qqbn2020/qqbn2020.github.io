@@ -8,7 +8,8 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import { api, loadEnv, img, isoDate, isoDateInTZ, addDays, weekdayIndex, stats } from './tmdb.js';
+import { api, loadEnv, img, stats } from './tmdb.js';
+import { DISPLAY_TZ, dateInTZ, addDays } from './time.js';
 import { tvmazeApi, tvmazeStats } from './tvmaze.js';
 
 loadEnv();
@@ -42,11 +43,19 @@ const GLOBAL_WINDOW_PAGES = Number(process.env.GLOBAL_WINDOW_PAGES || 10);
 // site.config.json tvmaze.enabled=false to disable.
 const TVMAZE_ENABLED = !process.env.TVMAZE_OFF && CONFIG.tvmaze?.enabled !== false;
 
-const TODAY = process.env.FETCH_TODAY || isoDateInTZ(CONFIG.timezone || 'America/New_York');
+// The published calendar is 北京时间. TMDB and TVMaze publish US calendar dates,
+// so every query window is widened by a day on each side; build.js converts each
+// airing to 北京时间 and clips the result to the exact CN window. Without the
+// buffer an episode airing 21:00 ET on the window's last day (10:00 BJT the day
+// after) would be silently lost.
+const TZ = CONFIG.timezone || DISPLAY_TZ;
+const TODAY = process.env.FETCH_TODAY || dateInTZ(TZ);
 const START = addDays(TODAY, -BACK);
 const END = addDays(TODAY, FORWARD);
+const Q_START = addDays(START, -1);
+const Q_END = addDays(END, 1);
 
-const inWindow = (d) => !!d && d >= START && d <= END;
+const inWindow = (d) => !!d && d >= Q_START && d <= Q_END;
 
 // rejection diagnostics: why a candidate did not make it into raw.json
 // (written to data/dropped.json, deployed to dist/data/dropped.json for inspection)
@@ -94,25 +103,25 @@ async function tvCandidates() {
     catch (e) { log('popular p' + page, e.message); }
   }
 
-  // 3) discover by air-date window, scoped to major US networks
+  // 3) discover by air-date window, scoped to major US networks.
+  // One page per network is enough: it is a coverage supplement for long-tail
+  // cable shows, and the global window discover below already returns every US
+  // show airing in the window. Three pages each cost ~90 requests per run for
+  // candidates the global query rediscovers (and the candidate cap drops anyway).
   for (const network of US_NETWORKS) {
-    for (let page = 1; page <= 3; page++) {
-      try {
-        const r = await api('/discover/tv', {
-          with_networks: network,
-          with_origin_country: 'US',
-          with_original_language: 'en',
-          'air_date.gte': START,
-          'air_date.lte': END,
-          sort_by: 'popularity.desc',
-          page,
-        });
-        add(r.results, true, 'discover:' + network);
-        if (page >= (r.total_pages || 1)) break;
-      } catch (e) {
-        log('discover/tv net' + network, e.message);
-        break;
-      }
+    try {
+      const r = await api('/discover/tv', {
+        with_networks: network,
+        with_origin_country: 'US',
+        with_original_language: 'en',
+        'air_date.gte': Q_START,
+        'air_date.lte': Q_END,
+        sort_by: 'popularity.desc',
+        page: 1,
+      });
+      add(r.results, true, 'discover:' + network);
+    } catch (e) {
+      log('discover/tv net' + network, e.message);
     }
   }
 
@@ -124,8 +133,8 @@ async function tvCandidates() {
       const r = await api('/discover/tv', {
         with_origin_country: 'US',
         with_original_language: 'en',
-        'air_date.gte': START,
-        'air_date.lte': END,
+        'air_date.gte': Q_START,
+        'air_date.lte': Q_END,
         sort_by: 'popularity.desc',
         page,
       });
@@ -159,7 +168,15 @@ async function tvCandidates() {
  */
 async function collectShows(candidates, imdbIndex = new Map()) {
   const shows = [];
-  for (const [i, c] of candidates.entries()) {
+  const CONCURRENCY = Math.max(1, Number(process.env.FETCH_CONCURRENCY || 4));
+  let cursor = 0;
+  let done = 0;
+
+  // Requests stay serialized by the global TMDB throttle (~4 req/s), but a show's
+  // detail + up to 3 season calls now overlap with other shows instead of forming
+  // one long await chain. This is the difference between a 4-minute fetch and one
+  // brushing the CI timeout.
+  async function handle(c) {
     try {
       const detail = await api(`/tv/${c.id}`, { append_to_response: 'external_ids' });
       const imdb = detail.external_ids?.imdb_id || '';
@@ -179,11 +196,11 @@ async function collectShows(candidates, imdbIndex = new Map()) {
       }
       const countries = detail.origin_country || [];
       // US-produced, English-language scripted / reality only
-      if (!countries.includes('US')) { fail('origin-country', countries.join(',')); continue; }
-      if (detail.original_language !== 'en') { fail('language', detail.original_language); continue; }
+      if (!countries.includes('US')) { fail('origin-country', countries.join(',')); return; }
+      if (detail.original_language !== 'en') { fail('language', detail.original_language); return; }
       if (GENRE_BLOCK.size && (detail.genres || []).some((g) => (GENRE_BLOCK_IDS.size ? GENRE_BLOCK_IDS.has(g.id) : GENRE_BLOCK.has(g.name.toLowerCase())))) {
         fail('genre-block', (detail.genres || []).map((g) => g.name).join(','));
-        continue;
+        return;
       }
 
       // pre-filter with TMDB's episode pointers so we skip season requests for idle shows.
@@ -193,7 +210,7 @@ async function collectShows(candidates, imdbIndex = new Map()) {
       if (!c.windowHit) {
         const hints = [detail.next_episode_to_air?.air_date, detail.last_episode_to_air?.air_date, detail.last_air_date]
           .filter(Boolean);
-        if (!hints.some(inWindow)) { fail('prefilter', hints.join(',')); continue; }
+        if (!hints.some(inWindow)) { fail('prefilter', hints.join(',')); return; }
       }
 
       // keep the seasons most likely to hold in-window episodes: the two newest aired
@@ -203,7 +220,7 @@ async function collectShows(candidates, imdbIndex = new Map()) {
         [detail.next_episode_to_air?.season_number, detail.last_episode_to_air?.season_number].filter((v) => v != null)
       );
       const seasons = (detail.seasons || [])
-        .filter((s) => s.season_number > 0 && ((s.air_date && s.air_date <= END) || hintSeasons.has(s.season_number)))
+        .filter((s) => s.season_number > 0 && ((s.air_date && s.air_date <= Q_END) || hintSeasons.has(s.season_number)))
         .sort((a, b) => b.season_number - a.season_number)
         .slice(0, 3);
 
@@ -242,11 +259,11 @@ async function collectShows(candidates, imdbIndex = new Map()) {
           });
         }
       }
-      if (!episodes.length) { fail('no-episodes', `seasons checked: ${seasons.map((s) => s.season_number).join(',')}`); continue; }
+      if (!episodes.length) { fail('no-episodes', `seasons checked: ${seasons.map((s) => s.season_number).join(',')}`); return; }
       // daily strips (game shows, daytime soaps) would flood the calendar, but a
       // full-season binge drop is legit — compare distinct days, not episode count
       const occupiedDays = new Set(episodes.map((e) => e.air_date)).size;
-      if (occupiedDays > STRIP_MAX_DAYS) { fail('strip-days', `${occupiedDays} distinct days`); continue; }
+      if (occupiedDays > STRIP_MAX_DAYS) { fail('strip-days', `${occupiedDays} distinct days`); return; }
 
       const show = {
         id: detail.id,
@@ -273,9 +290,22 @@ async function collectShows(candidates, imdbIndex = new Map()) {
       shows.push(show);
     } catch (e) {
       drop('error', c.id, c.name || String(c.id), e.message);
+    } finally {
+      // finally, not after the try: early `return`s (dropped shows) must count too
+      done++;
+      if (done % 20 === 0) log(`shows ${done}/${candidates.length} → kept ${shows.length}`);
     }
-    if ((i + 1) % 20 === 0) log(`shows ${i + 1}/${candidates.length} → kept ${shows.length}`);
   }
+
+  async function worker() {
+    while (cursor < candidates.length) {
+      const c = candidates[cursor++];
+      await handle(c);
+    }
+  }
+  await Promise.all(Array.from({ length: Math.min(CONCURRENCY, candidates.length || 1) }, worker));
+  // parallel workers finish out of order; keep raw.json byte-stable between runs
+  shows.sort((a, b) => a.id - b.id);
   return shows;
 }
 
@@ -290,7 +320,7 @@ async function tvmazeScheduleGroups() {
   const groups = new Map(); // tvmaze show id → aggregated schedule evidence
   let events = 0;
   let failedDays = 0;
-  for (let d = START; d <= END; d = addDays(d, 1)) {
+  for (let d = Q_START; d <= Q_END; d = addDays(d, 1)) {
     let list;
     try { list = await tvmazeApi('/schedule', { date: d, country: 'US' }); }
     catch (e) { failedDays++; log(`tvmaze schedule ${d} failed: ${e.message}`); continue; }
@@ -324,7 +354,7 @@ async function tvmazeScheduleGroups() {
       }
     }
   }
-  if (failedDays) log(`tvmaze: ${failedDays}/${Math.ceil((Date.parse(END) - Date.parse(START)) / 86400000) + 1} schedule days failed`);
+  if (failedDays) log(`tvmaze: ${failedDays}/${Math.ceil((Date.parse(Q_END) - Date.parse(Q_START)) / 86400000) + 1} schedule days failed`);
   log(`tvmaze: ${events} schedule events across ${groups.size} shows`);
   return groups;
 }
@@ -464,8 +494,8 @@ async function collectMovies() {
       const r = await api('/discover/movie', {
         region: 'US',
         with_release_type: '2|3',
-        'release_date.gte': START,
-        'release_date.lte': END,
+        'release_date.gte': Q_START,
+        'release_date.lte': Q_END,
         sort_by: 'popularity.desc',
         page,
         'vote_count.gte': 0,
@@ -510,13 +540,13 @@ function demoRaw() {
     vote: extra.vote ?? 7.6, popularity: extra.popularity ?? 100,
     genres: extra.genres || ['剧情'], networks: net ? [{ id: 1, name: net }] : [],
     homepage: '', seasons: 3,
-    // air_at is a real UTC instant (02:00Z = a 21:00 US Eastern broadcast the
-    // evening before, UTC-5 in December); air_local_time is that US wall-clock time.
-    // The site shows the original US time, so air_local_time drives the displayed HH:mm.
+    // air_at is a real UTC instant and the only thing the site trusts:
+    // 14:00Z on day d = 22:00 北京时间 on day d = 09:00 US Eastern the same day.
+    // air_local_time is kept for diagnostics only; display always converts air_at.
     episodes: episodes.map(([s, e, d, n, flag]) => ({
       season: s, episode: e, name: n, air_date: d,
-      air_at: `${d}T02:00:00Z`,
-      air_local_time: '21:00',
+      air_at: `${d}T14:00:00Z`,
+      air_local_time: '09:00',
       premiere: e === 1,
       finale: flag === 'finale',
       overview: '', still: '', runtime: 45, vote: null,

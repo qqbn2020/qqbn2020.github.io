@@ -4,7 +4,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import { loadEnv, isoDateInTZ, stampInTZ } from './tmdb.js';
+import { loadEnv } from './tmdb.js';
+import {
+  DISPLAY_TZ, dateInTZ, stampInTZ, episodeWhen, addDays, daysBetween,
+  monthOf, dayOf, weekdayOf, fmtCN, fmtShort, relDay as relDayIn, WEEK_CN,
+} from './time.js';
+import { icsCalendar } from './ics.js';
 
 loadEnv();
 
@@ -23,12 +28,19 @@ const ASSET_VER = (() => {
 })();
 
 const SITE_URL = (process.env.SITE_URL || '').replace(/\/$/, '');
-const TZ = CONFIG.timezone || 'America/New_York';
-const TODAY = RAW.window?.today || isoDateInTZ(TZ);
-// generated_at is an ISO instant in UTC. Derive its China-calendar date for
-// sitemap lastmod: the site runs every day at 00:15/04:15 Beijing time, which is
-// still the previous UTC day, so slicing the ISO string would date pages a day early.
-const GENERATED_DATE = isoDateInTZ(TZ, new Date(RAW.generated_at));
+// Every user-visible date/time on this site is 北京时间 (Asia/Shanghai).
+const TZ = CONFIG.timezone || DISPLAY_TZ;
+// where airtimes come from, only used when an episode has no absolute instant
+const SOURCE_TZ = CONFIG.sourceTimezone || 'America/New_York';
+const TODAY = RAW.window?.today || dateInTZ(TZ);
+// generated_at is a UTC instant; its 北京时间 calendar date is what belongs in
+// the sitemap, otherwise pages get a lastmod a day early for the whole CN morning.
+const GENERATED_DATE = dateInTZ(TZ, new Date(RAW.generated_at));
+// fetch queries a wider US-date window (±1 day) so boundary episodes are not lost
+// after the 北京时间 conversion; everything published is clipped to this window.
+const START = RAW.window?.start || addDays(TODAY, -(CONFIG.window?.back ?? 3));
+const END = RAW.window?.end || addDays(TODAY, CONFIG.window?.forward ?? 42);
+const inWindowDate = (d) => !!d && d >= START && d <= END;
 // Demo builds go to a throwaway directory so they never pollute the git-tracked
 // dist/ archive. Real builds write to dist/ incrementally (old pages are kept).
 const DIST = path.resolve(RAW.demo ? 'dist-demo' : 'dist');
@@ -39,9 +51,6 @@ let lastmodMap = {};
 try {
   if (fs.existsSync(LASTMOD_FILE)) lastmodMap = JSON.parse(fs.readFileSync(LASTMOD_FILE, 'utf8')) || {};
 } catch { /* start fresh */ }
-
-const WEEK_CN = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
-const MONTH_CN = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十', '十一', '十二'];
 
 /* ------------------------------------------------------------------ */
 /* utils                                                               */
@@ -64,40 +73,18 @@ function platformSlug(name) {
   return 'p' + crypto.createHash('sha1').update(String(name)).digest('hex').slice(0, 6);
 }
 
-// pages whose content differs only by the build timestamp must still count as unchanged
+// Pages differ only by the build timestamp and the asset cache-buster. Both must be
+// normalized out: otherwise changing one line of CSS marks every page as "changed",
+// which rewrites the whole archive, bumps every lastmod and floods IndexNow.
 const FOOTER_TIME_RE = /<time datetime="[^"]*">[^<]*<\/time>/g;
+const ASSET_VER_RE = /\?v=[0-9a-zA-Z]{6,12}/g;
 function pageFingerprint(html) {
-  return crypto.createHash('sha1').update(String(html).replace(FOOTER_TIME_RE, '<time></time>')).digest('hex');
+  return crypto.createHash('sha1')
+    .update(String(html).replace(FOOTER_TIME_RE, '<time></time>').replace(ASSET_VER_RE, '?v='))
+    .digest('hex');
 }
 
-const weekdayOf = (iso) => WEEK_CN[new Date(iso + 'T00:00:00Z').getUTCDay()];
-const monthOf = (iso) => iso.slice(0, 7);
-const dayOf = (iso) => iso.slice(8, 10);
-const fmtCN = (iso) => {
-  const [y, m, d] = iso.split('-');
-  return `${y}年${Number(m)}月${Number(d)}日`;
-};
-const fmtShort = (iso) => {
-  const [, m, d] = iso.split('-');
-  return `${Number(m)}月${Number(d)}日`;
-};
-
-function addDays(iso, n) {
-  const d = new Date(iso + 'T00:00:00Z');
-  d.setUTCDate(d.getUTCDate() + n);
-  return d.toISOString().slice(0, 10);
-}
-function daysBetween(a, b) {
-  return Math.round((new Date(b + 'T00:00:00Z') - new Date(a + 'T00:00:00Z')) / 86400000);
-}
-function relDay(iso) {
-  const diff = daysBetween(TODAY, iso);
-  if (diff === 0) return '今天';
-  if (diff === 1) return '明天';
-  if (diff === 2) return '后天';
-  if (diff === -1) return '昨天';
-  return '';
-}
+const relDay = (iso) => relDayIn(TODAY, iso);
 
 // "S01E01–E08" for binge drops, "S01E01" for a single episode
 function epRangeLabel(eps) {
@@ -127,15 +114,14 @@ const pagesIndex = []; // for sitemap: {url, lastmod, priority}
 /* ------------------------------------------------------------------ */
 /* normalize                                                           */
 /* ------------------------------------------------------------------ */
-// The site shows the ORIGINAL US broadcast time: date = the source air_date
-// (TMDB/TVMaze US local date), time = TVMaze airtime (US wall-clock "21:00").
-// No timezone conversion is applied. Episodes without a known airtime are
-// date-only, as before.
-function usDateTime(ep) {
-  if (!ep || !ep.air_date) return null;
-  // airtime is already US local wall-clock; accept "HH:mm" or "HH:mm:ss".
-  const m = String(ep.air_local_time || '').match(/^(\d{1,2}:\d{2})/);
-  return { date: ep.air_date, time: m ? m[1].padStart(5, '0') : '' };
+// Display zone is 北京时间. An episode carries an absolute instant (TVMaze
+// airstamp) or a source wall clock (TVMaze airtime, US local) or only a date.
+// episodeWhen() resolves all three into one 北京时间 date + HH:mm, so a 21:00 ET
+// broadcast correctly lands on the next day at 10:00 on this site.
+function cnWhen(ep) {
+  const w = episodeWhen(ep, TZ, SOURCE_TZ);
+  if (!w) return null;
+  return { date: w.date, time: w.time, at: w.instant ? w.instant.toISOString() : '' };
 }
 
 const entries = [];
@@ -148,15 +134,18 @@ for (const show of RAW.shows || []) {
   const url = `title/${key}-${slugify(show.original_name || show.name)}/`;
   const platform = show.networks?.[0]?.name || 'TV';
   const eps = (show.episodes || []).map((ep) => {
-    const us = usDateTime(ep);
+    const cn = cnWhen(ep);
     return {
       ...ep,
-      date: us ? us.date : ep.air_date,
-      time: us ? us.time : '',
+      date: cn ? cn.date : '',
+      time: cn ? cn.time : '',
+      air_at: cn ? cn.at : '',
+      source_date: ep.air_date || '',
+      source_time: ep.air_local_time || '',
       premiere: !!ep.premiere,
       finale: !!ep.finale,
     };
-  }).filter((ep) => ep.date)
+  }).filter((ep) => ep.date && inWindowDate(ep.date))
     .sort((a, b) => a.date.localeCompare(b.date) || a.season - b.season || a.episode - b.episode);
   titles.set(key, {
     key, type: 'tv', id: show.id, title, original: show.original_name, titleAlt,
@@ -197,7 +186,7 @@ for (const show of RAW.shows || []) {
   }
 }
 
-for (const movie of RAW.movies || []) {
+for (const movie of (RAW.movies || []).filter((m) => inWindowDate(m.release_date))) {
   const key = `mv-${movie.id}`;
   const title = movie.title || movie.original_title || '';
   const titleAlt = movie.original_title && movie.original_title !== title ? movie.original_title : '';
@@ -235,6 +224,14 @@ for (const e of entries) {
 }
 const dates = [...byDate.keys()].sort();
 const months = [...new Set(dates.map(monthOf))].sort();
+
+// per-month buckets, so month pages don't rescan every entry once per month
+const entriesByMonth = new Map();
+for (const e of entries) {
+  const m = monthOf(e.date);
+  if (!entriesByMonth.has(m)) entriesByMonth.set(m, []);
+  entriesByMonth.get(m).push(e);
+}
 
 // pre-indexed lookups (avoid O(titles × entries) scans during page generation)
 const entriesByKey = new Map();
@@ -321,7 +318,7 @@ function layout({
 <title>${esc(pageTitle)}</title>
 <meta name="description" content="${esc(desc)}">
 <meta name="robots" content="${robots}">
-<meta name="theme-color" content="#f7f8fb">
+<meta name="theme-color" content="#fbfbfd">
 <meta name="color-scheme" content="light">
 <meta property="og:type" content="${type}">
 <meta property="og:site_name" content="${esc(CONFIG.name)}">
@@ -363,7 +360,8 @@ ${body}
   <div class="wrap foot-grid${promoOn ? '' : ' solo'}">
     <div class="foot-col">
       <p class="foot-brand"><span class="logo"></span>${esc(CONFIG.name)}</p>
-      <p class="foot-note">数据定时更新，最近构建 <time datetime="${esc(RAW.generated_at)}">${esc(stampInTZ(TZ, new Date(RAW.generated_at)))}</time>${RAW.demo ? ' · <strong>演示数据</strong>' : ''}</p>
+      <p class="foot-note">数据定时更新，最近构建 <time datetime="${esc(RAW.generated_at)}">${esc(stampInTZ(TZ, new Date(RAW.generated_at)))}</time>（北京时间）${RAW.demo ? ' · <strong>演示数据</strong>' : ''}</p>
+      <p class="foot-note">站内所有播出日期与时间均为北京时间（UTC+8）；海外剧集的首播时间已按原始时区换算。</p>
       <p class="foot-note">${esc(CONFIG.attribution.tmdbZh)} <a href="https://www.themoviedb.org/" rel="noopener nofollow" target="_blank">TMDB</a></p>
       <nav class="foot-links" aria-label="页脚导航">
         ${FOOT_LINKS.map(([href, label]) => `<a href="${root}${href}">${label}</a>`).join('')}
@@ -387,8 +385,17 @@ ${body}
 /* ------------------------------------------------------------------ */
 /* components                                                          */
 /* ------------------------------------------------------------------ */
-function posterBlock(item, root, { eager = false } = {}) {
-  const src = item.localPoster ? `${root}${item.localPoster}` : item.poster;
+function posterBlock(item, root, { eager = false, small = false } = {}) {
+  const remote = item.poster || '';
+  // card slots are ~73px wide but the archived poster is 342px: serve a 185px
+  // variant to cards and let the browser pick with srcset
+  if (small && item.localPosterSm) {
+    const srcset = item.localPoster
+      ? `${root}${item.localPosterSm} 185w, ${root}${item.localPoster} 342w`
+      : '';
+    return `<img class="poster-img" src="${root}${item.localPosterSm}"${srcset ? ` srcset="${srcset}" sizes="(max-width: 30rem) 5.2rem, 4.6rem"` : ''} alt="${esc(item.title)} 海报" width="342" height="513" loading="${eager ? 'eager' : 'lazy'}"${eager ? ' fetchpriority="high"' : ''} decoding="async">`;
+  }
+  const src = item.localPoster ? `${root}${item.localPoster}` : remote;
   if (src) {
     return `<img class="poster-img" src="${esc(src)}" alt="${esc(item.title)} 海报" width="342" height="513"${eager ? ' loading="eager" fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
   }
@@ -408,13 +415,14 @@ function statusTags(e) {
   return out;
 }
 
-function card(e, root, { showDate = false } = {}) {
+function card(e, root, { showDate = false, cls = '' } = {}) {
   const epLine = e.type === 'movie'
     ? '院线上映'
     : `${e.time ? `<span class="time">${e.time}</span> · ` : ''}${esc(e.epTitle || e.sub)}`;
-  return `<article class="card" data-item data-type="${e.type}" data-key="${e.key}" data-genres="${esc((e.genres || []).join(','))}" data-vote="${e.vote || 0}" data-title="${esc((e.title + ' ' + (e.titleAlt || '') + ' ' + (e.epTitle || '')).toLowerCase())}">
+  return `<article class="card${cls ? ' ' + cls : ''}" data-item data-type="${e.type}" data-key="${e.key}" data-genres="${esc((e.genres || []).join(','))}" data-vote="${e.vote || 0}" data-flags="${e.premiere ? 'p' : ''}${e.finale ? 'f' : ''}" data-title="${esc((e.title + ' ' + (e.titleAlt || '')).toLowerCase())}">
   <a class="poster ${e.poster ? '' : 'empty'}" href="${root}${e.url}" aria-label="${esc(e.title)}">
-    ${posterBlock(e, root)}
+    ${posterBlock(e, root, { small: true })}
+    ${e.time ? `<span class="poster-time">${e.time}</span>` : ''}
     ${badge(e)}
   </a>
   <div class="card-body">
@@ -435,7 +443,7 @@ function titleCard(t, root) {
   const line2 = t.titleAlt || t.genres.slice(0, 3).join(' · ');
   return `<article class="card" data-item data-type="${t.type}" data-key="${t.key}" data-genres="${esc((t.genres || []).join(','))}" data-vote="${t.vote || 0}" data-next="${next ? next.date : '9999'}" data-name="${esc((t.title + ' ' + (t.titleAlt || '')).toLowerCase())}" data-title="${esc((t.title + ' ' + (t.titleAlt || '')).toLowerCase())}">
   <a class="poster${t.poster ? '' : ' empty'}" href="${root}${t.url}" aria-label="${esc(t.title)}">
-    ${posterBlock(t, root)}
+    ${posterBlock(t, root, { small: true })}
     ${t.type === 'movie' ? '<span class="badge movie">电影</span>' : ''}
   </a>
   <div class="card-body">
@@ -464,47 +472,68 @@ async function mirrorPosters() {
   const list = [...titles.values()].filter((t) => t.poster);
   let cursor = 0;
 
-  async function toWebp(buf) {
+  async function toWebpSet(buf) {
     if (!sharp) return null;
     try {
-      const out = await sharp(buf).webp({ quality: 74, effort: 4 }).toBuffer();
-      return out.length > 2000 ? out : null;
+      const image = sharp(buf);
+      const big = await image.clone().webp({ quality: 74, effort: 4 }).toBuffer();
+      const small = await image.clone().resize({ width: 185 }).webp({ quality: 72, effort: 4 }).toBuffer();
+      return { big: big.length > 2000 ? big : null, small: small.length > 1000 ? small : null };
     } catch { return null; }
+  }
+
+  async function makeSmall(file, out) {
+    if (!sharp) return false;
+    try {
+      const buf = await sharp(fs.readFileSync(file)).resize({ width: 185 }).webp({ quality: 72, effort: 4 }).toBuffer();
+      if (buf.length <= 1000) return false;
+      fs.writeFileSync(out, buf);
+      return true;
+    } catch { return false; }
   }
 
   async function worker() {
     while (cursor < list.length) {
       const t = list[cursor++];
       const webpFile = path.join(IMG_DIR, `${t.key}.webp`);
+      const smallFile = path.join(IMG_DIR, `${t.key}-sm.webp`);
       const jpgFile = path.join(IMG_DIR, `${t.key}.jpg`);
+      const setSmall = () => {
+        if (fs.existsSync(smallFile) && fs.statSync(smallFile).size > 1000) t.localPosterSm = `img/${t.key}-sm.webp`;
+        return t.localPosterSm;
+      };
       try {
         if (fs.existsSync(webpFile) && fs.statSync(webpFile).size > 2000) {
           t.localPoster = `img/${t.key}.webp`;
+          // archive predates the 185px variant — derive it locally, no extra download
+          if (!setSmall()) { if (await makeSmall(webpFile, smallFile)) setSmall(); }
           continue;
         }
         if (fs.existsSync(jpgFile) && fs.statSync(jpgFile).size > 2000) {
           // legacy JPEG from earlier builds: keep it for archived pages, add WebP for new pages
-          const webp = sharp ? await toWebp(fs.readFileSync(jpgFile)) : null;
-          if (webp) {
-            fs.writeFileSync(webpFile, webp);
+          const dir = (await toWebpSet(fs.readFileSync(jpgFile))) || {};
+          if (dir.big) {
+            fs.writeFileSync(webpFile, dir.big);
             t.localPoster = `img/${t.key}.webp`;
           } else {
             t.localPoster = `img/${t.key}.jpg`;
           }
+          if (dir.small) { fs.writeFileSync(smallFile, dir.small); t.localPosterSm = `img/${t.key}-sm.webp`; }
           continue;
         }
         const res = await fetch(t.poster, { signal: AbortSignal.timeout(20000) });
         if (!res.ok) continue;
         const buf = Buffer.from(await res.arrayBuffer());
         if (buf.length < 2000) continue;
-        const webp = await toWebp(buf);
-        if (webp) {
-          fs.writeFileSync(webpFile, webp);
+        const dir = (await toWebpSet(buf)) || {};
+        if (dir.big) {
+          fs.writeFileSync(webpFile, dir.big);
           t.localPoster = `img/${t.key}.webp`;
         } else {
           fs.writeFileSync(jpgFile, buf);
           t.localPoster = `img/${t.key}.jpg`;
         }
+        if (dir.small) { fs.writeFileSync(smallFile, dir.small); t.localPosterSm = `img/${t.key}-sm.webp`; }
       } catch { /* keep the remote URL */ }
     }
   }
@@ -515,17 +544,55 @@ async function mirrorPosters() {
   for (const e of entries) {
     const t = titles.get(e.key);
     if (t?.localPoster) { e.localPoster = t.localPoster; mirrored++; }
+    if (t?.localPosterSm) e.localPosterSm = t.localPosterSm;
   }
   console.log(`posters mirrored: ${mirrored}/${entries.length}${sharp ? '' : ' (JPEG fallback: sharp not installed)'}`);
 }
 
+/**
+ * The archive is git-tracked and appended to forever, so poster files would pile
+ * up until the repo is unmanageable. Keep an image only while some retained HTML
+ * still points at it: pruning is driven by actual references, never by "not in
+ * today's window", so archived title pages keep working.
+ */
+function prunePosters() {
+  if (!fs.existsSync(IMG_DIR)) return 0;
+  const referenced = new Set();
+  const walk = (dir) => {
+    for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+      const p = path.join(dir, ent.name);
+      if (ent.isDirectory()) {
+        if (ent.name === 'img') continue;
+        walk(p);
+        continue;
+      }
+      if (!ent.name.endsWith('.html')) continue;
+      const html = fs.readFileSync(p, 'utf8');
+      for (const m of html.matchAll(/img\/([A-Za-z0-9_-]+\.(?:webp|jpg))/g)) referenced.add(m[1]);
+    }
+  };
+  walk(DIST);
+  let removed = 0;
+  for (const f of fs.readdirSync(IMG_DIR)) {
+    if (referenced.has(f)) continue;
+    try {
+      fs.unlinkSync(path.join(IMG_DIR, f));
+      removed++;
+    } catch { /* best effort */ }
+  }
+  if (removed) console.log(`posters pruned: ${removed} files no longer referenced by any page`);
+  return removed;
+}
+
 const absImg = (t) => (t?.localPoster && SITE_URL ? `${SITE_URL}/${t.localPoster}` : (t?.poster || ''));
 
-function daySection(date, root, { showDate = true } = {}) {
+function daySection(date, root, { showDate = true, lead = 0 } = {}) {
   const list = byDate.get(date) || [];
   if (!list.length) return '';
   const rel = relDay(date);
   const isToday = date === TODAY;
+  const leadList = lead > 0 ? list.slice(0, lead) : [];
+  const restList = lead > 0 ? list.slice(lead) : list;
   return `<section class="dayblock${isToday ? ' is-today' : ''}" id="${date}">
   <div class="dayhead">
     <h2 class="dhead"><a class="dlink" href="${root}day/${date}/">
@@ -535,15 +602,45 @@ function daySection(date, root, { showDate = true } = {}) {
     </a></h2>
     <span class="dcount">${list.length} 条</span>
   </div>
-  <div class="cards">
-    ${list.map((e) => card(e, root, { showDate: false })).join('')}
-  </div>
+  ${leadList.length ? `<div class="cards cards-lead">
+    ${leadList.map((e, i) => card(e, root, { showDate: false, cls: i === 0 ? 'is-lead' : '' })).join('')}
+  </div>` : ''}
+  ${restList.length ? `<div class="cards">
+    ${restList.map((e) => card(e, root, { showDate: false })).join('')}
+  </div>` : ''}
 </section>`;
 }
 
-function filterBar({ types = ['tv', 'movie'], genres = [], sort = false, placeholder = '筛选本页作品' } = {}) {
-  const label = { all: '全部', tv: '剧集', movie: '电影', follow: '只看收藏' };
-  const keys = ['all', ...types, 'follow'];
+// compact one-line row for the tail of the week: the homepage used to render
+// 126 cards/100KB, which pushed the archive rewrite and the first paint needlessly
+function dayLine(date, root) {
+  const list = byDate.get(date) || [];
+  if (!list.length) return '';
+  const names = list.slice(0, 3).map((e) => e.title);
+  return `<a class="dayline" href="${root}day/${date}/">
+    <span class="dl-date">${fmtShort(date)}<em>${weekdayOf(date)}</em></span>
+    <span class="dl-names">${esc(names.join('、'))}${list.length > 3 ? ` 等 ${list.length} 条` : ''}</span>
+    <span class="dl-count">${list.length} 条</span>
+  </a>`;
+}
+
+// sticky-free quick jump: today + next 7 days with per-day counts
+function dayBar(days, root) {
+  return `<nav class="daybar" aria-label="按日期查看">${days.map((d) => {
+    const n = (byDate.get(d) || []).length;
+    return `<a class="daybar-i${d === TODAY ? ' is-today' : ''}" href="${root}day/${d}/">
+      <span class="db-num">${fmtShort(d)}</span>
+      <span class="db-week">${weekdayOf(d)}</span>
+      <span class="db-count">${n || '—'}</span>
+    </a>`;
+  }).join('')}</nav>`;
+}
+
+function filterBar({ types = ['tv', 'movie'], genres = [], sort = false, placeholder = '筛选本页作品', status = true } = {}) {
+  const label = { all: '全部', tv: '剧集', movie: '电影', pre: '首播', fin: '季终', follow: '只看收藏' };
+  // on a single-type page a "剧集" chip would do exactly what "全部" does
+  const typeKeys = types.length > 1 ? types : [];
+  const keys = ['all', ...typeKeys, ...(status ? ['pre', 'fin'] : []), 'follow'];
   return `<div class="filters" data-filterable>
   <div class="filter-row">
     <div class="chips" role="group" aria-label="筛选">
@@ -566,8 +663,10 @@ function filterBar({ types = ['tv', 'movie'], genres = [], sort = false, placeho
 </div>`;
 }
 
-function compareLine() {
-  return `<div class="empty-hint" hidden data-empty>没有匹配的条目，换个关键词或切换筛选。</div>`;
+// empty state carries the current query into the site-wide search
+// (root must be passed: on day/ and calendar/ pages a bare "search/" 404s)
+function compareLine(root = './') {
+  return `<div class="empty-hint" hidden data-empty><span data-empty-text>没有匹配的条目，换个关键词或切换筛选。</span> <a href="${root}search/" data-empty-search>去全站搜索 →</a></div>`;
 }
 
 const PROMO = CONFIG.promo || {};
@@ -584,13 +683,17 @@ function buildIndex() {
   const mvToday = todayList.filter((e) => e.type === 'movie').length;
   const totalTv = [...titles.values()].filter((t) => t.type === 'tv').length;
   const totalMv = [...titles.values()].filter((t) => t.type === 'movie').length;
+  // first two upcoming days get full cards, the rest become compact lines —
+  // same information, a third of the DOM and image requests
+  const fullDays = next7.slice(0, 2);
+  const compactDays = next7.slice(2);
 
   const body = `
 <section class="hero">
   <div class="hero-main">
     <p class="kicker">${esc(CONFIG.tagline)}</p>
     <h1>今天看什么</h1>
-    <p class="hero-date">${fmtCN(TODAY)} · ${weekdayOf(TODAY)}</p>
+    <p class="hero-date">${fmtCN(TODAY)} · ${weekdayOf(TODAY)}<span class="tz-badge">北京时间</span></p>
     <p class="hero-cta"><a class="btn" href="subscribe/">订阅日历</a> <a class="btn ghost" href="ics/all.ics" download>下载整站 .ics</a></p>
   </div>
   <div class="stats">
@@ -601,16 +704,20 @@ function buildIndex() {
   </div>
 </section>
 
+${dayBar([TODAY, ...Array.from({ length: 7 }, (_, i) => addDays(TODAY, i + 1))], './')}
+
 ${filterBar({ placeholder: '筛选本页排期' })}
-<div class="hint-row"><span class="hint">按播出日期排列，点击日期查看当天全部条目 · <a href="search/">全站搜索 →</a></span></div>
+${compareLine('./')}
+<div class="hint-row"><span class="hint">时间均为北京时间 · 按播出日期排列，点击日期查看当天全部条目 · <a href="search/">全站搜索 →</a></span></div>
 
-${todayList.length ? daySection(TODAY, './') : `<section class="dayblock"><div class="dayhead"><h2 class="dhead"><span class="dnum">今天没有排期</span></h2></div><p class="muted">今天没有抓取到播出条目，可以看接下来的排期。</p></section>`}
+${todayList.length ? daySection(TODAY, './', { lead: 4 }) : `<section class="dayblock"><div class="dayhead"><h2 class="dhead"><span class="dnum">今天没有排期</span></h2></div><p class="muted">今天没有抓取到播出条目，可以看接下来的排期。</p></section>`}
 
-<h2 class="section-title">接下来一周</h2>
-${next7.map((d) => daySection(d, './')).join('') || '<p class="muted">暂无数据</p>'}
+<h2 class="section-title" data-week-title>接下来一周</h2>
+${fullDays.map((d) => daySection(d, './')).join('')}
+${compactDays.length ? `<div class="week-lines" data-week-lines>${compactDays.map((d) => dayLine(d, './')).join('')}</div>` : ''}
+${!next7.length ? '<p class="muted">暂无数据</p>' : ''}
 
-<p class="more-link"><a href="calendar/${monthOf(TODAY)}/">查看完整月历 →</a> <a href="tv/">全部剧集 →</a> <a href="movie/">全部电影 →</a></p>
-${compareLine()}`;
+<p class="more-link" data-more-link><a href="calendar/${monthOf(TODAY)}/">查看完整月历 →</a> <a href="tv/">全部剧集 →</a> <a href="movie/">全部电影 →</a></p>`;
 
   const siteJsonld = {
     '@context': 'https://schema.org', '@type': 'WebSite',
@@ -656,7 +763,11 @@ function buildMonths() {
       const list = byDate.get(iso) || [];
       const isToday = iso === TODAY;
       const items = list.slice(0, 3).map((e) => `<li><a href="../../${e.url}" class="mini ${e.type}"><span class="mini-t">${esc(e.title)}</span><em>${esc(e.sub)}</em></a></li>`).join('');
+      // narrow screens drop the text list; keep type information as coloured dots
+      const dots = list.slice(0, 5).map((e) => `<i class="dot ${e.type === 'movie' ? 'movie' : 'tv'}"></i>`).join('')
+        + (list.length > 5 ? '<i class="dot more-dot"></i>' : '');
       const cellInner = `<span class="cell-d">${d}</span>
+  ${list.length ? `<span class="cell-dots" aria-hidden="true">${dots}</span>` : ''}
   <ul class="mini-list">${items}</ul>
   ${list.length ? `<span class="cell-count">${list.length}</span>` : ''}
   ${list.length > 3 ? `<span class="more">+${list.length - 3}</span>` : ''}`;
@@ -669,7 +780,7 @@ function buildMonths() {
         : `<div class="cell is-empty${isToday ? ' is-today' : ''}"><span class="cell-d">${d}</span></div>`;
     }
 
-    const monthCount = entries.filter((e) => monthOf(e.date) === m).length;
+    const monthCount = (entriesByMonth.get(m) || []).length;
     const body = `
 <section class="page-head">
   <h1>${y} 年 ${Number(mm)} 月剧集播出与电影上映日历</h1>
@@ -685,7 +796,7 @@ function buildMonths() {
   <div class="grid">${cells}</div>
 </div>
 <div class="legend"><span class="dot tv"></span>剧集 <span class="dot movie"></span>电影 <span class="dot today"></span>今天</div>
-${compareLine()}`;
+${compareLine('../../')}`;
 
     writePage(`calendar/${m}/`, layout({
       title: `${y}年${Number(mm)}月剧集播出与电影上映日历`,
@@ -726,8 +837,8 @@ function buildDays() {
   ${nextNav}
 </div>
 ${filterBar({ placeholder: '筛选本页条目' })}
-<div class="cards day-cards">${list.map((e) => card(e, '../../', { showDate: false })).join('')}</div>
-${compareLine()}`;
+${compareLine('../../')}
+<div class="cards day-cards">${list.map((e) => card(e, '../../', { showDate: false })).join('')}</div>`;
 
     const dayNames = [...new Set(list.map((e) => e.title))].slice(0, 4).join('、');
     const dayJsonld = [{
@@ -837,21 +948,21 @@ function buildTitles() {
     </div>
     <p class="overview">${esc(t.overview || '暂无简介。')}</p>
     <div class="actions">
-      <button class="star-btn" ${followAttrs} aria-pressed="false">☆ 收藏</button>
       <a class="btn" href="../../ics/${t.key}.ics" download>下载日历 (.ics)</a>
+      <button class="btn ghost star-btn" ${followAttrs} aria-pressed="false">☆ 收藏</button>
       <button class="btn ghost" data-share data-url="${esc(shareUrl)}" data-title="${esc(t.title)}">分享</button>
-      ${t.homepage ? `<a class="btn ghost" href="${esc(t.homepage)}" target="_blank" rel="noopener nofollow">TMDB 页面</a>` : ''}
+      ${t.homepage ? `<a class="btn ghost" href="${esc(t.homepage)}" target="_blank" rel="noopener nofollow">TMDB</a>` : ''}
     </div>
   </div>
 </section>
 
-<h2 class="section-title">${isMovie ? '上映信息' : '播出记录'}</h2>
+<h2 class="section-title">${isMovie ? '上映信息' : '播出记录'}<span class="section-note">北京时间</span></h2>
 <div class="schedule">
   ${list.map((e) => `<div class="row" data-item data-type="${e.type}" data-title="${esc((e.title + ' ' + (e.epTitle || '')).toLowerCase())}">
     <a class="row-date" href="../../day/${e.date}/">${fmtShort(e.date)}<em>${weekdayOf(e.date)}</em></a>
     <div class="row-main">
       <span class="row-sub">${esc(e.type === 'movie' ? '院线上映' : e.sub)}${e.time ? ` · ${e.time}` : ''}</span>
-      <span class="row-ep">${esc(e.type === 'movie' ? '' : e.epTitle)}</span>
+      ${e.type !== 'movie' && e.epTitle ? `<span class="row-ep">${esc(e.epTitle)}</span>` : ''}
     </div>
     <span class="row-status">${statusTags(e)}</span>
     <span class="row-rel">${relDay(e.date)}</span>
@@ -894,16 +1005,27 @@ function buildTypeIndex(type) {
   const genres = [...genreCounts.entries()].filter(([, n]) => n >= 2)
     .sort((a, b) => b[1] - a[1]).slice(0, 10).map(([g]) => g);
 
+  // 200+ cards in one DOM is the single heaviest page on the site: render the
+  // first screenful and keep the rest behind a reveal (still in the HTML, so
+  // crawlers and in-page search see everything)
+  const FIRST = 60;
+  const head = list.slice(0, FIRST);
+  const tail = list.slice(FIRST);
+
   const body = `
 <section class="page-head">
   <h1>${heading}</h1>
   <p class="muted">${lead}</p>
 </section>
-${filterBar({ types: [type], genres, sort: true, placeholder: '筛选本页作品' })}
+${filterBar({ types: [type], genres, sort: true, status: false, placeholder: '筛选本页作品' })}
+${compareLine('../')}
 <div class="cards" data-filterable data-sortable>
-  ${list.map((t) => titleCard(t, '../')).join('')}
+  ${head.map((t) => titleCard(t, '../')).join('')}
 </div>
-${compareLine()}
+${tail.length ? `<div class="cards" data-filterable data-sortable data-more hidden>
+  ${tail.map((t) => titleCard(t, '../')).join('')}
+</div>
+<p class="more-wrap"><button class="btn ghost" data-more-btn data-more-count="${tail.length}">显示其余 ${tail.length} 部</button></p>` : ''}
 <p class="more-link"><a href="../calendar/${monthOf(TODAY)}/">按月查看 →</a></p>`;
 
   writePage(`${type}/`, layout({
@@ -970,32 +1092,49 @@ ${platformDays.map((d) => {
 
 // subscribe page
 function buildSubscribe() {
+  const nextDate = (t) => (nextByKey.get(t.key) || {}).date || '9999';
+  // ordered by next airing: the 40-item list is a shortcut, not a dump of Map order
+  const quick = [...titles.values()]
+    .sort((a, b) => nextDate(a).localeCompare(nextDate(b)) || b.title.localeCompare(a.title))
+    .slice(0, 40);
+  const allUrl = SITE_URL ? `${SITE_URL}/ics/all.ics` : '';
   const body = `
 <section class="page-head">
   <h1>订阅播出日历</h1>
-  <p class="muted">把排期加进你的日历应用，新集数自动出现。</p>
+  <p class="muted">把排期加进你的日历应用，新集数自动出现。日历事件按<b>北京时间</b>写入，在手机和电脑的日历里显示的都是同一时刻。</p>
 </section>
 <div class="panel">
   <h2>整站日历</h2>
-  <p>包含本站当前窗口内全部剧集与电影排期，全日期事件。</p>
-  <p><a class="btn" href="../ics/all.ics" download>下载 all.ics</a> ${months.map((m) => `<a class="btn ghost" href="../ics/${m}.ics" download>${m}</a>`).join(' ')}</p>
-  <p class="muted small">支持 Google Calendar、Apple 日历、Outlook。在日历应用中「订阅日历 / 通过 URL 添加」粘贴下方链接即可自动同步。</p>
-  <pre class="code">${SITE_URL ? SITE_URL + '/ics/all.ics' : 'https://&lt;你的域名&gt;/ics/all.ics'}</pre>
+  <p>包含本站当前窗口内全部剧集与电影排期。可直接下载，也可以在日历应用里「订阅日历 / 通过 URL 添加」粘贴链接，之后自动同步。</p>
+  <p><a class="btn" href="../ics/all.ics" download>下载 all.ics</a>
+    <a class="btn ghost" href="../ics/tv.ics" download>只看剧集</a>
+    <a class="btn ghost" href="../ics/movie.ics" download>只看电影</a></p>
+  <p class="muted small">按月：${months.map((m) => `<a class="btn ghost" href="../ics/${m}.ics" download>${m}</a>`).join(' ')}</p>
+  <pre class="code">${allUrl || 'https://&lt;你的域名&gt;/ics/all.ics'}</pre>
+  ${allUrl ? `<p class="muted small">Apple 日历 / iPhone 可直接用：<a href="${allUrl.replace(/^https?:\/\//, 'webcal://')}">webcal 订阅</a></p>` : ''}
 </div>
 <div class="panel">
   <h2>单部作品</h2>
-  <p>在每部剧 / 电影的详情页点「下载日历 (.ics)」，只订阅这一部。</p>
+  <p>在每部剧 / 电影的详情页点「下载日历 (.ics)」，只订阅这一部。下面是最近要播的 40 部。</p>
   <div class="list compact">
-    ${[...titles.values()].slice(0, 40).map((t) => `<a class="row mini-row" href="../${t.url}"><span class="row-name">${esc(t.title)}</span><span class="row-when">${esc(t.platform)}</span></a>`).join('')}
+    ${quick.map((t) => {
+      const n = nextByKey.get(t.key);
+      return `<a class="row mini-row" href="../${t.url}"><span class="row-name">${esc(t.title)}</span><span class="row-when">${n ? `${fmtShort(n.date)}<em>${n.time || ''}</em>` : esc(t.platform)}</span></a>`;
+    }).join('')}
   </div>
 </div>
 <div class="panel">
   <h2>RSS</h2>
-  <p><a class="btn ghost" href="../feed.xml">订阅更新源</a></p>
+  <p>按天推送当天排期，时间同样是北京时间。剧集与电影各有一个源，方便只订其中一类。</p>
+  <p class="actions">
+    <a class="btn ghost" href="../feed.xml">全部更新</a>
+    <a class="btn ghost" href="../feed-tv.xml">只看剧集</a>
+    <a class="btn ghost" href="../feed-movie.xml">只看电影</a>
+  </p>
 </div>`;
   writePage('subscribe/', layout({
-    title: '订阅剧集与电影日历（iCal / RSS）',
-    desc: '把剧集更新时间表与电影上映日历加入 Google Calendar、Apple 日历或 Outlook：下载或订阅 iCal (.ics) 日历文件，也可通过 RSS 获取每日更新。',
+    title: '订阅剧集与电影日历（iCal / RSS，北京时间）',
+    desc: '把剧集更新时间表与电影上映日历加入 Google Calendar、Apple 日历或 Outlook：下载或订阅北京时间的 iCal (.ics) 日历文件，也可通过 RSS 获取每日更新。',
     url: 'subscribe/', root: '../', body,
   }));
   pagesIndex.push({ url: 'subscribe/', lastmod: GENERATED_DATE, priority: '0.6' });
@@ -1058,6 +1197,8 @@ function buildAbout() {
   <p>GitHub Actions 定时任务每天运行多次，拉取最新排期后增量生成页面：新页面覆盖旧版，已发布页面的链接长期保留，不会因为排期过期而失效。</p>
   <h2>收录范围</h2>
   <p>剧集收录在播与即将开播的常规剧集，特别篇（Season 0）不收录；电影收录院线上映条目，流媒体独播片不在日历内。脱口秀、新闻、肥皂剧与竞猜类节目默认排除。</p>
+  <h2>时间口径</h2>
+  <p>站内所有日期与播出时间都是<b>北京时间（UTC+8）</b>。数据源给出的是美国当地的播出时间（如美国东部时间 21:00），构建时按原始时区换算成北京时间，所以一部美东时间周一晚 21:00 播出的剧，在本站显示为周二上午 10:00；夏令时切换期间同样按真实时刻换算，不会差一小时。日历订阅（.ics）写入的是绝对时刻，在任何时区的日历里都是同一瞬间。</p>
   <h2>标题语言</h2>
   <p>标题、简介与集名优先显示 TMDB 的简体中文译名；没有中文译名的作品回落显示英文原名，详情页同时保留原名，方便对照。</p>
   <h2>版权与声明</h2>
@@ -1074,127 +1215,73 @@ function buildAbout() {
 /* ------------------------------------------------------------------ */
 /* feeds                                                               */
 /* ------------------------------------------------------------------ */
-function icsDate(iso) { return iso.replace(/-/g, ''); }
-function icsEscape(s = '') {
-  return String(s).replace(/\\/g, '\\\\').replace(/\r?\n/g, '\\n').replace(/,/g, '\\,').replace(/;/g, '\\;');
-}
-
-// RFC 5545 §3.1 — fold content lines longer than 75 octets
-function foldLine(line) {
-  if (Buffer.byteLength(line, 'utf8') <= 75) return line;
-  const out = [];
-  let cur = '';
-  for (const ch of line) {
-    if (Buffer.byteLength(cur + ch, 'utf8') > 75) {
-      out.push(cur);
-      cur = ' ' + ch;
-    } else {
-      cur += ch;
-    }
-  }
-  out.push(cur);
-  return out.join('\r\n');
-}
-const DTSTAMP = new Date(RAW.generated_at).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
-
-// Floating local time (RFC 5545 §3.3.5): no Z / no TZID → every calendar shows
-// the same wall-clock time regardless of the viewer's zone. We emit the original
-// US local date + airtime verbatim so all viewers see e.g. "21:00" on air date.
-function icsFloating(date, time, plusMinutes) {
-  const base = new Date(`${date}T${time || '00:00'}:00Z`); // anchor in UTC purely for arithmetic
-  if (!Number.isFinite(base.getTime())) return null;
-  const fmt = (d) => d.toISOString().slice(0, 19).replace(/[-:]/g, ''); // YYYYMMDDTHHmmss, no Z
-  return { start: fmt(base), end: fmt(new Date(base.getTime() + plusMinutes * 60000)) };
-}
-
-function icsEvent(e, host) {
-  const summary = e.type === 'movie' ? `[电影] ${e.title}` : `[剧] ${e.title} ${e.sub}${e.epTitle ? ' ' + e.epTitle : ''}`;
-  // A known US local airtime → floating timed event showing that exact wall-clock
-  // time everywhere. Otherwise an all-day event on the original US date.
-  const minutes = Number(e.runtime) > 0 ? Number(e.runtime) : 60;
-  const fl = e.time ? icsFloating(e.date, e.time, minutes) : null;
-  const when = fl
-    ? [
-        `DTSTART:${fl.start}`,
-        `DTEND:${fl.end}`,
-      ]
-    : [
-        `DTSTART;VALUE=DATE:${icsDate(e.date)}`,
-        // RFC 5545: DTEND is exclusive for all-day events → next day, or calendars
-        // that require DTEND render the event as zero-length
-        `DTEND;VALUE=DATE:${icsDate(addDays(e.date, 1))}`,
-      ];
-  return [
-    'BEGIN:VEVENT',
-    `UID:${e.id}@${host}`,
-    `DTSTAMP:${DTSTAMP}`,
-    ...when,
-    `SUMMARY:${icsEscape(summary)}`,
-    `DESCRIPTION:${icsEscape(`${e.platform}｜${e.overview || ''}`.slice(0, 300))}`,
-    `CATEGORIES:${e.type === 'movie' ? '电影' : '剧集'}`,
-    'END:VEVENT',
-  ].map(foldLine).join('\r\n');
-}
+// ICS writing lives in ics.js (shared, tested). Every event carries an absolute
+// UTC instant derived from 北京时间, so calendars show the same moment everywhere.
+const ICS_HOST = (SITE_URL || 'tv-date.local').replace(/^https?:\/\//, '');
+const DTSTAMP = new Date(RAW.generated_at || Date.now()).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
 
 function buildIcs() {
-  const host = (SITE_URL || 'tv-date.local').replace(/^https?:\/\//, '');
-  const head = (name) => [
-    'BEGIN:VCALENDAR',
-    'VERSION:2.0',
-    'PRODID:-//tv-date//TV & Movie Calendar//CN',
-    'CALSCALE:GREGORIAN',
-    'METHOD:PUBLISH',
-    `X-WR-CALNAME:${icsEscape(name)}`,
-    // no X-WR-TIMEZONE: DTSTART values are floating wall-clock times (see icsFloating)
-    'REFRESH-INTERVAL;VALUE=DURATION:PT12H',
-  ].map(foldLine).join('\r\n');
-
-  const writeIcs = (rel, content) => {
+  const writeIcs = (rel, name, list) => {
     const file = path.join(DIST, rel);
     fs.mkdirSync(path.dirname(file), { recursive: true });
-    fs.writeFileSync(file, content + '\r\nEND:VCALENDAR\r\n');
+    fs.writeFileSync(file, icsCalendar(name, list, { host: ICS_HOST, siteUrl: SITE_URL, dtstamp: DTSTAMP }));
   };
 
-  writeIcs('ics/all.ics', head(`${CONFIG.name} · 全部排期`) + '\r\n' + entries.map((e) => icsEvent(e, host)).join('\r\n'));
+  writeIcs('ics/all.ics', `${CONFIG.name} · 全部排期`, entries);
+  writeIcs('ics/tv.ics', `${CONFIG.name} · 剧集`, entries.filter((e) => e.type === 'tv'));
+  writeIcs('ics/movie.ics', `${CONFIG.name} · 电影`, entries.filter((e) => e.type === 'movie'));
 
   for (const m of months) {
-    const list = entries.filter((e) => monthOf(e.date) === m);
-    writeIcs(`ics/${m}.ics`, head(`${CONFIG.name} · ${m}`) + '\r\n' + list.map((e) => icsEvent(e, host)).join('\r\n'));
+    writeIcs(`ics/${m}.ics`, `${CONFIG.name} · ${m}`, entriesByMonth.get(m) || []);
   }
 
   for (const t of titles.values()) {
     const list = entriesByKey.get(t.key) || [];
     if (!list.length) continue;
-    writeIcs(`ics/${t.key}.ics`, head(`${CONFIG.name} · ${t.title}`) + '\r\n' + list.map((e) => icsEvent(e, host)).join('\r\n'));
+    writeIcs(`ics/${t.key}.ics`, `${CONFIG.name} · ${t.title}`, list);
   }
 }
 
+// One feed per taste: everything, TV only, movies only. pubDate is anchored to
+// the 北京时间 midnight of the day bucket, so a reader in any zone shows the CN day.
 function buildFeed() {
   const base = SITE_URL || '';
-  const items = dates
-    .filter((d) => d >= TODAY && d <= addDays(TODAY, CONFIG.feeds.rssItemDays))
-    .map((d) => {
-      const list = byDate.get(d);
-      const names = list.slice(0, 6).map((e) => `${e.title}${e.type === 'tv' ? ' ' + e.sub : ''}`).join('、');
-      return `<item>
-  <title>${esc(fmtCN(d))} ${weekdayOf(d)} 剧集更新与电影上映（${list.length} 条）</title>
-  <link>${base}/day/${d}/</link>
-  <guid isPermaLink="true">${base}/day/${d}/</guid>
-  <pubDate>${new Date(d + 'T00:00:00Z').toUTCString()}</pubDate>
-  <description>${esc(names)}</description>
-</item>`;
-    }).join('\n');
+  const feedDays = dates.filter((d) => d >= TODAY && d <= addDays(TODAY, CONFIG.feeds.rssItemDays));
 
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel>
-<title>${esc(CONFIG.name)}</title>
+  const writeFeed = (file, type, title, desc) => {
+    const items = feedDays
+      .map((d) => {
+        const all = byDate.get(d) || [];
+        const list = type ? all.filter((e) => e.type === type) : all;
+        const names = list.slice(0, 6).map((e) => `${e.title}${e.type === 'tv' ? ' ' + e.sub : ''}`).join('、');
+        const label = type === 'tv' ? '剧集更新' : type === 'movie' ? '电影上映' : '剧集更新与电影上映';
+        return { d, list, names, label };
+      })
+      .filter((x) => x.list.length)
+      .map((x) => `<item>
+  <title>${esc(fmtCN(x.d))} ${weekdayOf(x.d)} ${x.label}（${x.list.length} 条）</title>
+  <link>${base}/day/${x.d}/</link>
+  <guid isPermaLink="true">${base}/day/${x.d}/</guid>
+  <pubDate>${new Date(x.d + 'T00:00:00+08:00').toUTCString()}</pubDate>
+  <description>${esc(x.names)}</description>
+</item>`).join('\n');
+
+    const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>${esc(title)}</title>
 <link>${base}/</link>
-<description>${esc(CONFIG.description)}</description>
+<description>${esc(desc)}</description>
 <language>zh-cn</language>
 <lastBuildDate>${new Date(RAW.generated_at).toUTCString()}</lastBuildDate>
+<atom:link href="${base}/${file}" rel="self" type="application/rss+xml"/>
 ${items}
 </channel></rss>`;
-  fs.writeFileSync(path.join(DIST, 'feed.xml'), xml);
+    fs.writeFileSync(path.join(DIST, file), xml);
+  };
+
+  writeFeed('feed.xml', null, `${CONFIG.name} · 北京时间排期`, CONFIG.description);
+  writeFeed('feed-tv.xml', 'tv', `${CONFIG.name} · 剧集更新时间表`, '美剧与剧集的北京时间播出排期。');
+  writeFeed('feed-movie.xml', 'movie', `${CONFIG.name} · 电影上映时间表`, '院线电影的北京时间上映排期。');
 }
 
 // Keep lastmod stable across builds unless the page content really changed.
@@ -1229,6 +1316,12 @@ function buildSitemap() {
 
   fs.writeFileSync(path.join(DIST, 'robots.txt'),
     `User-agent: *\nAllow: /\n${base ? `Sitemap: ${base}/sitemap.xml\n` : ''}`);
+
+  // a sitemap that keeps growing means the window filter stopped working
+  if (!RAW.demo && CONFIG.maxSitemapUrls && pagesIndex.length > CONFIG.maxSitemapUrls) {
+    console.error(`::error title=sitemap-guard::sitemap would list ${pagesIndex.length} URLs, over maxSitemapUrls=${CONFIG.maxSitemapUrls}`);
+    process.exit(1);
+  }
 }
 
 // IndexNow should only ping pages whose content actually changed this run.
@@ -1339,7 +1432,7 @@ function buildPwa() {
     scope: './',
     display: 'standalone',
     background_color: '#f7f8fb',
-    theme_color: '#b05a00',
+    theme_color: '#f7f8fb',
     icons: [
       { src: './assets/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
       { src: './assets/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
@@ -1388,12 +1481,46 @@ a+a{margin-left:8px}
 }
 
 /* ------------------------------------------------------------------ */
+/* publish guard                                                       */
+/* ------------------------------------------------------------------ */
+// A half-failed fetch must never reach the public site: an empty or 90%-shrunk
+// calendar is worse than yesterday's, and GitHub Pages has no rollback. The
+// guard runs before the first write, so a rejected build leaves dist/ untouched.
+function assertHealthy() {
+  if (RAW.demo) return; // demo builds go to dist-demo
+  const fail = (msg) => {
+    console.error(`::error title=build-guard::${msg}`);
+    process.exit(1);
+  };
+  const minEntries = Number(CONFIG.minEntries ?? 80);
+  const minTitles = Number(CONFIG.minTitles ?? 60);
+  let prev = null;
+  try {
+    const f = path.join(DIST, 'data', 'health.json');
+    if (fs.existsSync(f)) prev = JSON.parse(fs.readFileSync(f, 'utf8'));
+  } catch { /* no baseline yet */ }
+
+  if (!entries.length) fail('0 entries produced — refusing to publish an empty calendar');
+  if (!titles.size) fail('0 titles produced');
+  if (entries.length < minEntries) fail(`only ${entries.length} entries (floor ${minEntries}) — TMDB window looks broken`);
+  if (titles.size < minTitles) fail(`only ${titles.size} titles (floor ${minTitles}) — TMDB window looks broken`);
+  if (prev?.entries > 0 && entries.length < prev.entries * 0.6) {
+    fail(`entries dropped from ${prev.entries} to ${entries.length} (>40% loss) — treating as a failed fetch`);
+  }
+  if (prev?.titles > 0 && titles.size < prev.titles * 0.6) {
+    fail(`titles dropped from ${prev.titles} to ${titles.size} (>40% loss) — treating as a failed fetch`);
+  }
+  console.log(`guard ok: ${entries.length} entries / ${titles.size} titles (previous ${prev?.entries ?? '—'}/${prev?.titles ?? '—'})`);
+}
+
+/* ------------------------------------------------------------------ */
 /* main                                                                */
 /* ------------------------------------------------------------------ */
 // Incremental build: dist/ is git-tracked and retained across runs. Pages are
 // written on top of what is already there, so a URL keeps resolving after its
-// source data rolls out of the fetch window. Nothing is ever deleted here.
+// source data rolls out of the fetch window.
 fs.mkdirSync(DIST, { recursive: true });
+assertHealthy();
 snapshotExistingPages();
 
 copyAssets();
@@ -1437,6 +1564,20 @@ if (fs.existsSync(VERIFY_DIR)) {
 }
 
 fs.writeFileSync(path.join(DIST, '.nojekyll'), '');
+
+// image archive: drop files no retained page refers to any more
+prunePosters();
+
+// baseline for the next run's publish guard (tracked in git, unlike the rest of dist/data)
+fs.writeFileSync(path.join(DIST, 'data', 'health.json'), JSON.stringify({
+  generated_at: RAW.generated_at,
+  today: TODAY,
+  demo: !!RAW.demo,
+  entries: entries.length,
+  titles: titles.size,
+  months: months.length,
+  pages: pagesIndex.length,
+}));
 
 const changedCount = buildChangedList();
 

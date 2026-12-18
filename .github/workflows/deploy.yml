@@ -2,8 +2,10 @@ name: Build & Deploy
 
 on:
   schedule:
-    # GitHub cron is UTC. Fixed every 4h at :15; site "today" is US Eastern
-    # (site.config.json timezone = America/New_York), so fetch/build use ET calendar dates.
+    # GitHub cron is UTC. Fixed every 4h at :15; the site's "today" and every
+    # displayed date/time are 北京时间 (site.config.json timezone = Asia/Shanghai).
+    # US broadcast times are converted from air_at (UTC instant) at build time,
+    # so a run that lands anywhere in the Chinese day still produces a correct window.
     - cron: '15 0 * * *'
     - cron: '15 4 * * *'
     - cron: '15 8 * * *'
@@ -41,6 +43,9 @@ jobs:
 
       - name: Install dependencies
         run: npm ci --no-audit --no-fund
+
+      - name: Unit tests (timezone & ICS)
+        run: npm test
 
       - name: Restore TMDB response cache
         uses: actions/cache@v4
