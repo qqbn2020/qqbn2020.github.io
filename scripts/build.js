@@ -292,6 +292,7 @@ function platformLabel(name, root) {
 /* ------------------------------------------------------------------ */
 const NAV = [
   ['index.html', '首页', 'home'],
+  ['platform/', '平台', 'platform'],
   [`calendar/${monthOf(TODAY)}/`, '月历', 'calendar'],
   ['tv/', '剧集', 'tv'],
   ['movie/', '电影', 'movie'],
@@ -306,6 +307,7 @@ const FOOT_LINKS = NAV.filter(([, , key]) => key !== 'search').map(([href, label
 function activeKey(url = '') {
   if (!url || url === 'index.html') return 'home';
   if (url.startsWith('calendar') || url.startsWith('day')) return 'calendar';
+  if (url.startsWith('platform')) return 'platform';
   if (url.startsWith('tv/')) return 'tv';
   if (url.startsWith('movie/')) return 'movie';
   if (url.startsWith('follow')) return 'follow';
@@ -462,8 +464,67 @@ function card(e, root, { showDate = false, cls = '' } = {}) {
 </article>`;
 }
 
-function titleCard(t, root) {
-  const next = nextByKey.get(t.key);
+/* V3 channel flow -------------------------------------------------- */
+// a strip tile: 2:3 poster, time printed on the poster, status badge in the
+// corner, then a two-line title and one line of meta — the unit of a row
+function stripTile(e, root = './') {
+  const status = e.type === 'movie' ? '电影' : (e.sub || '');
+  const meta = [e.platform, e.type === 'movie' ? '院线上映' : '', e.premiere ? '首播' : '', e.finale ? '季终' : '']
+    .filter(Boolean).join(' · ');
+  return `<a class="sc" href="${root}${e.url}" data-item data-type="${e.type}" data-key="${e.key}" data-title="${esc((e.title + ' ' + (e.titleAlt || '')).toLowerCase())}">
+  <div class="sc-img">
+    ${posterBlock(e, root, { small: true })}
+    ${e.time ? `<span class="sc-d">${e.time}</span>` : ''}
+    ${status ? `<span class="p${e.type === 'movie' ? ' p-mv' : ''}${e.premiere ? ' p-pre' : ''}${e.finale ? ' p-fin' : ''}">${esc(status)}</span>` : ''}
+  </div>
+  <h3>${esc(e.title)}</h3>
+  <p>${esc(meta || (e.genres || []).slice(0, 2).join(' · '))}</p>
+</a>`;
+}
+
+// one grouping row: heading + count + "全部" link, then the horizontal strip
+function chanRow({ title, meta = '', rel = '', moreHref = '', items = [], root = './', limit = 0 }) {
+  if (!items.length) return '';
+  const shown = limit > 0 ? items.slice(0, limit) : items;
+  return `<section class="chan">
+  <div class="chan-head">
+    <h2><i></i>${title}${rel ? `<span class="rel-pill">${esc(rel)}</span>` : ''}</h2>
+    ${meta ? `<span class="ct">${meta}</span>` : ''}
+    ${moreHref ? `<a class="more" href="${moreHref}">全部 →</a>` : ''}
+  </div>
+  <div class="strip">${shown.map((e) => stripTile(e, root)).join('')}</div>
+</section>`;
+}
+
+// today's timed entries as a timetable; all-day items have no place on it
+function tonightBlock(list, root = './') {
+  const timed = list.filter((e) => e.time)
+    .sort((a, b) => a.time.localeCompare(b.time) || a.title.localeCompare(b.title));
+  if (!timed.length) return '';
+  return `<section class="tonight">
+  <div class="tonight-head"><h2>今天的首播与更新</h2><span>共 ${timed.length} 条按时播出 · 北京时间</span></div>
+  <div class="tl">${timed.slice(0, 6).map((e) => `<a class="ti" href="${root}${e.url}">
+    <b>${e.time}</b>
+    <span class="who"><span>${esc(e.title)}</span><em>${esc([e.platform, e.type === 'movie' ? '上映' : (e.sub || '')].filter(Boolean).join(' · '))}</em></span>
+  </a>`).join('')}</div>
+</section>`;
+}
+
+function introBlock({ h1, sub, root = './', view = 'date' }) {
+  const on = (k) => (k === view ? ' class="is-on" aria-current="page"' : '');
+  return `<section class="intro">
+  <div class="intro-main">
+    <h1>${h1}</h1>
+    <p>${sub}</p>
+  </div>
+  <div class="switch" role="group" aria-label="浏览方式">
+    <a${on('date')} href="${root}index.html">按日期</a>
+    <a${on('platform')} href="${root}platform/">按平台</a>
+  </div>
+</section>`;
+}
+
+function titleCard(t, root) {  const next = nextByKey.get(t.key);
   const line2 = t.titleAlt || t.genres.slice(0, 3).join(' · ');
   return `<article class="card" data-item data-type="${t.type}" data-key="${t.key}" data-genres="${esc((t.genres || []).join(','))}" data-vote="${t.vote || 0}" data-next="${next ? next.date : '9999'}" data-name="${esc((t.title + ' ' + (t.titleAlt || '')).toLowerCase())}" data-title="${esc((t.title + ' ' + (t.titleAlt || '')).toLowerCase())}">
   <a class="poster${t.poster ? '' : ' empty'}" href="${root}${t.url}" aria-label="${esc(t.title)}">
@@ -700,48 +761,33 @@ const promoOn = PROMO.enabled !== false && !!PROMO.qr;
 /* pages                                                               */
 /* ------------------------------------------------------------------ */
 // index
+// index — the "by date" view: today's timetable, then one strip per day
 function buildIndex() {
-  const next7 = dates.filter((d) => d > TODAY && d <= addDays(TODAY, 7));
   const todayList = byDate.get(TODAY) || [];
   const tvToday = todayList.filter((e) => e.type === 'tv').length;
   const mvToday = todayList.filter((e) => e.type === 'movie').length;
   const totalTv = [...titles.values()].filter((t) => t.type === 'tv').length;
   const totalMv = [...titles.values()].filter((t) => t.type === 'movie').length;
-  // first two upcoming days get full cards, the rest become compact lines —
-  // same information, a third of the DOM and image requests
-  const fullDays = next7.slice(0, 2);
-  const compactDays = next7.slice(2);
+  // today plus the next nine days; each row is capped so the first paint stays small
+  const ahead = dates.filter((d) => d >= TODAY).slice(0, 10);
 
   const body = `
-<section class="hero">
-  <div class="hero-main">
-    <p class="kicker">${esc(CONFIG.tagline)}</p>
-    <h1>今天看什么</h1>
-    <p class="hero-date">${fmtCN(TODAY)} · ${weekdayOf(TODAY)}<span class="tz-badge">北京时间</span></p>
-    <p class="hero-cta"><a class="btn" href="subscribe/">订阅日历</a> <a class="btn ghost" href="ics/all.ics" download>下载整站 .ics</a></p>
-  </div>
-  <div class="stats">
-    <div class="stat"><strong>${tvToday}</strong><span>今日剧集</span></div>
-    <div class="stat"><strong>${mvToday}</strong><span>今日上映</span></div>
-    <div class="stat"><strong>${totalTv}</strong><span>收录剧集</span></div>
-    <div class="stat"><strong>${totalMv}</strong><span>收录电影</span></div>
-  </div>
-</section>
+${introBlock({
+    h1: '今晚看什么',
+    sub: `${fmtCN(TODAY)} ${weekdayOf(TODAY)} · 今日 ${todayList.length} 条（剧集 ${tvToday} · 电影 ${mvToday}） · 收录 ${totalTv} 部剧集、${totalMv} 部电影 · 时间均为北京时间`,
+  })}
+${tonightBlock(todayList, './')}
+${ahead.map((d) => chanRow({
+    title: `${fmtShort(d)} <span class="dweek">${weekdayOf(d)}</span>`,
+    rel: relDay(d),
+    meta: `${(byDate.get(d) || []).length} 条`,
+    moreHref: `day/${d}/`,
+    items: byDate.get(d) || [],
+    limit: 14,
+  })).join('')}
+${!ahead.length ? '<p class="muted">今天之后暂时没有排期，可以先看完整月历。</p>' : ''}
 
-${dayBar([TODAY, ...Array.from({ length: 7 }, (_, i) => addDays(TODAY, i + 1))], './')}
-
-${filterBar({ placeholder: '筛选本页排期' })}
-${compareLine('./')}
-<div class="hint-row"><span class="hint">时间均为北京时间 · 按播出日期排列，点击日期查看当天全部条目 · <a href="search/">全站搜索 →</a></span></div>
-
-${todayList.length ? daySection(TODAY, './', { lead: 4 }) : `<section class="dayblock"><div class="dayhead"><h2 class="dhead"><span class="dnum">今天没有排期</span></h2></div><p class="muted">今天没有抓取到播出条目，可以看接下来的排期。</p></section>`}
-
-<h2 class="section-title" data-week-title>接下来一周</h2>
-${fullDays.map((d) => daySection(d, './')).join('')}
-${compactDays.length ? `<div class="week-lines" data-week-lines>${compactDays.map((d) => dayLine(d, './')).join('')}</div>` : ''}
-${!next7.length ? '<p class="muted">暂无数据</p>' : ''}
-
-<p class="more-link" data-more-link><a href="calendar/${monthOf(TODAY)}/">查看完整月历 →</a> <a href="tv/">全部剧集 →</a> <a href="movie/">全部电影 →</a></p>`;
+<p class="more-link"><a href="calendar/${monthOf(TODAY)}/">完整月历 →</a> <a href="tv/">全部剧集 →</a> <a href="movie/">全部电影 →</a> <a href="subscribe/">订阅日历 →</a></p>`;
 
   const siteJsonld = {
     '@context': 'https://schema.org', '@type': 'WebSite',
@@ -1071,7 +1117,7 @@ ${tail.length ? `<div class="cards" data-filterable data-sortable data-more hidd
   pagesIndex.push({ url: `${type}/`, lastmod: GENERATED_DATE, priority: '0.8' });
 }
 
-// platform pages
+// platform page
 function buildPlatforms() {
   const map = new Map();
   for (const e of entries) {
@@ -1079,6 +1125,35 @@ function buildPlatforms() {
     if (!map.has(p)) map.set(p, []);
     map.get(p).push(e);
   }
+  buildPlatformIndex(map);
+  writePlatformPages(map);
+}
+
+// /platform/ — the "by platform" view the homepage switch points at
+function buildPlatformIndex(map) {
+  const rows = [...platformPages].sort((a, b) => (map.get(b)?.length || 0) - (map.get(a)?.length || 0) || a.localeCompare(b));
+  const body = `
+${introBlock({
+    h1: '按平台看排期',
+    sub: `${rows.length} 个平台 · 共 ${entries.length} 条排期 · 时间均为北京时间`,
+    root: '../',
+    view: 'platform',
+  })}
+<div class="plat-grid">
+  ${rows.map((p) => `<a class="plat" href="${platformPageSlug(p)}/"><span>${esc(p)}</span><em>${(map.get(p) || []).length}</em></a>`).join('')}
+</div>
+<p class="more-link"><a href="../calendar/${monthOf(TODAY)}/">完整月历 →</a> <a href="../index.html">回到按日期 →</a></p>`;
+  writePage('platform/', layout({
+    title: '按平台看排期',
+    desc: `按频道与平台浏览剧集更新时间表与院线新片上映排期，共 ${rows.length} 个平台、${entries.length} 条在播条目，时间均为北京时间。`,
+    url: 'platform/',
+    root: '../',
+    body,
+  }));
+  pagesIndex.push({ url: 'platform/', lastmod: GENERATED_DATE, priority: '0.8' });
+}
+
+function writePlatformPages(map) {
   for (const [platform, list] of map) {
     if (!platformPages.has(platform)) continue;
     const slug = platformPageSlug(platform);
@@ -1091,9 +1166,9 @@ function buildPlatforms() {
     const platformDays = [...byDay.keys()].sort();
     const body = `
 <section class="page-head">
-  <p class="crumb"><a href="../../">首页</a> / 平台</p>
+  <p class="crumb"><a href="../../">首页</a> / <a href="../">平台</a></p>
   <h1>${esc(platform)} 播出日历</h1>
-  <p class="muted">共 ${list.length} 条排期 · ${platformDays.length} 个播出日</p>
+  <p class="muted">共 ${list.length} 条排期 · ${platformDays.length} 个播出日 · 时间为北京时间</p>
 </section>
 ${platformDays.map((d) => {
   const dayList = byDay.get(d);
@@ -1102,7 +1177,7 @@ ${platformDays.map((d) => {
     <h2 class="dhead"><a class="dlink" href="../../day/${d}/"><span class="dnum">${fmtShort(d)}</span><span class="dweek">${weekdayOf(d)}</span></a></h2>
     <span class="dcount">${dayList.length} 条</span>
   </div>
-  <div class="cards">${dayList.map((e) => card(e, '../../')).join('')}</div>
+  <div class="strip">${dayList.map((e) => stripTile(e, '../../')).join('')}</div>
 </section>`;
 }).join('')}`;
     writePage(url, layout({
@@ -1559,8 +1634,7 @@ buildDays();
 buildTitles();
 buildTypeIndex('tv');
 buildTypeIndex('movie');
-buildPlatforms();
-buildSubscribe();
+buildPlatforms();buildSubscribe();
 buildFollow();
 buildSearch();
 buildAbout();
