@@ -411,7 +411,7 @@ ${body}
 /* ------------------------------------------------------------------ */
 /* components                                                          */
 /* ------------------------------------------------------------------ */
-function posterBlock(item, root, { eager = false, small = false } = {}) {
+function posterBlock(item, root, { eager = false, small = false, sizes = '(max-width: 30rem) 5.2rem, 4.6rem' } = {}) {
   const remote = item.poster || '';
   // card slots are ~73px wide but the archived poster is 342px: serve a 185px
   // variant to cards and let the browser pick with srcset
@@ -419,7 +419,7 @@ function posterBlock(item, root, { eager = false, small = false } = {}) {
     const srcset = item.localPoster
       ? `${root}${item.localPosterSm} 185w, ${root}${item.localPoster} 342w`
       : '';
-    return `<img class="poster-img" src="${root}${item.localPosterSm}"${srcset ? ` srcset="${srcset}" sizes="(max-width: 30rem) 5.2rem, 4.6rem"` : ''} alt="${esc(item.title)} 海报" width="342" height="513" loading="${eager ? 'eager' : 'lazy'}"${eager ? ' fetchpriority="high"' : ''} decoding="async">`;
+    return `<img class="poster-img" src="${root}${item.localPosterSm}"${srcset ? ` srcset="${srcset}" sizes="${sizes}"` : ''} alt="${esc(item.title)} 海报" width="342" height="513" loading="${eager ? 'eager' : 'lazy'}"${eager ? ' fetchpriority="high"' : ''} decoding="async">`;
   }
   const src = item.localPoster ? `${root}${item.localPoster}` : remote;
   if (src) {
@@ -473,7 +473,7 @@ function stripTile(e, root = './') {
     .filter(Boolean).join(' · ');
   return `<a class="sc" href="${root}${e.url}" data-item data-type="${e.type}" data-key="${e.key}" data-title="${esc((e.title + ' ' + (e.titleAlt || '')).toLowerCase())}">
   <div class="sc-img">
-    ${posterBlock(e, root, { small: true })}
+    ${posterBlock(e, root, { small: true, sizes: '(max-width: 30rem) 6.2rem, (max-width: 48rem) 7.2rem, 8.4rem' })}
     ${e.time ? `<span class="sc-d">${e.time}</span>` : ''}
     ${status ? `<span class="p${e.type === 'movie' ? ' p-mv' : ''}${e.premiere ? ' p-pre' : ''}${e.finale ? ' p-fin' : ''}">${esc(status)}</span>` : ''}
   </div>
