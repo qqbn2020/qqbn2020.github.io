@@ -103,8 +103,15 @@ function epRangeLabel(eps) {
     : `S${pad(first.season)}E${pad(nums[0])} 等${eps.length}集`;
 }
 
+const writtenPages = new Set(); // guards against two routes writing the same URL
+
 function writePage(urlPath, html) {
   const file = urlPath.endsWith('/') ? path.join(DIST, urlPath, 'index.html') : path.join(DIST, urlPath);
+  if (writtenPages.has(file)) {
+    console.error(`::error title=duplicate-page::two routes wrote ${urlPath} in one build (slug collision?)`);
+    process.exit(1);
+  }
+  writtenPages.add(file);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, html);
 }
@@ -255,11 +262,28 @@ const platformPages = new Set();
   for (const [p, n] of counts) if (n >= 3) platformPages.add(p);
 }
 
+// One slug per platform. Two names can slugify to the same string ("BET" / "BET+"),
+// and a collision used to overwrite a whole platform page while keeping both URLs
+// in the sitemap — so later arrivals get a short hash suffix instead.
+const PLATFORM_SLUGS = new Map();
+{
+  const taken = new Set();
+  for (const p of [...platformPages].sort()) {
+    let slug = platformSlug(p);
+    if (taken.has(slug)) slug = `${slug}-${crypto.createHash('sha1').update(p).digest('hex').slice(0, 6)}`;
+    taken.add(slug);
+    PLATFORM_SLUGS.set(p, slug);
+  }
+}
+function platformPageSlug(name) {
+  return PLATFORM_SLUGS.get(name) || platformSlug(name);
+}
+
 function platformLabel(name, root) {
   if (!name) return '';
   const text = esc(name);
   return platformPages.has(name)
-    ? `<a href="${root}platform/${platformSlug(name)}/">${text}</a>`
+    ? `<a href="${root}platform/${platformPageSlug(name)}/">${text}</a>`
     : text;
 }
 
@@ -1057,7 +1081,7 @@ function buildPlatforms() {
   }
   for (const [platform, list] of map) {
     if (!platformPages.has(platform)) continue;
-    const slug = platformSlug(platform);
+    const slug = platformPageSlug(platform);
     const url = `platform/${slug}/`;
     const byDay = new Map();
     for (const e of list) {
@@ -1306,10 +1330,14 @@ function buildSitemap() {
   // files in dist/ (so old URLs still resolve) but are intentionally left out
   // of the index: they are past their useful life for search engines, and this
   // keeps the sitemap bounded at a few hundred URLs instead of growing forever.
-  const urls = pagesIndex
-    .filter(({ url }) => url !== '404.html')
-    .sort((a, b) => a.url.localeCompare(b.url))
-    .map(({ url, lastmod, priority }) => `  <url><loc>${base}/${url}</loc><lastmod>${lastmod}</lastmod><priority>${priority}</priority></url>`)
+  const byUrl = new Map(pagesIndex.map((p) => [p.url, p]));
+  const urls = [...byUrl.keys()]
+    .filter((url) => url !== '404.html')
+    .sort((a, b) => a.localeCompare(b))
+    .map((url) => {
+      const page = byUrl.get(url);
+      return `  <url><loc>${base}/${url}</loc><lastmod>${page.lastmod}</lastmod><priority>${page.priority}</priority></url>`;
+    })
     .join('\n');
   fs.writeFileSync(path.join(DIST, 'sitemap.xml'),
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>`);
@@ -1431,8 +1459,8 @@ function buildPwa() {
     start_url: './',
     scope: './',
     display: 'standalone',
-    background_color: '#f7f8fb',
-    theme_color: '#f7f8fb',
+    background_color: '#fbfbfd',
+    theme_color: '#fbfbfd',
     icons: [
       { src: './assets/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
       { src: './assets/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
@@ -1459,7 +1487,7 @@ function build404() {
 <title>页面不存在 · ${esc(CONFIG.name)}</title>
 <meta name="robots" content="noindex">
 <style>
-body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#f7f8fb;color:#1a1c22;font:15px/1.6 -apple-system,'Segoe UI',Roboto,'PingFang SC','Microsoft YaHei',sans-serif}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#fbfbfd;color:#111621;font:15px/1.6 -apple-system,'Segoe UI',Roboto,'PingFang SC','Microsoft YaHei',sans-serif}
 .box{text-align:center;padding:48px 24px}
 h1{font-size:22px;font-weight:500;margin:16px 0 8px}
 p{color:#5f5e5a;margin:0 0 24px}

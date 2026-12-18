@@ -99,6 +99,10 @@ const htmlFiles = [];
 
 const titles = new Map();
 const descs = new Map();
+// Long titles/descriptions only cost a truncated search snippet, and long show
+// names are unavoidable in the archive — report them, never fail the build.
+const longTitle = [];
+const longDesc = [];
 
 for (const file of htmlFiles) {
   const rel = path.relative(DIR, file).replace(/\\/g, '/');
@@ -109,7 +113,7 @@ for (const file of htmlFiles) {
   if (!hasHead) { /* 404 and search-console verification files */ }
   else if (!t || !t[1].trim()) fail(`${rel}: missing <title>`);
   else {
-    if (t[1].length > 60) fail(`${rel}: <title> is ${t[1].length} chars, over 60`);
+    if (t[1].length > 60) longTitle.push(`${rel} (${t[1].length})`);
     const key = t[1].trim();
     if (titles.has(key)) fail(`duplicate <title> "${key}" in ${rel} and ${titles.get(key)}`);
     else titles.set(key, rel);
@@ -118,7 +122,7 @@ for (const file of htmlFiles) {
   if (!hasHead) { /* see above */ }
   else if (!d) fail(`${rel}: missing meta description`);
   else {
-    if (d[1].length > 160) fail(`${rel}: description is ${d[1].length} chars, over 160`);
+    if (d[1].length > 160) longDesc.push(`${rel} (${d[1].length})`);
     if (!d[1].trim()) fail(`${rel}: empty meta description`);
   }
 
@@ -232,8 +236,14 @@ if (isFile('feed.xml')) {
   }
 }
 
-if (notes.length) for (const n of notes) console.log('note: ' + n);
+if (longTitle.length) {
+  notes.push(`${longTitle.length} pages have a <title> over 60 chars (snippet truncation only) — e.g. ${longTitle.slice(0, 3).join(', ')}`);
+}
+if (longDesc.length) {
+  notes.push(`${longDesc.length} pages have a description over 160 chars (snippet truncation only) — e.g. ${longDesc.slice(0, 3).join(', ')}`);
+}
 
+if (notes.length) for (const n of notes) console.log('note: ' + n);
 if (problems.length) {
   console.error(`check failed (${problems.length}):`);
   for (const p of problems.slice(0, 30)) console.error('  - ' + p);
