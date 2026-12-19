@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-61865-2027-01-04@qqbn2020.github.io
-DTSTAMP:20261218T205242Z
+DTSTAMP:20261219T011956Z
 DTSTART:20270104T010000Z
 DTEND:20270104T020000Z
 SUMMARY:[剧] 倾听心灵 S14E01 第 1 集
@@ -25,56 +25,56 @@ CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-61865-when-calls-the-heart/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-61865-2027-01-10@qqbn2020.github.io
-DTSTAMP:20261218T205242Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+UID:tv-61865-2027-01-11@qqbn2020.github.io
+DTSTAMP:20261219T011956Z
+DTSTART:20270111T010000Z
+DTEND:20270111T020000Z
 SUMMARY:[剧] 倾听心灵 S14E02 第 2 集
-DESCRIPTION:平台：Hallmark Channel / 日期：2027-01-10（北京时间
- ） / 《当呼唤心灵》是根据畅销书作者珍妮特·奥克的一
- 系列著作改编的，讲述了伊丽莎白·撒切尔（Elizabeth Thatc
- her）的迷人故事，她是一位习惯上流社会生活的年轻教
- 师，她在煤矿谷（Coal Valley）接受了她的第一次课堂作业
- ，这是一个煤矿小镇，那里的生活很简单，但是富腾充
- 满挑战。阿比盖尔·斯坦顿，一位妻子和母亲，他的丈夫
- ，矿上的工头，以及其他十几名矿工，刚刚在一次爆炸
- 中丧生。新丧偶的妇女发
+DESCRIPTION:平台：Hallmark Channel / 北京时间：2027-01-11 09:00 / 
+ 《当呼唤心灵》是根据畅销书作者珍妮特·奥克的一系列
+ 著作改编的，讲述了伊丽莎白·撒切尔（Elizabeth Thatcher）
+ 的迷人故事，她是一位习惯上流社会生活的年轻教师，
+ 她在煤矿谷（Coal Valley）接受了她的第一次课堂作业，这
+ 是一个煤矿小镇，那里的生活很简单，但是富腾充满挑
+ 战。阿比盖尔·斯坦顿，一位妻子和母亲，他的丈夫，矿
+ 上的工头，以及其他十几名矿工，刚刚在一次爆炸中丧
+ 生。新丧偶的妇女发
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-61865-when-calls-the-heart/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-61865-2027-01-17@qqbn2020.github.io
-DTSTAMP:20261218T205242Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
+UID:tv-61865-2027-01-18@qqbn2020.github.io
+DTSTAMP:20261219T011956Z
+DTSTART:20270118T010000Z
+DTEND:20270118T020000Z
 SUMMARY:[剧] 倾听心灵 S14E03 第 3 集
-DESCRIPTION:平台：Hallmark Channel / 日期：2027-01-17（北京时间
- ） / 《当呼唤心灵》是根据畅销书作者珍妮特·奥克的一
- 系列著作改编的，讲述了伊丽莎白·撒切尔（Elizabeth Thatc
- her）的迷人故事，她是一位习惯上流社会生活的年轻教
- 师，她在煤矿谷（Coal Valley）接受了她的第一次课堂作业
- ，这是一个煤矿小镇，那里的生活很简单，但是富腾充
- 满挑战。阿比盖尔·斯坦顿，一位妻子和母亲，他的丈夫
- ，矿上的工头，以及其他十几名矿工，刚刚在一次爆炸
- 中丧生。新丧偶的妇女发
+DESCRIPTION:平台：Hallmark Channel / 北京时间：2027-01-18 09:00 / 
+ 《当呼唤心灵》是根据畅销书作者珍妮特·奥克的一系列
+ 著作改编的，讲述了伊丽莎白·撒切尔（Elizabeth Thatcher）
+ 的迷人故事，她是一位习惯上流社会生活的年轻教师，
+ 她在煤矿谷（Coal Valley）接受了她的第一次课堂作业，这
+ 是一个煤矿小镇，那里的生活很简单，但是富腾充满挑
+ 战。阿比盖尔·斯坦顿，一位妻子和母亲，他的丈夫，矿
+ 上的工头，以及其他十几名矿工，刚刚在一次爆炸中丧
+ 生。新丧偶的妇女发
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-61865-when-calls-the-heart/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-61865-2027-01-24@qqbn2020.github.io
-DTSTAMP:20261218T205242Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
+UID:tv-61865-2027-01-25@qqbn2020.github.io
+DTSTAMP:20261219T011956Z
+DTSTART:20270125T010000Z
+DTEND:20270125T020000Z
 SUMMARY:[剧] 倾听心灵 S14E04 第 4 集
-DESCRIPTION:平台：Hallmark Channel / 日期：2027-01-24（北京时间
- ） / 《当呼唤心灵》是根据畅销书作者珍妮特·奥克的一
- 系列著作改编的，讲述了伊丽莎白·撒切尔（Elizabeth Thatc
- her）的迷人故事，她是一位习惯上流社会生活的年轻教
- 师，她在煤矿谷（Coal Valley）接受了她的第一次课堂作业
- ，这是一个煤矿小镇，那里的生活很简单，但是富腾充
- 满挑战。阿比盖尔·斯坦顿，一位妻子和母亲，他的丈夫
- ，矿上的工头，以及其他十几名矿工，刚刚在一次爆炸
- 中丧生。新丧偶的妇女发
+DESCRIPTION:平台：Hallmark Channel / 北京时间：2027-01-25 09:00 / 
+ 《当呼唤心灵》是根据畅销书作者珍妮特·奥克的一系列
+ 著作改编的，讲述了伊丽莎白·撒切尔（Elizabeth Thatcher）
+ 的迷人故事，她是一位习惯上流社会生活的年轻教师，
+ 她在煤矿谷（Coal Valley）接受了她的第一次课堂作业，这
+ 是一个煤矿小镇，那里的生活很简单，但是富腾充满挑
+ 战。阿比盖尔·斯坦顿，一位妻子和母亲，他的丈夫，矿
+ 上的工头，以及其他十几名矿工，刚刚在一次爆炸中丧
+ 生。新丧偶的妇女发
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-61865-when-calls-the-heart/
 END:VEVENT
