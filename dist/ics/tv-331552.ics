@@ -8,28 +8,28 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-331552-2026-12-21@qqbn2020.github.io
-DTSTAMP:20261216T132109Z
+DTSTAMP:20261220T015501Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:[剧] Million Dollar Extreme S09E16 第 16 集
-DESCRIPTION:YouTube｜MDE is Million Dollar Extreme.\n\nMDE is Sam Hyde\, N
- ick Rochefort\, and Charles Carroll. We are three regular XBox LIVE-playin
- g dumbass fucksticks just like you\, but we think that the "culture" you a
- re consuming is pathetic in profound ways that we could fill an entire boo
- k talking about. We wo
+DESCRIPTION:平台：YouTube / 日期：2026-12-21（北京时间） / MDE 
+ is Million Dollar Extreme.\n\nMDE is Sam Hyde\, Nick Rochefort\, and Charl
+ es Carroll. We are three regular XBox LIVE-playing dumbass fucksticks just
+  like you\, but we think that the "culture" you are c
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-331552-million-dollar-extreme/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-331552-2027-01-04@qqbn2020.github.io
-DTSTAMP:20261216T132109Z
+DTSTAMP:20261220T015501Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:[剧] Million Dollar Extreme S09E17 第 17 集
-DESCRIPTION:YouTube｜MDE is Million Dollar Extreme.\n\nMDE is Sam Hyde\, N
- ick Rochefort\, and Charles Carroll. We are three regular XBox LIVE-playin
- g dumbass fucksticks just like you\, but we think that the "culture" you a
- re consuming is pathetic in profound ways that we could fill an entire boo
- k talking about. We wo
+DESCRIPTION:平台：YouTube / 日期：2027-01-04（北京时间） / MDE 
+ is Million Dollar Extreme.\n\nMDE is Sam Hyde\, Nick Rochefort\, and Charl
+ es Carroll. We are three regular XBox LIVE-playing dumbass fucksticks just
+  like you\, but we think that the "culture" you are c
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-331552-million-dollar-extreme/
 END:VEVENT
 END:VCALENDAR

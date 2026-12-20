@@ -7,52 +7,52 @@ X-WR-CALNAME:追剧日历 · 美国试验厨房
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-4591-2026-12-19@qqbn2020.github.io
-DTSTAMP:20261219T130706Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+UID:tv-4591-2026-12-20@qqbn2020.github.io
+DTSTAMP:20261220T015501Z
+DTSTART:20261219T193000Z
+DTEND:20261219T203000Z
 SUMMARY:[剧] 美国试验厨房 S27E11 第 11 集
-DESCRIPTION:平台：PBS / 日期：2026-12-19（北京时间） / 　　
- 美国的测试厨房是一个半小时的烹饪节目，分发给美国
- 的公共电视台，也在加拿大播出。该剧的主持人是库克
- 的插图编辑克里斯托弗·金博尔；该节目和杂志是附属的
- ，该杂志位于马萨诸塞州布鲁克林的测试厨房设施被用
- 作节目的一套。库克画报的母公司波士顿公共出版社，20
- 04年更名为美国的测试厨房。
+DESCRIPTION:平台：PBS / 北京时间：2026-12-20 03:30 / 　　美国
+ 的测试厨房是一个半小时的烹饪节目，分发给美国的公
+ 共电视台，也在加拿大播出。该剧的主持人是库克的插
+ 图编辑克里斯托弗·金博尔；该节目和杂志是附属的，该
+ 杂志位于马萨诸塞州布鲁克林的测试厨房设施被用作节
+ 目的一套。库克画报的母公司波士顿公共出版社，2004年
+ 更名为美国的测试厨房。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-4591-americas-test-kitchen-from-coo
  ks-illustr/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-4591-2026-12-26@qqbn2020.github.io
-DTSTAMP:20261219T130706Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+UID:tv-4591-2026-12-27@qqbn2020.github.io
+DTSTAMP:20261220T015501Z
+DTSTART:20261226T193000Z
+DTEND:20261226T203000Z
 SUMMARY:[剧] 美国试验厨房 S27E12 第 12 集
-DESCRIPTION:平台：PBS / 日期：2026-12-26（北京时间） / 　　
- 美国的测试厨房是一个半小时的烹饪节目，分发给美国
- 的公共电视台，也在加拿大播出。该剧的主持人是库克
- 的插图编辑克里斯托弗·金博尔；该节目和杂志是附属的
- ，该杂志位于马萨诸塞州布鲁克林的测试厨房设施被用
- 作节目的一套。库克画报的母公司波士顿公共出版社，20
- 04年更名为美国的测试厨房。
+DESCRIPTION:平台：PBS / 北京时间：2026-12-27 03:30 / 　　美国
+ 的测试厨房是一个半小时的烹饪节目，分发给美国的公
+ 共电视台，也在加拿大播出。该剧的主持人是库克的插
+ 图编辑克里斯托弗·金博尔；该节目和杂志是附属的，该
+ 杂志位于马萨诸塞州布鲁克林的测试厨房设施被用作节
+ 目的一套。库克画报的母公司波士顿公共出版社，2004年
+ 更名为美国的测试厨房。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-4591-americas-test-kitchen-from-coo
  ks-illustr/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-4591-2027-01-02@qqbn2020.github.io
-DTSTAMP:20261219T130706Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
+UID:tv-4591-2027-01-03@qqbn2020.github.io
+DTSTAMP:20261220T015501Z
+DTSTART:20270102T193000Z
+DTEND:20270102T203000Z
 SUMMARY:[剧] 美国试验厨房 S27E13 第 13 集
-DESCRIPTION:平台：PBS / 日期：2027-01-02（北京时间） / 　　
- 美国的测试厨房是一个半小时的烹饪节目，分发给美国
- 的公共电视台，也在加拿大播出。该剧的主持人是库克
- 的插图编辑克里斯托弗·金博尔；该节目和杂志是附属的
- ，该杂志位于马萨诸塞州布鲁克林的测试厨房设施被用
- 作节目的一套。库克画报的母公司波士顿公共出版社，20
- 04年更名为美国的测试厨房。
+DESCRIPTION:平台：PBS / 北京时间：2027-01-03 03:30 / 　　美国
+ 的测试厨房是一个半小时的烹饪节目，分发给美国的公
+ 共电视台，也在加拿大播出。该剧的主持人是库克的插
+ 图编辑克里斯托弗·金博尔；该节目和杂志是附属的，该
+ 杂志位于马萨诸塞州布鲁克林的测试厨房设施被用作节
+ 目的一套。库克画报的母公司波士顿公共出版社，2004年
+ 更名为美国的测试厨房。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-4591-americas-test-kitchen-from-coo
  ks-illustr/

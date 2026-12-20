@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · 捕雨者
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:mv-1692422@qqbn2020.github.io
+DTSTAMP:20261220T015501Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[电影] 捕雨者
+DESCRIPTION:平台：院线 / 日期：2026-12-18（北京时间） / 改
+ 编自导演米凯莱·菲亚斯卡里斯于2018年执导的同名短片
+ 。伦敦摄影师迈尔斯沉迷于偷拍陌生人的阴暗肖像，并
+ 以“捕雨者”为名在社交网络上走红。直到他发现一名
+ 神秘女子频频出现在自己的照片中，甚至开始跟踪自己
+ 。随着事业、名誉和生活接连遭到破坏，迈尔斯陷入偏
+ 执，执着于揭开女子的真实身份与目的。
+CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1692422-rain-catcher/
+END:VEVENT
+END:VCALENDAR

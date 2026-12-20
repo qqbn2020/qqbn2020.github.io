@@ -7,12 +7,12 @@ X-WR-CALNAME:追剧日历 · Chibiverse
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-205683-2027-01-09@qqbn2020.github.io
-DTSTAMP:20261219T045014Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+UID:tv-205683-2026-12-19@qqbn2020.github.io
+DTSTAMP:20261220T015501Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
 SUMMARY:[剧] Chibiverse S05E01 第 1 集
-DESCRIPTION:平台：Disney XD / 日期：2027-01-09（北京时间） / Jo
+DESCRIPTION:平台：Disney XD / 日期：2026-12-19（北京时间） / Jo
  in your fan-favorite Disney Branded Television characters as they host a s
  howcase to celebrate their wild Chibi Tiny Tales adventures\, including Ph
  ineas and Ferb\, Cricket Green\, Anne Boonchuy\, Molly

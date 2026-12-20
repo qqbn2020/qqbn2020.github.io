@@ -7,21 +7,8 @@ X-WR-CALNAME:追剧日历 · The Golden Life
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-313137-2026-12-16@qqbn2020.github.io
-DTSTAMP:20261219T130706Z
-DTSTART:20261216T030000Z
-DTEND:20261216T040000Z
-SUMMARY:[剧] The Golden Life S01E09 第 9 集
-DESCRIPTION:平台：E! / 北京时间：2026-12-16 11:00 / Bound by decade
- s of shared history\, fallouts and friendship\, this fan-favorite group of
-  New Yorkers are starting fresh together in the Sunshine State. In this ne
- w ‘golden’ era of life\, the longtime fr
-CATEGORIES:剧集
-URL:https://qqbn2020.github.io/title/tv-313137-the-golden-life/
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-313137-2026-12-23@qqbn2020.github.io
-DTSTAMP:20261219T130706Z
+DTSTAMP:20261220T015501Z
 DTSTART:20261223T030000Z
 DTEND:20261223T040000Z
 SUMMARY:[剧] The Golden Life S01E10 第 10 集

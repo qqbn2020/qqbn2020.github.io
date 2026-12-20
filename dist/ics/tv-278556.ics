@@ -7,21 +7,8 @@ X-WR-CALNAME:追剧日历 · Weather Hunters
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-278556-2026-12-16@qqbn2020.github.io
-DTSTAMP:20261219T130706Z
-DTSTART:20261216T123000Z
-DTEND:20261216T130000Z
-SUMMARY:[剧] Weather Hunters S01E24 The Hunter Family Trees
-DESCRIPTION:平台：PBS Kids / 北京时间：2026-12-16 20:30 / Weather H
- unters entertains and educates kids about the impact weather has on our da
- ily lives\, and inspires young kids to pursue a future in STEM. Understand
- ing that representation in the media matters
-CATEGORIES:剧集
-URL:https://qqbn2020.github.io/title/tv-278556-weather-hunters/
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-278556-2027-01-19@qqbn2020.github.io
-DTSTAMP:20261219T130706Z
+DTSTAMP:20261220T015501Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:[剧] Weather Hunters S02E01 第 1 集
