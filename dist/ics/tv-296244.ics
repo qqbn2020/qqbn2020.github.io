@@ -8,21 +8,19 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-296244-2026-12-18@qqbn2020.github.io
-DTSTAMP:20261220T015501Z
+DTSTAMP:20261220T045046Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:[剧] 弗里斯科之王 S01E01–E02 本日上线 2 集
 DESCRIPTION:平台：Paramount+ / 日期：2026-12-18（北京时间） / 
- 新奥尔良黑帮分子小拉塞尔·李·华盛顿来到德克萨斯州
- 弗里斯科，在那里，他凭借一个雄心勃勃的门徒、一个
- 忠诚的司机和一个不断壮大的古怪合作伙伴网络，将小
- 生意发展成了大生意。
+ 身无分文、遭人追捕的李·华盛顿向昔日搭档德怀特求助
+ 。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-296244-frisco-king/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-296244-2026-12-25@qqbn2020.github.io
-DTSTAMP:20261220T015501Z
+DTSTAMP:20261220T045046Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[剧] 弗里斯科之王 S01E03 第 3 集
@@ -30,13 +28,13 @@ DESCRIPTION:平台：Paramount+ / 日期：2026-12-25（北京时间） /
  新奥尔良黑帮分子小拉塞尔·李·华盛顿来到德克萨斯州
  弗里斯科，在那里，他凭借一个雄心勃勃的门徒、一个
  忠诚的司机和一个不断壮大的古怪合作伙伴网络，将小
- 生意发展成了大生意。
+ 生意发展成了大生意。《塔尔萨之王》衍生剧集。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-296244-frisco-king/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-296244-2027-01-01@qqbn2020.github.io
-DTSTAMP:20261220T015501Z
+DTSTAMP:20261220T045046Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:[剧] 弗里斯科之王 S01E04 第 4 集
@@ -44,13 +42,13 @@ DESCRIPTION:平台：Paramount+ / 日期：2027-01-01（北京时间） /
  新奥尔良黑帮分子小拉塞尔·李·华盛顿来到德克萨斯州
  弗里斯科，在那里，他凭借一个雄心勃勃的门徒、一个
  忠诚的司机和一个不断壮大的古怪合作伙伴网络，将小
- 生意发展成了大生意。
+ 生意发展成了大生意。《塔尔萨之王》衍生剧集。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-296244-frisco-king/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-296244-2027-01-08@qqbn2020.github.io
-DTSTAMP:20261220T015501Z
+DTSTAMP:20261220T045046Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:[剧] 弗里斯科之王 S01E05 第 5 集
@@ -58,13 +56,13 @@ DESCRIPTION:平台：Paramount+ / 日期：2027-01-08（北京时间） /
  新奥尔良黑帮分子小拉塞尔·李·华盛顿来到德克萨斯州
  弗里斯科，在那里，他凭借一个雄心勃勃的门徒、一个
  忠诚的司机和一个不断壮大的古怪合作伙伴网络，将小
- 生意发展成了大生意。
+ 生意发展成了大生意。《塔尔萨之王》衍生剧集。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-296244-frisco-king/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-296244-2027-01-15@qqbn2020.github.io
-DTSTAMP:20261220T015501Z
+DTSTAMP:20261220T045046Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:[剧] 弗里斯科之王 S01E06 第 6 集
@@ -72,13 +70,13 @@ DESCRIPTION:平台：Paramount+ / 日期：2027-01-15（北京时间） /
  新奥尔良黑帮分子小拉塞尔·李·华盛顿来到德克萨斯州
  弗里斯科，在那里，他凭借一个雄心勃勃的门徒、一个
  忠诚的司机和一个不断壮大的古怪合作伙伴网络，将小
- 生意发展成了大生意。
+ 生意发展成了大生意。《塔尔萨之王》衍生剧集。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-296244-frisco-king/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-296244-2027-01-22@qqbn2020.github.io
-DTSTAMP:20261220T015501Z
+DTSTAMP:20261220T045046Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:[剧] 弗里斯科之王 S01E07 第 7 集
@@ -86,13 +84,13 @@ DESCRIPTION:平台：Paramount+ / 日期：2027-01-22（北京时间） /
  新奥尔良黑帮分子小拉塞尔·李·华盛顿来到德克萨斯州
  弗里斯科，在那里，他凭借一个雄心勃勃的门徒、一个
  忠诚的司机和一个不断壮大的古怪合作伙伴网络，将小
- 生意发展成了大生意。
+ 生意发展成了大生意。《塔尔萨之王》衍生剧集。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-296244-frisco-king/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-296244-2027-01-29@qqbn2020.github.io
-DTSTAMP:20261220T015501Z
+DTSTAMP:20261220T045046Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:[剧] 弗里斯科之王 S01E08 第 8 集
@@ -100,7 +98,7 @@ DESCRIPTION:平台：Paramount+ / 日期：2027-01-29（北京时间） /
  新奥尔良黑帮分子小拉塞尔·李·华盛顿来到德克萨斯州
  弗里斯科，在那里，他凭借一个雄心勃勃的门徒、一个
  忠诚的司机和一个不断壮大的古怪合作伙伴网络，将小
- 生意发展成了大生意。
+ 生意发展成了大生意。《塔尔萨之王》衍生剧集。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-296244-frisco-king/
 END:VEVENT
