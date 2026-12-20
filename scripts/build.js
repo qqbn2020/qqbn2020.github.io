@@ -948,7 +948,13 @@ function buildTitles() {
   }
   for (const t of titles.values()) {
     const list = entriesByKey.get(t.key) || [];
-    if (!list.length) continue;
+    // Always emit a detail page, even when no episode survives the CN window.
+    // fetch.js widens the US-date query window by a day on each side, while
+    // build.js clips to the exact 北京时间 window — so a show can be fetched
+    // with metadata but end up with zero in-window entries. The tv index,
+    // related recommendations, search.json and previously archived pages all
+    // link to these titles; skipping their page left dangling links that made
+    // `check.js` fail on every later build (permanently, since archives persist).
     const next = nextByKey.get(t.key) || list[list.length - 1];
     const isMovie = t.type === 'movie';
     const jsonld = [{
@@ -1017,7 +1023,7 @@ function buildTitles() {
     </div>
     <p class="overview">${esc(t.overview || '暂无简介。')}</p>
     <div class="actions">
-      <a class="btn" href="../../ics/${t.key}.ics" download>下载日历 (.ics)</a>
+      ${list.length ? `<a class="btn" href="../../ics/${t.key}.ics" download>下载日历 (.ics)</a>` : ''}
       <button class="btn ghost star-btn" ${followAttrs} aria-pressed="false">☆ 收藏</button>
       <button class="btn ghost" data-share data-url="${esc(shareUrl)}" data-title="${esc(t.title)}">分享</button>
       ${t.homepage ? `<a class="btn ghost" href="${esc(t.homepage)}" target="_blank" rel="noopener nofollow">TMDB</a>` : ''}
@@ -1027,7 +1033,7 @@ function buildTitles() {
 
 <h2 class="section-title">${isMovie ? '上映信息' : '播出记录'}<span class="section-note">北京时间</span></h2>
 <div class="schedule">
-  ${list.map((e) => `<div class="row" data-item data-type="${e.type}" data-title="${esc((e.title + ' ' + (e.epTitle || '')).toLowerCase())}">
+  ${list.length ? list.map((e) => `<div class="row" data-item data-type="${e.type}" data-title="${esc((e.title + ' ' + (e.epTitle || '')).toLowerCase())}">
     <a class="row-date" href="../../day/${e.date}/">${fmtShort(e.date)}<em>${weekdayOf(e.date)}</em></a>
     <div class="row-main">
       <span class="row-sub">${esc(e.type === 'movie' ? '院线上映' : e.sub)}${e.time ? ` · ${e.time}` : ''}</span>
@@ -1035,7 +1041,7 @@ function buildTitles() {
     </div>
     <span class="row-status">${statusTags(e)}</span>
     <span class="row-rel">${relDay(e.date)}</span>
-  </div>`).join('')}
+  </div>`).join('') : `<p class="muted">当前日历范围内暂无${isMovie ? '上映' : '播出'}安排，可先收藏并用日历订阅关注后续更新。</p>`}
 </div>
 ${next ? `<p class="next-hint">${next.date >= TODAY ? '下一次：' : '最近一次：'}${fmtCN(next.date)}（${weekdayOf(next.date)}${next.time ? ' ' + next.time : ''}）</p>` : ''}
 ${related.length ? `<h2 class="section-title">更多${isMovie ? '电影' : '剧集'}</h2>
