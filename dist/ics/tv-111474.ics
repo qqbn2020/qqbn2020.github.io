@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · 盖比的娃娃屋
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-111474-2027-02-01@qqbn2020.github.io
+DTSTAMP:20261220T171153Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[剧] 盖比的娃娃屋 S15E01 第 1 集
+DESCRIPTION:平台：Netflix / 日期：2027-02-01（北京时间） / 可
+ 爱的猫咪、古怪的技能和多彩的魔法！加入猫咪爱好者
+ 盖比和她的朋友猫熊喵，与他们一起踏上动画冒险之旅
+ 。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-111474-gabbys-dollhouse/
+END:VEVENT
+END:VCALENDAR

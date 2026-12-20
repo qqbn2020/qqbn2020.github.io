@@ -7,21 +7,8 @@ X-WR-CALNAME:追剧日历 · Alaska State Troopers
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-35086-2026-12-17@qqbn2020.github.io
-DTSTAMP:20261220T131112Z
-DTSTART:20261217T020000Z
-DTEND:20261217T030000Z
-SUMMARY:[剧] Alaska State Troopers S10E07 第 7 集
-DESCRIPTION:平台：National Geographic / 北京时间：2026-12-17 10:00 
- / They are the first line of defense on the last frontier\, the roughly 40
- 0 state troopers who patrol the rugged and unforgiving terrain of America
- ’s largest state — Alaska. One of the toughest law enfor
-CATEGORIES:剧集
-URL:https://qqbn2020.github.io/title/tv-35086-alaska-state-troopers/
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-35086-2026-12-24@qqbn2020.github.io
-DTSTAMP:20261220T131112Z
+DTSTAMP:20261220T171153Z
 DTSTART:20261224T020000Z
 DTEND:20261224T030000Z
 SUMMARY:[剧] Alaska State Troopers S10E08 第 8 集
@@ -34,7 +21,7 @@ URL:https://qqbn2020.github.io/title/tv-35086-alaska-state-troopers/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-35086-2027-01-07@qqbn2020.github.io
-DTSTAMP:20261220T131112Z
+DTSTAMP:20261220T171153Z
 DTSTART:20270107T020000Z
 DTEND:20270107T030000Z
 SUMMARY:[剧] Alaska State Troopers S09E09 Wild Justice
@@ -47,7 +34,7 @@ URL:https://qqbn2020.github.io/title/tv-35086-alaska-state-troopers/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-35086-2027-01-14@qqbn2020.github.io
-DTSTAMP:20261220T131112Z
+DTSTAMP:20261220T171153Z
 DTSTART:20270114T020000Z
 DTEND:20270114T030000Z
 SUMMARY:[剧] Alaska State Troopers S09E10 The Longest Day
@@ -60,7 +47,7 @@ URL:https://qqbn2020.github.io/title/tv-35086-alaska-state-troopers/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-35086-2027-01-21@qqbn2020.github.io
-DTSTAMP:20261220T131112Z
+DTSTAMP:20261220T171153Z
 DTSTART:20270121T020000Z
 DTEND:20270121T030000Z
 SUMMARY:[剧] Alaska State Troopers S09E11 In Full Pursuit
@@ -73,7 +60,7 @@ URL:https://qqbn2020.github.io/title/tv-35086-alaska-state-troopers/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-35086-2027-01-28@qqbn2020.github.io
-DTSTAMP:20261220T131112Z
+DTSTAMP:20261220T171153Z
 DTSTART:20270128T020000Z
 DTEND:20270128T030000Z
 SUMMARY:[剧] Alaska State Troopers S09E12 Disputes & Disorder

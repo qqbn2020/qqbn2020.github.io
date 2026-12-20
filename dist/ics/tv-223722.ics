@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Mystery Files
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-223722-2027-01-21@qqbn2020.github.io
+DTSTAMP:20261220T171153Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:[剧] Mystery Files S06E01 第 1 集
+DESCRIPTION:平台：YouTube / 日期：2027-01-21（北京时间） / Have
+  you ever found yourself on a Wikipedia deep dive on the weird side of the
+  internet? In this show\, weird thing enthusiasts Ryan and Shane take turn
+ s presenting their latest fascinations to each ot
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-223722-mystery-files/
+END:VEVENT
+END:VCALENDAR

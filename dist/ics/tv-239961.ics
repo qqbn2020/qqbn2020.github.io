@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Prosecuting Evil with Kelly Siegler
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-239961-2026-12-19@qqbn2020.github.io
+DTSTAMP:20261220T171153Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:[剧] Prosecuting Evil with Kelly Siegler S03E10 第 10 集
+DESCRIPTION:平台：Oxygen / 日期：2026-12-19（北京时间） / A tru
+ e-crime series examining the most shocking murder investigations and tough
+ est trials in Texas history - all told with Kelly's unique insight and unp
+ aralleled access. As Chief of Special Crimes in
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-239961-prosecuting-evil-with-kelly-
+ siegler/
+END:VEVENT
+END:VCALENDAR

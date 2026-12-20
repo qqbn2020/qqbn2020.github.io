@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · C.C.C.C.: Live at Club Lower Links October 13t
+ h\, 1992
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:mv-1072643@qqbn2020.github.io
+DTSTAMP:20261220T171153Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[电影] C.C.C.C.: Live at Club Lower Links October 13th\, 1992
+DESCRIPTION:平台：院线 / 日期：2027-02-01（北京时间）
+CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1072643-c-c-c-c-live-at-club-lower-
+ links-october/
+END:VEVENT
+END:VCALENDAR

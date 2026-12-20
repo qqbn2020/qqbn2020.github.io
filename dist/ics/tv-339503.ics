@@ -7,12 +7,12 @@ X-WR-CALNAME:追剧日历 · The Circle
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-339503-2026-12-17@qqbn2020.github.io
-DTSTAMP:20261220T131112Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:[剧] The Circle S01E15 第 15 集
-DESCRIPTION:平台：Hulu / 日期：2026-12-17（北京时间） / This so
+UID:tv-339503-2026-12-18@qqbn2020.github.io
+DTSTAMP:20261220T171153Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[剧] The Circle S01E16 第 16 集
+DESCRIPTION:平台：Hulu / 日期：2026-12-18（北京时间） / This so
  cial experiment brings together everyday players and celebrities to compet
  e side by side in a game of popularity where identity is ever-changing\, a
  nd anyone can be anyone. Filmed in real time\, 

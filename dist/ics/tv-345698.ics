@@ -8,14 +8,14 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-345698-2027-01-15@qqbn2020.github.io
-DTSTAMP:20261220T131112Z
+DTSTAMP:20261220T171153Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:[剧] Nayi Manzil (TV Series) S01E03 第 3 集
-DESCRIPTION:平台：Prime Video / 日期：2027-01-15（北京时间） / 
- In Pakistan's fast-growing tech world\, ambitious entrepreneurs pursue suc
- cess through startups\, innovation\, and investment while facing fierce co
- mpetition\, financial risks\, betrayal\, and corporate riv
+DESCRIPTION:平台：Netflix / 日期：2027-01-15（北京时间） / In P
+ akistan's fast-growing tech world\, ambitious entrepreneurs pursue success
+  through startups\, innovation\, and investment while facing fierce compet
+ ition\, financial risks\, betrayal\, and corporate riv
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-345698-nayi-manzil-tv-series/
 END:VEVENT

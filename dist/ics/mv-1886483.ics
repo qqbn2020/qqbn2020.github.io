@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · 94th Annual Hollywood Christmas Parade
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:mv-1886483@qqbn2020.github.io
+DTSTAMP:20261220T171153Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[电影] 94th Annual Hollywood Christmas Parade
+DESCRIPTION:平台：院线 / 日期：2026-12-18（北京时间）
+CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1886483-94th-annual-hollywood-chris
+ tmas-parade/
+END:VEVENT
+END:VCALENDAR
