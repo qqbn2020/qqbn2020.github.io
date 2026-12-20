@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · 价格合理
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-2051-2026-12-17@qqbn2020.github.io
+DTSTAMP:20261220T090133Z
+DTSTART:20261216T160000Z
+DTEND:20261216T163700Z
+SUMMARY:[剧] 价格合理 S55E61 第 61 集
+DESCRIPTION:平台：CBS / 北京时间：2026-12-17 00:00 / "Come on down!
+ " The Price Is Right features a wide variety of games and contests with th
+ e same basic challenge: Guess the prices of everyday (or not-quite-everyda
+ y) retail items. 
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-2051-the-price-is-right/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2051-2026-12-18@qqbn2020.github.io
+DTSTAMP:20261220T090133Z
+DTSTART:20261217T160000Z
+DTEND:20261217T163700Z
+SUMMARY:[剧] 价格合理 S55E62 第 62 集
+DESCRIPTION:平台：CBS / 北京时间：2026-12-18 00:00 / "Come on down!
+ " The Price Is Right features a wide variety of games and contests with th
+ e same basic challenge: Guess the prices of everyday (or not-quite-everyda
+ y) retail items. 
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-2051-the-price-is-right/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2051-2026-12-19@qqbn2020.github.io
+DTSTAMP:20261220T090133Z
+DTSTART:20261218T160000Z
+DTEND:20261218T163700Z
+SUMMARY:[剧] 价格合理 S55E63 第 63 集
+DESCRIPTION:平台：CBS / 北京时间：2026-12-19 00:00 / "Come on down!
+ " The Price Is Right features a wide variety of games and contests with th
+ e same basic challenge: Guess the prices of everyday (or not-quite-everyda
+ y) retail items. 
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-2051-the-price-is-right/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2051-2026-12-22@qqbn2020.github.io
+DTSTAMP:20261220T090133Z
+DTSTART:20261221T160000Z
+DTEND:20261221T163700Z
+SUMMARY:[剧] 价格合理 S55E64 第 64 集
+DESCRIPTION:平台：CBS / 北京时间：2026-12-22 00:00 / "Come on down!
+ " The Price Is Right features a wide variety of games and contests with th
+ e same basic challenge: Guess the prices of everyday (or not-quite-everyda
+ y) retail items. 
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-2051-the-price-is-right/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2051-2026-12-23@qqbn2020.github.io
+DTSTAMP:20261220T090133Z
+DTSTART:20261222T160000Z
+DTEND:20261222T163700Z
+SUMMARY:[剧] 价格合理 S55E65 第 65 集
+DESCRIPTION:平台：CBS / 北京时间：2026-12-23 00:00 / "Come on down!
+ " The Price Is Right features a wide variety of games and contests with th
+ e same basic challenge: Guess the prices of everyday (or not-quite-everyda
+ y) retail items. 
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-2051-the-price-is-right/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2051-2026-12-24@qqbn2020.github.io
+DTSTAMP:20261220T090133Z
+DTSTART:20261223T160000Z
+DTEND:20261223T170000Z
+SUMMARY:[剧] 价格合理 S2026E195 Wed\, Dec 23\, 2026
+DESCRIPTION:平台：CBS / 北京时间：2026-12-24 00:00 / "Come on down!
+ " The Price Is Right features a wide variety of games and contests with th
+ e same basic challenge: Guess the prices of everyday (or not-quite-everyda
+ y) retail items. 
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-2051-the-price-is-right/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2051-2026-12-25@qqbn2020.github.io
+DTSTAMP:20261220T090133Z
+DTSTART:20261224T160000Z
+DTEND:20261224T170000Z
+SUMMARY:[剧] 价格合理 S2026E196 Thu\, Dec 24\, 2026
+DESCRIPTION:平台：CBS / 北京时间：2026-12-25 00:00 / "Come on down!
+ " The Price Is Right features a wide variety of games and contests with th
+ e same basic challenge: Guess the prices of everyday (or not-quite-everyda
+ y) retail items. 
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-2051-the-price-is-right/
+END:VEVENT
+END:VCALENDAR
