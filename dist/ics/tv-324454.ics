@@ -7,13 +7,51 @@ X-WR-CALNAME:追剧日历 · Late Night Law
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-324454-2026-12-13@qqbn2020.github.io
-DTSTAMP:20261216T132109Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:[剧] Late Night Law S03E10 第 10 集
-DESCRIPTION:A&E｜Ride with officers across America as they face dangers an
- d decisions that define the night shift.
+UID:tv-324454-2026-12-21@qqbn2020.github.io
+DTSTAMP:20261221T132720Z
+DTSTART:20261221T020000Z
+DTEND:20261221T030000Z
+SUMMARY:[剧] Late Night Law S04E03–E04 本日上线 2 集
+DESCRIPTION:平台：A&E / 北京时间：2026-12-21 10:00 / Ride with offi
+ cers across America as they face dangers and decisions that define the nig
+ ht shift.
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-324454-late-night-law/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-324454-2026-12-28@qqbn2020.github.io
+DTSTAMP:20261221T132720Z
+DTSTART:20261228T020000Z
+DTEND:20261228T030000Z
+SUMMARY:[剧] Late Night Law S04E05 Slow Chase
+DESCRIPTION:平台：A&E / 北京时间：2026-12-28 10:00 / Ride with offi
+ cers across America as they face dangers and decisions that define the nig
+ ht shift.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-324454-late-night-law/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-324454-2027-01-04@qqbn2020.github.io
+DTSTAMP:20261221T132720Z
+DTSTART:20270104T020000Z
+DTEND:20270104T030000Z
+SUMMARY:[剧] Late Night Law S04E07 Rent Money
+DESCRIPTION:平台：A&E / 北京时间：2027-01-04 10:00 / Ride with offi
+ cers across America as they face dangers and decisions that define the nig
+ ht shift.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-324454-late-night-law/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-324454-2027-01-11@qqbn2020.github.io
+DTSTAMP:20261221T132720Z
+DTSTART:20270111T020000Z
+DTEND:20270111T030000Z
+SUMMARY:[剧] Late Night Law S04E09 The Moth Man Commeth
+DESCRIPTION:平台：A&E / 北京时间：2027-01-11 10:00 / Ride with offi
+ cers across America as they face dangers and decisions that define the nig
+ ht shift.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-324454-late-night-law/
 END:VEVENT
 END:VCALENDAR

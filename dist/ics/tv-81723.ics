@@ -8,14 +8,13 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-81723-2026-12-21@qqbn2020.github.io
-DTSTAMP:20261221T091813Z
+DTSTAMP:20261221T132720Z
 DTSTART:20261221T020000Z
-DTEND:20261221T030000Z
-SUMMARY:[剧] 镀金时代 S04E08 第 8 集
-DESCRIPTION:平台：HBO / 北京时间：2026-12-21 10:00 / 年轻的玛
- 丽安·布鲁克从宾州乡下搬到纽约继承大量遗产的姑姑家
- ，并不经意地被卷入了姑姑与富豪邻居的镀金时代社交
- 争斗中。
+DTEND:20261221T025700Z
+SUMMARY:[剧] 镀金时代 S04E08 打破玻璃
+DESCRIPTION:平台：HBO / 北京时间：2026-12-21 10:00 / 乔治成功
+ 引起约翰洛克菲勒的注意。佩吉对自己的选择感到焦虑
+ 不已，而玛丽安不在则让两个家庭陷入混乱。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-81723-the-gilded-age/
 END:VEVENT
