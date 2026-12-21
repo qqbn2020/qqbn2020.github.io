@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · 汪汪队立大功
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-57532-2026-12-18@qqbn2020.github.io
+DTSTAMP:20261221T014733Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[剧] 汪汪队立大功 S14E21–E22 本日上线 2 集
+DESCRIPTION:平台：Nickelodeon / 日期：2026-12-18（北京时间） / 
+ 精通科技的10岁男孩Ryder在拯救了6条小狗之后，将他们训
+ 练成了一组本领高强的狗狗巡逻队。每个小狗都性格鲜
+ 明，也各有特长。斑点狗Marshall擅长火中急救；斗牛犬Rub
+ ble精通工程机械；牧羊犬Chase是个超级特工；混血儿Rocky
+ 是个维修能手；拉布拉多犬Zuma最熟悉水中救援；而可卡
+ 颇犬Skye掌握着各种航空技术。拥有这么多解决问题的能
+ 力，再加上Ryder提供的炫酷装备支持，不管遇到多么困
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-57532-paw-patrol/
+END:VEVENT
+END:VCALENDAR

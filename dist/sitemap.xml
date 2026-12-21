@@ -53,6 +53,7 @@
   <url><loc>https://qqbn2020.github.io/index.html</loc><lastmod>2026-12-21</lastmod><priority>1.0</priority></url>
   <url><loc>https://qqbn2020.github.io/movie/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://qqbn2020.github.io/platform/5/</loc><lastmod>2026-12-21</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/a-e/</loc><lastmod>2026-12-21</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/abc/</loc><lastmod>2026-12-18</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/amc/</loc><lastmod>2026-12-18</lastmod><priority>0.5</priority></url>
@@ -67,7 +68,7 @@
   <url><loc>https://qqbn2020.github.io/platform/dropout/</loc><lastmod>2026-12-18</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/food-network/</loc><lastmod>2026-12-21</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/fox-sports-sun/</loc><lastmod>2026-12-18</lastmod><priority>0.5</priority></url>
-  <url><loc>https://qqbn2020.github.io/platform/fox/</loc><lastmod>2026-12-20</lastmod><priority>0.5</priority></url>
+  <url><loc>https://qqbn2020.github.io/platform/fox/</loc><lastmod>2026-12-21</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/hallmark-channel/</loc><lastmod>2026-12-21</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/hbo/</loc><lastmod>2026-12-21</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/hgtv/</loc><lastmod>2026-12-19</lastmod><priority>0.5</priority></url>
@@ -79,7 +80,6 @@
   <url><loc>https://qqbn2020.github.io/platform/national-geographic/</loc><lastmod>2026-12-21</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/nbc/</loc><lastmod>2026-12-21</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/netflix/</loc><lastmod>2026-12-21</lastmod><priority>0.5</priority></url>
-  <url><loc>https://qqbn2020.github.io/platform/oxygen/</loc><lastmod>2026-12-21</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/paramount-with-showtime/</loc><lastmod>2026-12-18</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/paramount/</loc><lastmod>2026-12-18</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/platform/pbs/</loc><lastmod>2026-12-21</lastmod><priority>0.5</priority></url>
@@ -98,120 +98,120 @@
   <url><loc>https://qqbn2020.github.io/platform/zeus-network/</loc><lastmod>2026-12-18</lastmod><priority>0.5</priority></url>
   <url><loc>https://qqbn2020.github.io/subscribe/</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1003596-avengers-doomsday/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1029639-billy-knight/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1029639-billy-knight/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1072643-c-c-c-c-live-at-club-lower-links-october/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1075981-visitation/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1091227-hurricanna/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1096831-maserati-the-brothers/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1124006-lords-of-war/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1145110-x/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1075981-visitation/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1091227-hurricanna/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1096831-maserati-the-brothers/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1124006-lords-of-war/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1145110-x/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1151265-la-fille-dans-les-nuages/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1154730-la-gradiva/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1170608-dune-part-three/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1175410-the-raven-of-baltimore-city/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1206628-the-third-parent/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1211005-vindicta/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1206628-the-third-parent/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1211005-vindicta/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1214368-x/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1260649-jumanji-open-world/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1286030-apophis-2029/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1288248-tr-ebadour/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1288248-tr-ebadour/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1300926-the-angry-birds-movie-3/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1372443-mr-irrelevant/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1378746-kristallnacht/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1380163-pendulum/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1372443-mr-irrelevant/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1378746-kristallnacht/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1380163-pendulum/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1416153-prodigal-son/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1421903-werwulf/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1421903-werwulf/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1424261-uk-holiday/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1425472-the-rescue/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1437981-les-braves/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1425472-the-rescue/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1437981-les-braves/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1439881-imposters/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1440769-the-beekeeper-2/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1442761-slayground/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1443069-3xhel/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1450771-ahora-me-ves-de-nicol-s-de-jes-s/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1443069-3xhel/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1450771-ahora-me-ves-de-nicol-s-de-jes-s/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1450980-fing/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1451238-drag/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1451238-drag/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1492198-artificial/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1494621-x/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1494621-x/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1500774-ugly-cry/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1505506-rocky-wake/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1518403-air-bud-returns/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1520592-river/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1544948-holy-father/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1560850-full-moon-rising-the-charles-band-story/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1563588-hangar-rojo/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1563758-the-panic/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1570703-80-for-80/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1591675-x/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1601885-x/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1520592-river/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1544948-holy-father/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1560850-full-moon-rising-the-charles-band-story/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1563588-hangar-rojo/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1563758-the-panic/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1570703-80-for-80/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1591675-x/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1601885-x/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1616344-american-dollhouse/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1625783-relentless/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1625783-relentless/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1630464-clarissa/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1632665-12/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1645468-catching-pinecones/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1648927-frost-uten-sn-og-is/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1648927-frost-uten-sn-og-is/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1666544-without-a-trace/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1666864-x/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1673392-the-selling-stage/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1676466-full-circle-the-first-all-black-everest-/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1666864-x/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1673392-the-selling-stage/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1676466-full-circle-the-first-all-black-everest-/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1686715-bleeders/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1692422-rain-catcher/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1702398-limerence/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1711282-wyrdo/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1712229-palimpseste/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1702398-limerence/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1711282-wyrdo/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1712229-palimpseste/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1714880-she-saw-us/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1726370-the-greatest-showdown/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1727718-captain-bonanza/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1731654-hunters-moon/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1736335-gods-dont-give-gifts/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1758065-homonomo/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1761463-a-grcmas-carol/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1763671-honeymoon/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1770051-animals/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1763671-honeymoon/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1770051-animals/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1771174-heroic-sabin-howard-sculpts-the-national/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1771376-christmas-angels/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1783023-pocket-rockkets/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1796856-live-at-parish-park/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1802863-sisters/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1803661-jean/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1783023-pocket-rockkets/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1796856-live-at-parish-park/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1802863-sisters/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1803661-jean/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1804909-alone-on-the-torre/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1804914-sending-spree/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1805774-hold-on-pain-ends/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1806775-janja-garnbret-vs-bibliographie/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1805774-hold-on-pain-ends/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1806775-janja-garnbret-vs-bibliographie/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1807386-small-people-big-adventures-big-peaks-an/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1809124-forward/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1809664-grade-a-bullsh-t/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1810954-it-takes-two-to-tandem/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1812004-the-long-way-home/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1825982-disventure-camp-5-6-double-premiere/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1826016-bye-ol-dentistry-heal-the-whole/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1809664-grade-a-bullsh-t/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1810954-it-takes-two-to-tandem/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1812004-the-long-way-home/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1825982-disventure-camp-5-6-double-premiere/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1826016-bye-ol-dentistry-heal-the-whole/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1826877-shirley/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1830944-el-cine-no-sabe-morir/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1846064-clementine-rodeo/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1855121-trail-keepers/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1856046-cut-to-red/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1858176-how-to-make-a-killing-on-youtube/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1859411-asante-nyuki-thank-you-bees/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1859492-fifty-fifty/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1860408-tendis-story/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1856046-cut-to-red/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1857180-the-silence/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1858176-how-to-make-a-killing-on-youtube/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1859411-asante-nyuki-thank-you-bees/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1859492-fifty-fifty/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1860401-entrada/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1860408-tendis-story/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1865969-laser-eye-dog/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1868986-what-brings-us-back/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1870073-death-diving-with-asbj-rg/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1866010-ridgeline-vii-nepal-the-last-forbidden-k/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1868986-what-brings-us-back/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1870073-death-diving-with-asbj-rg/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1870670-gorilla-tag-waised/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1874444-one-with-the-sea/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1874465-a-little-story-about-forever/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1874465-a-little-story-about-forever/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1874692-coyote/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1874694-one-breath/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1874718-what-remains/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1874694-one-breath/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1874718-what-remains/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1876785-diet-lite-the-movie/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-1881426-sandbox/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-1881426-sandbox/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1882861-concert-in-our-heads/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1884388-appetite/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1885561-the-jinkx-and-dela-holiday-show-2026/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-1886483-94th-annual-hollywood-christmas-parade/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-621304-children-of-blood-and-bone/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-701244-the-take/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-822653-x/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/mv-920167-x/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-822653-x/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/mv-920167-x/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-947493-le-corset/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/mv-951687-narayan-pustika-2-endless/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-10029-great-performances/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
@@ -226,6 +226,7 @@
   <url><loc>https://qqbn2020.github.io/title/tv-114439-lets-make-a-deal/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-114461-ahsoka/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-1148-inside-edition/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/tv-115351-the-worlds-strongest-man/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-117488-yellowjackets/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-117581-ginny-georgia/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-124146-svengoolie/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
@@ -272,7 +273,6 @@
   <url><loc>https://qqbn2020.github.io/title/tv-227521-the-unbelievable-with-dan-aykroyd/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-228878-common-side-effects/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-2370-hells-kitchen/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/tv-239961-prosecuting-evil-with-kelly-siegler/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-240444-without-a-recipe/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-240735-very-important-people/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-241549-murder-in-a-small-town/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
@@ -304,7 +304,6 @@
   <url><loc>https://qqbn2020.github.io/title/tv-277556-the-real-finding-nemo/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-277573-mysteries-unearthed-with-danny-trejo/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-2778-wheel-of-fortune/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/tv-278556-weather-hunters/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-278639-extracted/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-283078-gayvn-awards/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-283534-wwe-evolve/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
@@ -315,7 +314,7 @@
   <url><loc>https://qqbn2020.github.io/title/tv-289560-cia/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-289729-unaccustomed-earth/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-290564-90-day-hunt-for-love/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/tv-290856-marshals/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/tv-290856-marshals/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-290885-wife-swap-the-real-housewives-edition/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-291074-ted-the-animated-series/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-291084-best-medicine/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
@@ -340,7 +339,6 @@
   <url><loc>https://qqbn2020.github.io/title/tv-31991-wwe-nxt/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-320458-half-as-interesting/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-320582-shes-fine/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/tv-321109-dads-house/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-321956-the-rockford-files/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-321958-line-of-fire/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-322079-the-rookie-north/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
@@ -348,7 +346,6 @@
   <url><loc>https://qqbn2020.github.io/title/tv-328498-the-bald-and-the-beautiful-with-trixie-a/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-331552-million-dollar-extreme/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-332205-small-town-trouble-texas/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://qqbn2020.github.io/title/tv-333822-jcw-lunacy/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-339503-the-circle/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-339650-the-day/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-340067-historys-mystery-files/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
@@ -381,6 +378,7 @@
   <url><loc>https://qqbn2020.github.io/title/tv-46733-married-to-medicine/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-50042-below-deck/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-549-law-order/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://qqbn2020.github.io/title/tv-57532-paw-patrol/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-58841-chicago-p-d/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-59186-impractical-jokers/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://qqbn2020.github.io/title/tv-60603-the-curse-of-oak-island/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
