@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · 小镇杀机
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-241549-2027-02-02@qqbn2020.github.io
+DTSTAMP:20261221T170530Z
+DTSTART:20270202T010000Z
+DTEND:20270202T020000Z
+SUMMARY:[剧] 小镇杀机 S03E01 第 1 集
+DESCRIPTION:平台：FOX / 北京时间：2027-02-02 09:00 / 改编自已
+ 故加拿大作家 LR Wright 所著作品《卡尔·阿尔伯格》系列
+ ，讲述了卡尔·阿尔伯格（萨瑟兰饰）搬到一个安静的沿
+ 海小镇，以抚慰饱受折磨的心灵的故事。卡尔需要运用
+ 所有使他成为世界级侦探的技能来解决谋杀案，这个看
+ 似田园诗般的天堂内蕴藏着更多不可告人的秘密。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-241549-murder-in-a-small-town/
+END:VEVENT
+END:VCALENDAR

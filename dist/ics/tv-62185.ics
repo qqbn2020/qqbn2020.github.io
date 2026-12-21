@@ -7,21 +7,8 @@ X-WR-CALNAME:追剧日历 · Southern Charm
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-62185-2026-12-18@qqbn2020.github.io
-DTSTAMP:20261221T132720Z
-DTSTART:20261218T010000Z
-DTEND:20261218T014200Z
-SUMMARY:[剧] Southern Charm S12E06 第 6 集
-DESCRIPTION:平台：Bravo / 北京时间：2026-12-18 09:00 / Go behind th
- e walls of Charleston\, South Carolina's most aristocratic families and di
- scover a world of exclusivity\, money and scandal that goes back generatio
- ns. The fast-paced\, drama-filled docu-seri
-CATEGORIES:剧集
-URL:https://qqbn2020.github.io/title/tv-62185-southern-charm/
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-62185-2027-01-08@qqbn2020.github.io
-DTSTAMP:20261221T132720Z
+DTSTAMP:20261221T170530Z
 DTSTART:20270108T010000Z
 DTEND:20270108T014200Z
 SUMMARY:[剧] Southern Charm S12E07 第 7 集
@@ -34,7 +21,7 @@ URL:https://qqbn2020.github.io/title/tv-62185-southern-charm/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-62185-2027-01-15@qqbn2020.github.io
-DTSTAMP:20261221T132720Z
+DTSTAMP:20261221T170530Z
 DTSTART:20270115T010000Z
 DTEND:20270115T014200Z
 SUMMARY:[剧] Southern Charm S12E08 第 8 集
