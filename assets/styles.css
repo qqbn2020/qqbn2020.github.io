@@ -375,45 +375,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
   box-shadow: 0 1px 3px rgba(19, 24, 32, 0.08);
 }
 
-/* today's timetable */
-.tonight {
-  border: 1px solid var(--line);
-  background: linear-gradient(180deg, var(--panel), #f8faff);
-  border-radius: var(--radius);
-  padding: 0.95rem 1.05rem;
-  margin: 0 0 1.7rem;
-  box-shadow: var(--shadow);
-}
-.tonight-head { display: flex; align-items: baseline; gap: 0.6rem; margin-bottom: 0.7rem; flex-wrap: wrap; }
-.tonight-head h2 { font-size: 0.95rem; margin: 0; font-weight: 700; letter-spacing: -0.01em; }
-.tonight-head span { font-size: 0.75rem; color: var(--muted); }
-.tl { display: flex; gap: 0.7rem; overflow-x: auto; padding-bottom: 0.15rem; scrollbar-width: none; }
-.tl::-webkit-scrollbar { display: none; }
-.ti {
-  flex: 1 1 0;
-  min-width: 12.5rem;
-  max-width: 24rem;
-  display: flex;
-  align-items: center;
-  gap: 0.7rem;
-  padding: 0.55rem 0.8rem;
-  border: 1px solid var(--line);
-  border-radius: 0.75rem;
-  background: var(--panel);
-  transition: border-color 0.18s, transform 0.18s, box-shadow 0.18s;
-}
-.ti:hover { border-color: var(--line-2); transform: translateY(-1px); box-shadow: var(--shadow); }
-.ti b {
-  font-size: 0.95rem;
-  font-variant-numeric: tabular-nums;
-  letter-spacing: -0.01em;
-  color: var(--accent);
-  flex: none;
-}
-.ti .who { display: flex; flex-direction: column; min-width: 0; }
-.ti .who > span { font-size: 0.8rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.ti .who em { font-style: normal; font-size: 0.7rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-
 /* a grouping row */
 .chan { margin: 1.6rem 0; }
 .chan-head { display: flex; align-items: center; gap: 0.55rem; margin-bottom: 0.7rem; flex-wrap: wrap; }
@@ -1098,7 +1059,6 @@ mark { background: rgba(var(--accent-rgb), 0.16); color: inherit; border-radius:
   :root { --tile: 7.2rem; }
   .intro { padding: 1.6rem 0 0.9rem; }
   .intro h1 { font-size: 1.6rem; }
-  .ti { min-width: 11.5rem; padding: 0.5rem 0.65rem; }
   .daybar { grid-auto-columns: minmax(3.9rem, 1fr); }
   .dl-names { font-size: 0.8125rem; }
 }
@@ -1125,16 +1085,12 @@ mark { background: rgba(var(--accent-rgb), 0.16); color: inherit; border-radius:
   .fx-row { gap: 0.6rem; padding: 0.55rem 0.65rem; }
   .fx-date { min-width: 0; font-size: 0.75rem; }
   .fx-when { font-size: 0.75rem; }
-  /* phones: the timetable stacks, the strips keep scrolling */
+  /* phones: the strips keep scrolling */
   :root { --tile: 6.2rem; }
   .intro { padding: 1.4rem 0 0.8rem; }
   .intro h1 { font-size: 1.45rem; }
   .intro p { font-size: 0.8rem; line-height: 1.5; }
   .switch a { padding: 0.28rem 0.7rem; font-size: 0.74rem; }
-  .tonight { padding: 0.8rem 0.85rem; }
-  .tl { flex-direction: column; overflow: visible; }
-  .ti { flex: 0 0 auto; min-width: 0; }
-  .ti b { font-size: 0.9rem; min-width: 3rem; }
   .chan { margin: 1.35rem 0; }
   .chan-head h2 { font-size: 0.92rem; }
   .sc h3 { font-size: 0.76rem; }

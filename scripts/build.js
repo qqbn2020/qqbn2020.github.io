@@ -496,20 +496,6 @@ function chanRow({ title, meta = '', rel = '', moreHref = '', items = [], root =
 </section>`;
 }
 
-// today's timed entries as a timetable; all-day items have no place on it
-function tonightBlock(list, root = './') {
-  const timed = list.filter((e) => e.time)
-    .sort((a, b) => a.time.localeCompare(b.time) || a.title.localeCompare(b.title));
-  if (!timed.length) return '';
-  return `<section class="tonight">
-  <div class="tonight-head"><h2>今天的首播与更新</h2><span>共 ${timed.length} 条按时播出 · 北京时间</span></div>
-  <div class="tl">${timed.slice(0, 6).map((e) => `<a class="ti" href="${root}${e.url}">
-    <b>${e.time}</b>
-    <span class="who"><span>${esc(e.title)}</span><em>${esc([e.platform, e.type === 'movie' ? '上映' : (e.sub || '')].filter(Boolean).join(' · '))}</em></span>
-  </a>`).join('')}</div>
-</section>`;
-}
-
 function introBlock({ h1, sub, root = './', view = 'date' }) {
   const on = (k) => (k === view ? ' class="is-on" aria-current="page"' : '');
   return `<section class="intro">
@@ -776,7 +762,6 @@ ${introBlock({
     h1: '今晚看什么',
     sub: `${fmtCN(TODAY)} ${weekdayOf(TODAY)} · 今日 ${todayList.length} 条（剧集 ${tvToday} · 电影 ${mvToday}） · 收录 ${totalTv} 部剧集、${totalMv} 部电影 · 时间均为北京时间`,
   })}
-${tonightBlock(todayList, './')}
 ${ahead.map((d) => chanRow({
     title: `${fmtShort(d)} <span class="dweek">${weekdayOf(d)}</span>`,
     rel: relDay(d),
