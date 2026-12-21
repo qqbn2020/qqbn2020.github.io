@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · 早晨神话
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-65701-2026-12-18@qqbn2020.github.io
+DTSTAMP:20261221T080940Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[剧] 早晨神话 S31E75 第 75 集
+DESCRIPTION:平台：Netflix / 日期：2026-12-18（北京时间） / 两
+ 位“网络娱乐者”（Rhett 和 Link）不断尝试各种奇特的事
+ 情，每周一至周五为你带来每日份的轻松喜剧内容。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-65701-good-mythical-morning/
+END:VEVENT
+END:VCALENDAR
