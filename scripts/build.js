@@ -262,15 +262,21 @@ const platformPages = new Set();
   for (const [p, n] of counts) if (n >= 3) platformPages.add(p);
 }
 
-// One slug per platform. Two names can slugify to the same string ("BET" / "BET+"),
-// and a collision used to overwrite a whole platform page while keeping both URLs
-// in the sitemap — so later arrivals get a short hash suffix instead.
+// One slug per platform, computed from the NAME ALONE so it never moves when a
+// sibling platform drops out of the window ("BET" / "BET+" both slugify to "bet").
+// A name whose slugify is lossy (punctuation dropped: "BET+", "Disney+") always
+// carries a short hash; a plain name keeps the plain slug. The previous
+// first-come-wins scheme flipped a platform between "bet" and "bet-<hash>"
+// whenever the other one crossed the 3-entry threshold, and the stale page left
+// in the archive then produced a duplicate <title> that failed check.js.
 const PLATFORM_SLUGS = new Map();
 {
   const taken = new Set();
   for (const p of [...platformPages].sort()) {
     let slug = platformSlug(p);
-    if (taken.has(slug)) slug = `${slug}-${crypto.createHash('sha1').update(p).digest('hex').slice(0, 6)}`;
+    const lossy = !PLATFORM_SLUG_OVERRIDES[p] && slug !== String(p).toLowerCase().replace(/\s+/g, '-');
+    if (lossy) slug = `${slug}-${crypto.createHash('sha1').update(String(p)).digest('hex').slice(0, 6)}`;
+    if (taken.has(slug)) slug = `${slug}-${crypto.createHash('sha1').update(String(p) + '#2').digest('hex').slice(0, 6)}`;
     taken.add(slug);
     PLATFORM_SLUGS.set(p, slug);
   }
@@ -1117,6 +1123,49 @@ function buildPlatforms() {
   }
   buildPlatformIndex(map);
   writePlatformPages(map);
+  retireDuplicatePlatformPages();
+}
+
+// dist/ is an archive, but a platform page is a *view* of the current window.
+// When a platform's slug moves (before slugs were stable), the old directory
+// stayed behind with the identical <title>, and check.js fails on any duplicate
+// <title>. Older pages still link to that URL, so it cannot simply be deleted:
+// retire it into a small "moved" page that keeps the URL working and carries a
+// title of its own.
+function retireDuplicatePlatformPages() {
+  const dir = path.join(DIST, 'platform');
+  if (!fs.existsSync(dir)) return 0;
+  const keep = new Set([...platformPages].map((p) => platformPageSlug(p)));
+  const byEscapedName = new Map([...PLATFORM_SLUGS].map(([name, slug]) => [esc(name), slug]));
+  let retired = 0;
+  for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (!ent.isDirectory() || keep.has(ent.name)) continue;
+    const file = path.join(dir, ent.name, 'index.html');
+    let html = '';
+    try { html = fs.readFileSync(file, 'utf8'); } catch { continue; }
+    const m = html.match(/<h1>([^<]*) 播出日历<\/h1>/);
+    const canonical = m && byEscapedName.get(m[1]);
+    // platform no longer in the window: nobody else claims that name, leave the archive as is
+    if (!canonical || canonical === ent.name) continue;
+    const label = m[1];
+    fs.writeFileSync(file, `<!doctype html>
+<html lang="${CONFIG.lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${label} 播出日历（旧地址：${ent.name}）</title>
+<meta name="description" content="${label}的平台页已迁移，请前往新地址查看当前排期。">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="../../platform/${canonical}/">
+<meta http-equiv="refresh" content="0; url=../../platform/${canonical}/">
+</head>
+<body><p><a href="../../platform/${canonical}/">${label} 播出日历 →</a></p></body>
+</html>
+`);
+    retired++;
+  }
+  if (retired) console.log(`platform pages retired: ${retired} stale duplicate(s) redirected`);
+  return retired;
 }
 
 // /platform/ — the "by platform" view the homepage switch points at
