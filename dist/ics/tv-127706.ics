@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · 松鼠奇褔
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-127706-2027-01-20@qqbn2020.github.io
+DTSTAMP:20261222T013604Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:[剧] 松鼠奇褔 S03E01–E02 本日上线 2 集
+DESCRIPTION:平台：Disney Channel / 日期：2027-01-20（北京时间）
+  / 本剧讲述了乐观的松鼠基夫的故事。她对生活充满渴
+ 望，因而与其冷静的兔子好友巴里一起，在小镇上经历
+ 了无数冒险。本故事设定在一个动物与神奇怪人共存的
+ 世界。这对二人组一起探索学校、人际关系以及时常出
+ 现古怪事件的社区。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-127706-kiff/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-127706-2027-01-27@qqbn2020.github.io
+DTSTAMP:20261222T013604Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:[剧] 松鼠奇褔 S03E03–E04 本日上线 2 集
+DESCRIPTION:平台：Disney Channel / 日期：2027-01-27（北京时间）
+  / 本剧讲述了乐观的松鼠基夫的故事。她对生活充满渴
+ 望，因而与其冷静的兔子好友巴里一起，在小镇上经历
+ 了无数冒险。本故事设定在一个动物与神奇怪人共存的
+ 世界。这对二人组一起探索学校、人际关系以及时常出
+ 现古怪事件的社区。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-127706-kiff/
+END:VEVENT
+END:VCALENDAR

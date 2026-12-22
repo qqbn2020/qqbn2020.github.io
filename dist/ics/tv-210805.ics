@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Tyler Perry's Zatima
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-210805-2027-01-05@qqbn2020.github.io
+DTSTAMP:20261222T013604Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[剧] Tyler Perry's Zatima S05E01–E20 本日上线 20 集
+DESCRIPTION:平台：BET+ / 日期：2027-01-05（北京时间） / Zac and
+  Fatima take a huge step to strengthen their bond\, but new friends and pa
+ st actions interfere with their blossoming relationship.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-210805-tyler-perrys-zatima/
+END:VEVENT
+END:VCALENDAR

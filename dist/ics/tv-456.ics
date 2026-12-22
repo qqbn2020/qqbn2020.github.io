@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-456-2026-12-21@qqbn2020.github.io
-DTSTAMP:20261221T170530Z
+DTSTAMP:20261222T013604Z
 DTSTART:20261221T010000Z
 DTEND:20261221T012100Z
 SUMMARY:[剧] 辛普森一家 S38E12 冒犯敢死队
@@ -21,7 +21,7 @@ URL:https://qqbn2020.github.io/title/tv-456-the-simpsons/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-456-2026-12-28@qqbn2020.github.io
-DTSTAMP:20261221T170530Z
+DTSTAMP:20261222T013604Z
 DTSTART:20261228T010000Z
 DTEND:20261228T012100Z
 SUMMARY:[剧] 辛普森一家 S38E13 两杆大烟枪和一个蠢旁白
@@ -29,6 +29,25 @@ DESCRIPTION:平台：FOX / 北京时间：2026-12-28 09:00 / 一所学校
  。一场骗局。以及一位完全罩不住的校长。霍默·辛普森
  为你讲述这个其实完全没必要绕这么大一圈的故事——
  「两杆大烟枪和一个蠢旁白」！
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-456-the-simpsons/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-456-2027-01-04@qqbn2020.github.io
+DTSTAMP:20261222T013604Z
+DTSTART:20270104T010000Z
+DTEND:20270104T013000Z
+SUMMARY:[剧] 辛普森一家 S38E14 Billionaire on the Bayou
+DESCRIPTION:平台：FOX / 北京时间：2027-01-04 09:00 / 辛普森一
+ 家是来自美国普通的五口之家，荷马是春田镇核能工厂
+ 的安全检查员，母亲马芝曾经是一个很有思想的女性，
+ 自从嫁给荷马后渐渐地适应了主妇生活的定式。巴特是
+ 家中的长子，天性顽皮的巴特经常爱玩一些恶作剧，以
+ 至于经常惹麻烦。妹妹丽莎是一个很聪明的孩子，同时
+ 还是素食主义者，佛教徒，爵士乐。小女马姬是一个永
+ 远长不大的孩子。故事设定于虚构小镇春田镇，从许多
+ 角度对美国的文化与社会、人的条件和电视本身进行了
+ 幽默的嘲
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-456-the-simpsons/
 END:VEVENT

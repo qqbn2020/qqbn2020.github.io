@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · The Palladino Files
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-337122-2027-01-14@qqbn2020.github.io
+DTSTAMP:20261222T013604Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:[剧] The Palladino Files S01E01–E02 本日上线 2 集
+DESCRIPTION:平台：HBO / 日期：2027-01-14（北京时间） / Follow j
+ ournalist Ronan Farrow as he investigates the murder of legendary private 
+ investigator Jack Palladino by delving into his celebrity case files to un
+ cover who killed him and why.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-337122-the-palladino-files/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-337122-2027-01-21@qqbn2020.github.io
+DTSTAMP:20261222T013604Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:[剧] The Palladino Files S01E03–E04 本日上线 2 集
+DESCRIPTION:平台：HBO / 日期：2027-01-21（北京时间） / Follow j
+ ournalist Ronan Farrow as he investigates the murder of legendary private 
+ investigator Jack Palladino by delving into his celebrity case files to un
+ cover who killed him and why.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-337122-the-palladino-files/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-337122-2027-01-28@qqbn2020.github.io
+DTSTAMP:20261222T013604Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:[剧] The Palladino Files S01E05–E06 本日上线 2 集
+DESCRIPTION:平台：HBO / 日期：2027-01-28（北京时间） / Follow j
+ ournalist Ronan Farrow as he investigates the murder of legendary private 
+ investigator Jack Palladino by delving into his celebrity case files to un
+ cover who killed him and why.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-337122-the-palladino-files/
+END:VEVENT
+END:VCALENDAR
