@@ -205,9 +205,15 @@ for (const ics of ['ics/all.ics', 'ics/tv.ics', 'ics/movie.ics']) {
   if (!text.startsWith('BEGIN:VCALENDAR')) fail(`${ics} missing VCALENDAR header`);
   if (!text.includes('X-WR-TIMEZONE:Asia/Shanghai')) fail(`${ics} should declare X-WR-TIMEZONE:Asia/Shanghai`);
   if (!/END:VCALENDAR\s*$/.test(text)) fail(`${ics} is truncated (no END:VCALENDAR)`);
-  const lines = text.split('\r\n');
-  for (const line of lines) {
-    if (Buffer.byteLength(line, 'utf8') > 75) { fail(`${ics} has a line longer than 75 octets`); break; }
+  // split on any line ending: git normalises tracked .ics files to LF on checkout,
+  // while a fresh build writes CRLF, so a hard-coded '\r\n' split would see a
+  // single 300 KB "line" and fail on every archived calendar.
+  const lines = text.split(/\r?\n/);
+  for (const [i, line] of lines.entries()) {
+    if (Buffer.byteLength(line, 'utf8') > 75) {
+      fail(`${ics}:${i + 1} has a line longer than 75 octets (${Buffer.byteLength(line, 'utf8')})`);
+      break;
+    }
   }
   const uids = [...text.matchAll(/^UID:(.+)$/gm)].map((m) => m[1]);
   if (new Set(uids).size !== uids.length) fail(`${ics} has duplicate UIDs`);
@@ -248,6 +254,10 @@ if (problems.length) {
   console.error(`check failed (${problems.length}):`);
   for (const p of problems.slice(0, 30)) console.error('  - ' + p);
   if (problems.length > 30) console.error(`  ... and ${problems.length - 30} more`);
+  // surface the reasons as GitHub annotations: the job log needs a signed-in
+  // session, but annotations are readable through the public check-runs API.
+  const escAnn = (s) => String(s).replace(/%/g, '%25').replace(/\r/g, '%0D').replace(/\n/g, '%0A');
+  for (const p of problems.slice(0, 10)) console.log(`::error title=check.js::${escAnn(p)}`);
   process.exit(1);
 }
 console.log(`check ok: ${htmlFiles.length} html pages, ${entries.length} entries, all times in ${DISPLAY_TZ}`);
