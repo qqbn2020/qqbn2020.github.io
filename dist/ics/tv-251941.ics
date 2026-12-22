@@ -8,29 +8,27 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-251941-2026-12-22@qqbn2020.github.io
-DTSTAMP:20261222T170913Z
+DTSTAMP:20261222T205932Z
 DTSTART:20261222T010000Z
 DTEND:20261222T012100Z
 SUMMARY:[剧] 圣丹尼斯医院 S03E07 第 7 集
-DESCRIPTION:平台：NBC / 北京时间：2026-12-22 09:00 / 　由《百
- 味超市》和《百味车厂》的编剧贾斯汀·斯皮泽和埃里克
- ·莱金创作，鲁本·弗雷斯彻执导。讲述了一个位于俄勒
- 冈州资金、人手不足的医院，那里的医生和护士们尽力
- 治疗病人，同时保持自己的理智。
+DESCRIPTION:平台：NBC / 北京时间：2026-12-22 09:00 / 在俄勒冈
+ 州一家医院里，一群性格各异的医生和护士经费拮据却
+ 尽职尽责，一边照顾病患、彼此照应，一边努力撑住局
+ 面。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-251941-st-denis-medical/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-251941-2027-01-05@qqbn2020.github.io
-DTSTAMP:20261222T170913Z
+DTSTAMP:20261222T205932Z
 DTSTART:20270105T010000Z
 DTEND:20270105T020000Z
 SUMMARY:[剧] 圣丹尼斯医院 S03E08 第 8 集
-DESCRIPTION:平台：NBC / 北京时间：2027-01-05 09:00 / 　由《百
- 味超市》和《百味车厂》的编剧贾斯汀·斯皮泽和埃里克
- ·莱金创作，鲁本·弗雷斯彻执导。讲述了一个位于俄勒
- 冈州资金、人手不足的医院，那里的医生和护士们尽力
- 治疗病人，同时保持自己的理智。
+DESCRIPTION:平台：NBC / 北京时间：2027-01-05 09:00 / 在俄勒冈
+ 州一家医院里，一群性格各异的医生和护士经费拮据却
+ 尽职尽责，一边照顾病患、彼此照应，一边努力撑住局
+ 面。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-251941-st-denis-medical/
 END:VEVENT

@@ -8,35 +8,33 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-214162-2026-12-21@qqbn2020.github.io
-DTSTAMP:20261222T170913Z
+DTSTAMP:20261222T205932Z
 DTSTART:20261221T013000Z
 DTEND:20261221T015200Z
 SUMMARY:[剧] 动物管制官 S05E11 第 11 集
-DESCRIPTION:平台：FOX / 北京时间：2026-12-21 09:30 / 《废柴联
- 盟》男主Joel McHale将领衔FOX这部半小时工作地点单镜头喜
- 剧。\n\n本剧由《穆迪一家》主创Bob Fisher与Rob Greenberg，
- 《全民追女王》编剧Dan Sterling共同打造。\n\n顾名思义，
- 本剧将围绕着一群负责动物管制官的日常工作和生活展
- 开，所有人都在复杂的工作中认清了一个事实：动物是
- 简单的，而人不是。\n\nJoel将在剧中饰演“Frank”，一个
- 固执、古怪的动物管制
+DESCRIPTION:平台：FOX / 北京时间：2026-12-21 09:30 / 动物很单
+ 纯，人类却不然，一群地方动物管制工作人员的生活因
+ 此变得复杂起来。领队弗兰克是位固执己见、性格古怪
+ 的动物管制官，他或许没上过大学，却依然是在场最博
+ 学的人。弗兰克曾是一名警察，因试图揭露部门内部的
+ 腐败而被解雇，从此变得愤世嫉俗、脾气暴躁。尽管外
+ 表冷硬，他却拥有近乎超人般的理解动物的能力。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-214162-animal-control/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-214162-2026-12-28@qqbn2020.github.io
-DTSTAMP:20261222T170913Z
+DTSTAMP:20261222T205932Z
 DTSTART:20261228T013000Z
 DTEND:20261228T023000Z
 SUMMARY:[剧] 动物管制官 S05E12 第 12 集
-DESCRIPTION:平台：FOX / 北京时间：2026-12-28 09:30 / 《废柴联
- 盟》男主Joel McHale将领衔FOX这部半小时工作地点单镜头喜
- 剧。\n\n本剧由《穆迪一家》主创Bob Fisher与Rob Greenberg，
- 《全民追女王》编剧Dan Sterling共同打造。\n\n顾名思义，
- 本剧将围绕着一群负责动物管制官的日常工作和生活展
- 开，所有人都在复杂的工作中认清了一个事实：动物是
- 简单的，而人不是。\n\nJoel将在剧中饰演“Frank”，一个
- 固执、古怪的动物管制
+DESCRIPTION:平台：FOX / 北京时间：2026-12-28 09:30 / 动物很单
+ 纯，人类却不然，一群地方动物管制工作人员的生活因
+ 此变得复杂起来。领队弗兰克是位固执己见、性格古怪
+ 的动物管制官，他或许没上过大学，却依然是在场最博
+ 学的人。弗兰克曾是一名警察，因试图揭露部门内部的
+ 腐败而被解雇，从此变得愤世嫉俗、脾气暴躁。尽管外
+ 表冷硬，他却拥有近乎超人般的理解动物的能力。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-214162-animal-control/
 END:VEVENT
