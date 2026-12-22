@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-43221-2027-01-13@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART:20270113T010000Z
 DTEND:20270113T015300Z
 SUMMARY:[剧] Finding Your Roots S13E01 第 1 集
@@ -21,7 +21,7 @@ URL:https://qqbn2020.github.io/title/tv-43221-finding-your-roots/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-43221-2027-01-20@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART:20270120T010000Z
 DTEND:20270120T020000Z
 SUMMARY:[剧] Finding Your Roots S13E02 Legends
@@ -34,11 +34,24 @@ URL:https://qqbn2020.github.io/title/tv-43221-finding-your-roots/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-43221-2027-01-27@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART:20270127T010000Z
 DTEND:20270127T020000Z
 SUMMARY:[剧] Finding Your Roots S13E03 More Than Faith
 DESCRIPTION:平台：PBS / 北京时间：2027-01-27 09:00 / Noted Harvard 
+ scholar Henry Louis Gates\, Jr.  has been helping people discover long-los
+ t relatives hidden for generations within the branches of their family tre
+ es.  Professor Gates utilizes a team of
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-43221-finding-your-roots/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-43221-2027-02-03@qqbn2020.github.io
+DTSTAMP:20261222T170913Z
+DTSTART:20270203T010000Z
+DTEND:20270203T020000Z
+SUMMARY:[剧] Finding Your Roots S13E04 Kindred Souls
+DESCRIPTION:平台：PBS / 北京时间：2027-02-03 09:00 / Noted Harvard 
  scholar Henry Louis Gates\, Jr.  has been helping people discover long-los
  t relatives hidden for generations within the branches of their family tre
  es.  Professor Gates utilizes a team of

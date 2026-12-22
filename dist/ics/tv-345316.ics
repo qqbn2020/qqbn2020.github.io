@@ -4,18 +4,19 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · The Body at the Mansion
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-345316-2027-01-06@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
+DTSTAMP:20261222T170913Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:[剧] The Body at the Mansion S01E01 第 1 集
-DESCRIPTION:Netflix｜In July 2011\, Rebecca Zahau's body was found hanging
-  from the balcony of a mansion in Coronado\, California\, with her hands a
- nd ankles bound and a mysterious message left at the scene. Two days earli
- er\, Max\, the six-year-old son of her billionaire boyfriend\, Jonah Shack
- nai\, had been seriously
+DESCRIPTION:平台：Netflix / 日期：2027-01-06（北京时间） / In J
+ uly 2011\, Rebecca Zahau's body was found hanging from the balcony of a ma
+ nsion in Coronado\, California\, with her hands and ankles bound and a mys
+ terious message left at the scene. Two days earlier
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-345316-the-body-at-the-mansion/
 END:VEVENT
 END:VCALENDAR

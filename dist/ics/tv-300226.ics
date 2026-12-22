@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · The Perfect Line
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-300226-2026-12-25@qqbn2020.github.io
+DTSTAMP:20261222T170913Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:[剧] The Perfect Line S02E84–E85 本日上线 2 集
+DESCRIPTION:平台：Syndication / 日期：2026-12-25（北京时间） / 
+ Deborah Norville hosts a fun\, new game in which contestants must arrange 
+ events\, items or people in the correct order to create "The Perfect Line"
+  and a chance to win more than $15\,000.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-300226-the-perfect-line/
+END:VEVENT
+END:VCALENDAR

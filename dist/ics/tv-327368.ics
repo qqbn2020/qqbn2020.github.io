@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Rotten Mango
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-327368-2026-12-20@qqbn2020.github.io
+DTSTAMP:20261222T170913Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:[剧] Rotten Mango S07E50 第 50 集
+DESCRIPTION:平台：YouTube / 日期：2026-12-20（北京时间） / Rott
+ en but still a little sweet! Rotten Mango is a true crime + all things spo
+ oky podcast. We love doing deep dives into the darkest crimes and we tend 
+ to not leave out any details - which can get a l
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-327368-rotten-mango/
+END:VEVENT
+END:VCALENDAR

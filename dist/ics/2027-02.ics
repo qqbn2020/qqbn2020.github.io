@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-61865-2027-02-01@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART:20270201T010000Z
 DTEND:20270201T020000Z
 SUMMARY:[剧] 倾听心灵 S14E05 第 5 集
@@ -26,7 +26,7 @@ URL:https://qqbn2020.github.io/title/tv-61865-when-calls-the-heart/
 END:VEVENT
 BEGIN:VEVENT
 UID:mv-1072643@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:[电影] C.C.C.C.: Live at Club Lower Links October 13th\, 1992
@@ -37,7 +37,7 @@ URL:https://qqbn2020.github.io/title/mv-1072643-c-c-c-c-live-at-club-lower-
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-321958-2027-02-01@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:[剧] 火线家族 S01E10 第 10 集
@@ -49,7 +49,7 @@ URL:https://qqbn2020.github.io/title/tv-321958-line-of-fire/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-111474-2027-02-01@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:[剧] 盖比的娃娃屋 S15E01 第 1 集
@@ -62,7 +62,7 @@ URL:https://qqbn2020.github.io/title/tv-111474-gabbys-dollhouse/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-126027-2027-02-02@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART:20270202T010000Z
 DTEND:20270202T013000Z
 SUMMARY:[剧] 鬼屋欢乐送 S06E04
@@ -77,7 +77,7 @@ URL:https://qqbn2020.github.io/title/tv-126027-ghosts/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-241549-2027-02-02@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART:20270202T010000Z
 DTEND:20270202T020000Z
 SUMMARY:[剧] 小镇杀机 S03E01 第 1 集
@@ -92,7 +92,7 @@ URL:https://qqbn2020.github.io/title/tv-241549-murder-in-a-small-town/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-37678-2027-02-02@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART:20270202T010000Z
 DTEND:20270202T020000Z
 SUMMARY:[剧] 美国好声音 S31E01 第 1 集
@@ -109,7 +109,7 @@ URL:https://qqbn2020.github.io/title/tv-37678-the-voice/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-313630-2027-02-02@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART:20270202T013000Z
 DTEND:20270202T023000Z
 SUMMARY:[剧] 永属于你 S01E11 第 11 集
@@ -122,7 +122,7 @@ URL:https://qqbn2020.github.io/title/tv-313630-eternally-yours/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-80748-2027-02-02@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART:20270202T020000Z
 DTEND:20270202T030000Z
 SUMMARY:[剧] 联邦调查局 S09E12
@@ -135,7 +135,7 @@ URL:https://qqbn2020.github.io/title/tv-80748-fbi/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-291339-2027-02-02@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART:20270202T020000Z
 DTEND:20270202T030000Z
 SUMMARY:[剧] 杀手记忆 S02E01 第 1 集
@@ -148,7 +148,7 @@ URL:https://qqbn2020.github.io/title/tv-291339-memory-of-a-killer/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-289560-2027-02-02@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART:20270202T030000Z
 DTEND:20270202T040000Z
 SUMMARY:[剧] 中央情报局 S02E12
@@ -162,7 +162,7 @@ URL:https://qqbn2020.github.io/title/tv-289560-cia/
 END:VEVENT
 BEGIN:VEVENT
 UID:mv-1725017@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:[电影] INANE FECIT
@@ -172,7 +172,7 @@ URL:https://qqbn2020.github.io/title/mv-1725017-inane-fecit/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-226637-2027-02-02@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:[剧] 潜能探案组 S03E05 第 5 集
@@ -185,7 +185,7 @@ URL:https://qqbn2020.github.io/title/tv-226637-high-potential/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-130853-2027-02-02@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:[剧] 坏猴子 S02E10 第 10 集
@@ -198,7 +198,7 @@ URL:https://qqbn2020.github.io/title/tv-130853-bad-monkey/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-18204-2027-02-02@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:[剧] 新泽西娇妻 S15E03 第 3 集
@@ -211,7 +211,7 @@ URL:https://qqbn2020.github.io/title/tv-18204-the-real-housewives-of-new-je
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-320582-2027-02-02@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:[剧] She's Fine S01E03 第 3 集
@@ -221,5 +221,150 @@ DESCRIPTION:平台：Apple TV / 日期：2027-02-02（北京时间） / Fre
  \, Heidi forms an unlikely alliance with his new gi
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-320582-shes-fine/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-4614-2027-02-03@qqbn2020.github.io
+DTSTAMP:20261222T170913Z
+DTSTART:20270203T010000Z
+DTEND:20270203T020000Z
+SUMMARY:[剧] 海军罪案调查处 S24E12 Bad Medicine
+DESCRIPTION:平台：CBS / 北京时间：2027-02-03 09:00 / NCIS（海军
+ 犯罪调查机构）是一部关于一支特工小组的动作剧集，
+ 这支小组隶属五角大楼的特别部门，肩负着调查任何有
+ 一丝证据证明与海军及海军陆战队人员有关的犯罪，且
+ 不论其级别或职位的高低。领导这支小组并独立于海军
+ 指挥系统的是NCIS特工Leroy Jethro Gibbs，这名经验丰富的调
+ 查员与审问员是个机智、强硬并且为了完成任务愿意打
+ 破常规的人。直接受Gibbs领导的是Anthony DiNozzo特
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-4614-ncis/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-291084-2027-02-03@qqbn2020.github.io
+DTSTAMP:20261222T170913Z
+DTSTART:20270203T010000Z
+DTEND:20270203T020000Z
+SUMMARY:[剧] 良药苦口 S02E14 Gone with the Port Wenn
+DESCRIPTION:平台：FOX / 北京时间：2027-02-03 09:00 / 一位才华
+ 横溢的外科医生离开波士顿，来到那个他童年时曾度过
+ 许多夏天的小镇，成为那里的医生。尽管他具备高超的
+ 医术，但他粗鲁的举止却让当地人对他产生了反感；与
+ 此同时，他还在与自己内心深处的恐惧作斗争，同时在
+ 建立人际关系方面也面临着种种困难。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-291084-best-medicine/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-43221-2027-02-03@qqbn2020.github.io
+DTSTAMP:20261222T170913Z
+DTSTART:20270203T010000Z
+DTEND:20270203T020000Z
+SUMMARY:[剧] Finding Your Roots S13E04 Kindred Souls
+DESCRIPTION:平台：PBS / 北京时间：2027-02-03 09:00 / Noted Harvard 
+ scholar Henry Louis Gates\, Jr.  has been helping people discover long-los
+ t relatives hidden for generations within the branches of their family tre
+ es.  Professor Gates utilizes a team of
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-43221-finding-your-roots/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-255055-2027-02-03@qqbn2020.github.io
+DTSTAMP:20261222T170913Z
+DTSTART:20270203T020000Z
+DTEND:20270203T030000Z
+SUMMARY:[剧] 失忆医生 S03E14
+DESCRIPTION:平台：FOX / 北京时间：2027-02-03 10:00 / 艾米·拉森
+ 医生（莫莉·帕克饰）因一场严重的车祸忘记了过去八年
+ 的生活，她的整个世界天翻地覆，现在她必须努力让自
+ 己的生活重回正轨。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-255055-doc/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-89180-2027-02-03@qqbn2020.github.io
+DTSTAMP:20261222T170913Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:[剧] 维度 20 S32E04 第 4 集
+DESCRIPTION:平台：Dropout / 日期：2027-02-03（北京时间） / 　
+ 　听从冒险的召唤，进入Dimension 20，游戏大师布伦南·李
+ ·穆利根（Brennan Lee Mulligan）与喜剧演员和职业玩家一起
+ ，将喜剧与桌面RPG融合在一起。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-89180-dimension-20/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-79744-2027-02-03@qqbn2020.github.io
+DTSTAMP:20261222T170913Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:[剧] 菜鸟老警 S09E05 第 5 集
+DESCRIPTION:平台：ABC / 日期：2027-02-03（北京时间） / 　　Al
+ exi Hawley执笔﹑Liz Friedlander导演的ABC警察剧《菜鸟老警 The
+  Rookie》过去被直接预订成剧，由《灵书妙探 Castle》男主
+ Nathan Fillion主演。《菜鸟老警》根据真人真事改编，Nathan
+  Fillion饰演主角John Nolan，他是洛杉矶警局里最老的菜鸟
+ 警察。John离开了舒适的小城镇，来到洛杉矶追求自己的
+ 警察梦；此刻他身边的其他菜鸟都
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-79744-the-rookie/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-127706-2027-02-03@qqbn2020.github.io
+DTSTAMP:20261222T170913Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:[剧] 松鼠奇褔 S03E05–E06 本日上线 2 集
+DESCRIPTION:平台：Disney Channel / 日期：2027-02-03（北京时间）
+  / 本剧讲述了乐观的松鼠基夫的故事。她对生活充满渴
+ 望，因而与其冷静的兔子好友巴里一起，在小镇上经历
+ 了无数冒险。本故事设定在一个动物与神奇怪人共存的
+ 世界。这对二人组一起探索学校、人际关系以及时常出
+ 现古怪事件的社区。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-127706-kiff/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-207863-2027-02-03@qqbn2020.github.io
+DTSTAMP:20261222T170913Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:[剧] 梅菲尔女巫 S03E06 第 6 集
+DESCRIPTION:平台：AMC / 日期：2027-02-03（北京时间） / 故事
+ 讲述直觉敏锐的年轻神经外科医生Rowan Fielding，她发现自
+ 己是一个女巫家族意料之外的继承人。她在努力面对新
+ 获得的力量时，还必须应对一种困扰了自己家族几代人
+ 的邪恶存在。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-207863-mayfair-witches/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-248172-2027-02-03@qqbn2020.github.io
+DTSTAMP:20261222T170913Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:[剧] 新海滩救护队 S01E05 第 5 集
+DESCRIPTION:平台：FOX / 日期：2027-02-03（北京时间） / 新版
+ 剧集将围绕已经成为海滩救护队队长的霍比·布坎南（前
+ 作中男主角米奇的儿子，斯蒂芬·阿梅尔饰演）、以及他
+ 的小队成员们展开，除了追随父亲米奇的脚步，霍比还
+ 将面对自己素未谋面的女儿查莉，而查莉的心愿也是成
+ 为一名海滩救生员，与父亲霍比并肩作战，继承布坎南
+ 家族的荣耀。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-248172-baywatch/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-262788-2027-02-03@qqbn2020.github.io
+DTSTAMP:20261222T170913Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:[剧] The Spot S01E04 第 4 集
+DESCRIPTION:平台：Hulu / 日期：2027-02-03（北京时间） / A succe
+ ssful surgeon and her school teacher husband suspect she might be responsi
+ ble for a child's hit-and-run death. While looking into the matter\, dark 
+ secrets are revealed that will test their rela
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-262788-the-spot/
 END:VEVENT
 END:VCALENDAR

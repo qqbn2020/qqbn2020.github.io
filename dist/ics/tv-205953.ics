@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · 天真与功夫袜
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-205953-2027-01-25@qqbn2020.github.io
+DTSTAMP:20261222T170913Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:[剧] 天真与功夫袜 S02E02 第 2 集
+DESCRIPTION:平台：Tencent Video / 日期：2027-01-25（北京时间） 
+ / 平凡的女孩天真突然在家里的洗衣机里发现了一只奇怪
+ 的袜子，一只会说话的袜子！它就是功夫袜。功夫袜实
+ 际上是来自另一个世界的功夫大师。天真把功夫袜穿在
+ 自己的脚上，他们就可以变成超级英雄——功夫女侠。
+ 在星星岛，两人一起携手，一方面帮助大家解决各种奇
+ 异的生活困难，另一方面共同完成功夫袜的使命，遵循
+ 一个古老卷轴的指示打败邪恶力量，保护他们的世界。 
+ 这部动画连续剧希望通过远古功夫大师们的奇幻故事，
+ 突出了爱这种无
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-205953-x/
+END:VEVENT
+END:VCALENDAR

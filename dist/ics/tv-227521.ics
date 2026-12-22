@@ -7,26 +7,8 @@ X-WR-CALNAME:追剧日历 · 丹·艾克罗伊德讲述奇闻异事
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-227521-2026-12-19@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
-DTSTART:20261219T020000Z
-DTEND:20261219T024100Z
-SUMMARY:[剧] 丹·艾克罗伊德讲述奇闻异事 S04E11 第 11 集
-DESCRIPTION:平台：History / 北京时间：2026-12-19 10:00 / 每一集
- 都如同打开了一个充满奇闻趣事的柜子，揭示人类历史
- 上最离奇却真实的故事，并通过动态重现、引人入胜的
- 图片和引人入胜的档案资料，将这些故事鲜活地呈现在
- 观众面前。从波士顿大洪水，到一位男子被闪电击中不
- 止一次、两次，而是七次却幸存下来，这些看似荒诞的
- 故事都真实发生过，我们的专家团队将深入挖掘历史记
- 录，向您讲述这些故事的来龙去脉。
-CATEGORIES:剧集
-URL:https://qqbn2020.github.io/title/tv-227521-the-unbelievable-with-dan-ay
- kroyd/
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-227521-2027-01-02@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART:20270102T020000Z
 DTEND:20270102T024100Z
 SUMMARY:[剧] 丹·艾克罗伊德讲述奇闻异事 S04E12 第 12 集
@@ -44,7 +26,7 @@ URL:https://qqbn2020.github.io/title/tv-227521-the-unbelievable-with-dan-ay
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-227521-2027-01-09@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART:20270109T020000Z
 DTEND:20270109T024100Z
 SUMMARY:[剧] 丹·艾克罗伊德讲述奇闻异事 S04E13 第 13 集
@@ -62,7 +44,7 @@ URL:https://qqbn2020.github.io/title/tv-227521-the-unbelievable-with-dan-ay
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-227521-2027-01-16@qqbn2020.github.io
-DTSTAMP:20261222T132417Z
+DTSTAMP:20261222T170913Z
 DTSTART:20270116T020000Z
 DTEND:20270116T024100Z
 SUMMARY:[剧] 丹·艾克罗伊德讲述奇闻异事 S04E14 第 14 集
