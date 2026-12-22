@@ -7,14 +7,15 @@ X-WR-CALNAME:追剧日历 · Catfish Murders
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-339333-2026-12-13@qqbn2020.github.io
-DTSTAMP:20261216T132109Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:[剧] Catfish Murders S01E09 第 9 集
-DESCRIPTION:Oxygen｜The series explores real-world true crime cases where 
- online deception\, false identities\, and digital manipulation resulted in
-  fatal violence
+UID:tv-339333-2026-12-21@qqbn2020.github.io
+DTSTAMP:20261222T132417Z
+DTSTART:20261221T030000Z
+DTEND:20261221T040000Z
+SUMMARY:[剧] Catfish Murders S01E10 第 10 集
+DESCRIPTION:平台：Oxygen / 北京时间：2026-12-21 11:00 / The series 
+ explores real-world true crime cases where online deception\, false identi
+ ties\, and digital manipulation resulted in fatal violence
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-339333-catfish-murders/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Connor Ratliff Presents: The Acting Class
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-324268-2026-12-21@qqbn2020.github.io
+DTSTAMP:20261222T132417Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:[剧] Connor Ratliff Presents: The Acting Class S01E45 第 45 集
+DESCRIPTION:平台：TV / 日期：2026-12-21（北京时间） / A one-per
+ son improv show disguised as an acting class\, from the creator of the Dea
+ d Eyes podcast.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-324268-connor-ratliff-presents-the-
+ acting-class/
+END:VEVENT
+END:VCALENDAR
