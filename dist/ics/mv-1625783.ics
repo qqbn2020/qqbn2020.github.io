@@ -3,16 +3,20 @@ VERSION:2.0
 PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:追剧日历 · Relentless
+X-WR-CALNAME:追剧日历 · 寸步不让
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-1625783@qqbn2020.github.io
-DTSTAMP:20261222T050110Z
+DTSTAMP:20261222T090859Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-SUMMARY:[电影] Relentless
-DESCRIPTION:平台：院线 / 日期：2027-01-22（北京时间）
+SUMMARY:[电影] 寸步不让
+DESCRIPTION:平台：院线 / 日期：2027-01-22（北京时间） / 流
+ 浪汉泰迪·布里姆斯瓦尔闯入网络安全专家君·库希达的
+ 豪宅，展开一场蓄谋已久的复仇行动。这场入室袭击迅
+ 速演变成席卷全城的暴力追逐，随着双方动机逐渐揭开
+ ，一场失控的生死对决即将上演。
 CATEGORIES:电影
 URL:https://qqbn2020.github.io/title/mv-1625783-relentless/
 END:VEVENT

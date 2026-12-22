@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Road to the NHL Winter Classic
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-108114-2026-12-22@qqbn2020.github.io
+DTSTAMP:20261222T090859Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:[剧] Road to the NHL Winter Classic S14E03 第 3 集
+DESCRIPTION:平台：TNT / 日期：2026-12-22（北京时间） / An exclu
+ sive look at the players and coaches in their professional and personal se
+ ttings\, following the chosen teams as they prepare for their respective o
+ utdoor games capturing all the action\, camara
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-108114-road-to-the-nhl-winter-class
+ ic/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-108114-2026-12-31@qqbn2020.github.io
+DTSTAMP:20261222T090859Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[剧] Road to the NHL Winter Classic S14E04 第 4 集
+DESCRIPTION:平台：TNT / 日期：2026-12-31（北京时间） / An exclu
+ sive look at the players and coaches in their professional and personal se
+ ttings\, following the chosen teams as they prepare for their respective o
+ utdoor games capturing all the action\, camara
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-108114-road-to-the-nhl-winter-class
+ ic/
+END:VEVENT
+END:VCALENDAR

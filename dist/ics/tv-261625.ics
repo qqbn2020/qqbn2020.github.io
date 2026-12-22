@@ -4,16 +4,19 @@ PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:追剧日历 · Here Come the Irish
+X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-261625-2026-12-14@qqbn2020.github.io
-DTSTAMP:20261218T011856Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:[剧] Here Come the Irish S03E01 第 1 集
-DESCRIPTION:Peacock｜Documents life on and off the field of the legendary 
- University of Notre Dame Fighting Irish football team through exclusive be
- hind-the-scenes footage and interviews with those closest to the program.
+UID:tv-261625-2026-12-21@qqbn2020.github.io
+DTSTAMP:20261222T090859Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:[剧] Here Come the Irish S03E02 第 2 集
+DESCRIPTION:平台：Peacock / 日期：2026-12-21（北京时间） / Docu
+ ments life on and off the field of the legendary University of Notre Dame 
+ Fighting Irish football team through exclusive behind-the-scenes footage a
+ nd interviews with those closest to the program.
 CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-261625-here-come-the-irish/
 END:VEVENT
 END:VCALENDAR
