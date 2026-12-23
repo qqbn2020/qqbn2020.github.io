@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Texas Parks and Wildlife
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-68317-2026-12-20@qqbn2020.github.io
+DTSTAMP:20261223T132359Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:[剧] Texas Parks and Wildlife S42E08 第 8 集
+DESCRIPTION:平台：PBS / 日期：2026-12-20（北京时间） / A weekly
+  outdoors/nature series focusing on the incredible diversity of wildlife\,
+  scenic locations and fascinating characters that make Texas unique.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-68317-texas-parks-and-wildlife/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-68317-2026-12-27@qqbn2020.github.io
+DTSTAMP:20261223T132359Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:[剧] Texas Parks and Wildlife S42E09 第 9 集
+DESCRIPTION:平台：PBS / 日期：2026-12-27（北京时间） / A weekly
+  outdoors/nature series focusing on the incredible diversity of wildlife\,
+  scenic locations and fascinating characters that make Texas unique.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-68317-texas-parks-and-wildlife/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-68317-2027-01-03@qqbn2020.github.io
+DTSTAMP:20261223T132359Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:[剧] Texas Parks and Wildlife S42E10 第 10 集
+DESCRIPTION:平台：PBS / 日期：2027-01-03（北京时间） / A weekly
+  outdoors/nature series focusing on the incredible diversity of wildlife\,
+  scenic locations and fascinating characters that make Texas unique.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-68317-texas-parks-and-wildlife/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-68317-2027-01-10@qqbn2020.github.io
+DTSTAMP:20261223T132359Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:[剧] Texas Parks and Wildlife S42E11 第 11 集
+DESCRIPTION:平台：PBS / 日期：2027-01-10（北京时间） / A weekly
+  outdoors/nature series focusing on the incredible diversity of wildlife\,
+  scenic locations and fascinating characters that make Texas unique.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-68317-texas-parks-and-wildlife/
+END:VEVENT
+END:VCALENDAR

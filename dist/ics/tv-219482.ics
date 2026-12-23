@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Equal Justice with Judge Eboni K. Williams
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-219482-2027-01-28@qqbn2020.github.io
+DTSTAMP:20261223T132359Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:[剧] Equal Justice with Judge Eboni K. Williams S04E42 第 42 集
+DESCRIPTION:平台：Syndication / 日期：2027-01-28（北京时间）
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-219482-equal-justice-with-judge-ebo
+ ni-k-william/
+END:VEVENT
+END:VCALENDAR
