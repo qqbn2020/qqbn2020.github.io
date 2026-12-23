@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · The Promised Land
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-256560-2026-12-25@qqbn2020.github.io
+DTSTAMP:20261223T170758Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:[剧] The Promised Land S02E04 第 4 集
+DESCRIPTION:平台：YouTube / 日期：2026-12-25（北京时间） / On t
+ heir way from Egypt to the promised land\, Moses and his family struggle t
+ o manage the hardest part of their nation's journey: the people.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-256560-the-promised-land/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-256560-2027-01-01@qqbn2020.github.io
+DTSTAMP:20261223T170758Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[剧] The Promised Land S02E05 第 5 集
+DESCRIPTION:平台：YouTube / 日期：2027-01-01（北京时间） / On t
+ heir way from Egypt to the promised land\, Moses and his family struggle t
+ o manage the hardest part of their nation's journey: the people.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-256560-the-promised-land/
+END:VEVENT
+END:VCALENDAR

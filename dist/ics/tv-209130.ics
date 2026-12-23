@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Slumberkins
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-209130-2027-02-04@qqbn2020.github.io
+DTSTAMP:20261223T170758Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:[剧] Slumberkins S02E01–E09 本日上线 9 集
+DESCRIPTION:平台：Apple TV / 日期：2027-02-04（北京时间） / Emb
+ ark on adventures with Bigfoot\, Unicorn\, Sloth\, Yak\, and Fox as they e
+ xplore a world of feelings in this Jim Henson Company series that brings t
+ he emotional learning of Slumberkins to life.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-209130-slumberkins/
+END:VEVENT
+END:VCALENDAR

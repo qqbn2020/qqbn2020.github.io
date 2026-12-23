@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · The Sticks
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-310456-2027-02-04@qqbn2020.github.io
+DTSTAMP:20261223T170758Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:[剧] The Sticks S01E01 第 1 集
+DESCRIPTION:平台：Netflix / 日期：2027-02-04（北京时间） / Afte
+ r tragedy shakes a small town\, Harper Sullivan takes over the high school
+  hockey team her late husband left behind. For a brotherhood of young play
+ ers\, the season brings first love\, fractured loya
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-310456-the-sticks/
+END:VEVENT
+END:VCALENDAR
