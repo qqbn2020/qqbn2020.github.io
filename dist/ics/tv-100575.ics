@@ -3,19 +3,18 @@ VERSION:2.0
 PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:追剧日历 · Tyler Perry's Ruthless
+X-WR-CALNAME:追剧日历 · 残酷无情
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-100575-2026-12-22@qqbn2020.github.io
-DTSTAMP:20261223T050218Z
+DTSTAMP:20261223T090917Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:[剧] Tyler Perry's Ruthless S06E15 第 15 集
-DESCRIPTION:平台：BET+ / 日期：2026-12-22（北京时间） / A spino
- ff of "The Oval\," follows Ruth Truesdale as she's forced to play nice wit
- h a scandalous religious cult of powerful sex crazed fanatics in the hopes
-  of freeing herself and her daughter.
+SUMMARY:[剧] 残酷无情 S06E15 欲望囚徒
+DESCRIPTION:平台：BET+ / 日期：2026-12-22（北京时间） / 奥巴
+ 迪亚意识到，至尊在这位大人物面前恐怕要遇到麻烦了
+ 。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-100575-tyler-perrys-ruthless/
 END:VEVENT
