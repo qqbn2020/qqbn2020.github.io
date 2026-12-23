@@ -8,27 +8,28 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-251941-2026-12-22@qqbn2020.github.io
-DTSTAMP:20261222T205932Z
+DTSTAMP:20261223T012648Z
 DTSTART:20261222T010000Z
 DTEND:20261222T012100Z
-SUMMARY:[剧] 圣丹尼斯医院 S03E07 第 7 集
-DESCRIPTION:平台：NBC / 北京时间：2026-12-22 09:00 / 在俄勒冈
- 州一家医院里，一群性格各异的医生和护士经费拮据却
- 尽职尽责，一边照顾病患、彼此照应，一边努力撑住局
- 面。
+SUMMARY:[剧] 圣丹尼斯医院 S03E07 这场派对最适合请圣诞老
+ 人来
+DESCRIPTION:平台：NBC / 北京时间：2026-12-22 09:00 / 尽管遭遇
+ 了一些挫折，乔伊斯仍试图举办一场完美的圣诞派对。
+ 马特和塞雷娜遇到了圣丹尼斯医院新晋的「人气情侣」
+ 。亚历克斯和蒂姆参加了一场姜饼屋比赛。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-251941-st-denis-medical/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-251941-2027-01-05@qqbn2020.github.io
-DTSTAMP:20261222T205932Z
+DTSTAMP:20261223T012648Z
 DTSTART:20270105T010000Z
 DTEND:20270105T020000Z
-SUMMARY:[剧] 圣丹尼斯医院 S03E08 第 8 集
-DESCRIPTION:平台：NBC / 北京时间：2027-01-05 09:00 / 在俄勒冈
- 州一家医院里，一群性格各异的医生和护士经费拮据却
- 尽职尽责，一边照顾病患、彼此照应，一边努力撑住局
- 面。
+SUMMARY:[剧] 圣丹尼斯医院 S03E08 未选择的路
+DESCRIPTION:平台：NBC / 北京时间：2027-01-05 09:00 / 亚历克斯
+ 和阿什莉在讲授新手父母课程时发生争执。乔伊斯回想
+ 起自己对舞台的热爱。布鲁斯考虑加入陆军预备役。塞
+ 雷娜鼓励罗恩重温当年当电台 DJ 的辉煌岁月。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-251941-st-denis-medical/
 END:VEVENT

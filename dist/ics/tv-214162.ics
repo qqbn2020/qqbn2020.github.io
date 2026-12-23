@@ -8,33 +8,27 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-214162-2026-12-21@qqbn2020.github.io
-DTSTAMP:20261222T205932Z
+DTSTAMP:20261223T012648Z
 DTSTART:20261221T013000Z
 DTEND:20261221T015200Z
-SUMMARY:[剧] 动物管制官 S05E11 第 11 集
-DESCRIPTION:平台：FOX / 北京时间：2026-12-21 09:30 / 动物很单
- 纯，人类却不然，一群地方动物管制工作人员的生活因
- 此变得复杂起来。领队弗兰克是位固执己见、性格古怪
- 的动物管制官，他或许没上过大学，却依然是在场最博
- 学的人。弗兰克曾是一名警察，因试图揭露部门内部的
- 腐败而被解雇，从此变得愤世嫉俗、脾气暴躁。尽管外
- 表冷硬，他却拥有近乎超人般的理解动物的能力。
+SUMMARY:[剧] 动物管制官 S05E11 逃跑的狗与牛皮鞭
+DESCRIPTION:平台：FOX / 北京时间：2026-12-21 09:30 / 艾米丽回
+ 归掌管后的首场活动被 Pax Romana 的屋顶派对抢尽风头。
+ 与此同时，弗兰克和维多利亚各自应对约会难题。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-214162-animal-control/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-214162-2026-12-28@qqbn2020.github.io
-DTSTAMP:20261222T205932Z
+DTSTAMP:20261223T012648Z
 DTSTART:20261228T013000Z
 DTEND:20261228T023000Z
-SUMMARY:[剧] 动物管制官 S05E12 第 12 集
-DESCRIPTION:平台：FOX / 北京时间：2026-12-28 09:30 / 动物很单
- 纯，人类却不然，一群地方动物管制工作人员的生活因
- 此变得复杂起来。领队弗兰克是位固执己见、性格古怪
- 的动物管制官，他或许没上过大学，却依然是在场最博
- 学的人。弗兰克曾是一名警察，因试图揭露部门内部的
- 腐败而被解雇，从此变得愤世嫉俗、脾气暴躁。尽管外
- 表冷硬，他却拥有近乎超人般的理解动物的能力。
+SUMMARY:[剧] 动物管制官 S05E12 郊狼与鸡骨头
+DESCRIPTION:平台：FOX / 北京时间：2026-12-28 09:30 / 市议会会
+ 议临近，团队使出浑身解数，力争击败 Pax Romana 保住主
+ 要动物管制单位的地位。与此同时，弗兰克和维多利亚
+ 面对接吻后的余波，施雷德则准备将与艾米丽的关系再
+ 推进一步。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-214162-animal-control/
 END:VEVENT

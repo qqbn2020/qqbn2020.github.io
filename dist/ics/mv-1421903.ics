@@ -3,17 +3,20 @@ VERSION:2.0
 PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:追剧日历 · 狼人
+X-WR-CALNAME:追剧日历 · 狼人魔咒
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-1421903@qqbn2020.github.io
-DTSTAMP:20261222T205932Z
+DTSTAMP:20261223T012648Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:[电影] 狼人
-DESCRIPTION:平台：院线 / 日期：2026-12-25（北京时间） / 一
- 段关于奉献、永劫沉沦与人性深处恶魔的骇人故事。
+SUMMARY:[电影] 狼人魔咒
+DESCRIPTION:平台：院线 / 日期：2026-12-25（北京时间） / 1305
+ 年的英格兰，一名哑巴农民每逢月圆便会诅咒般地变成
+ 嗜血狼人。当国王派遣猎狼队清剿狼群，他被迫加入队
+ 伍，在竭力隐藏秘密的同时，挣扎于拯救家人与自身灵
+ 魂的命运之间。
 CATEGORIES:电影
 URL:https://qqbn2020.github.io/title/mv-1421903-werwulf/
 END:VEVENT
