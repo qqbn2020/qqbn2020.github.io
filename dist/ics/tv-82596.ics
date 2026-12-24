@@ -8,14 +8,13 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-82596-2026-12-24@qqbn2020.github.io
-DTSTAMP:20261224T132312Z
+DTSTAMP:20261224T170557Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:[剧] 艾米丽在巴黎 S06E01–E10 本日上线 10 集
-DESCRIPTION:平台：Netflix / 日期：2026-12-24（北京时间） / 芝
- 加哥市场营销主管艾米丽·库珀得到一份在巴黎供职的理
- 想工作，她一面拥抱充满挑战的新生活，一面努力兼顾
- 职业、友情和爱情。
+DESCRIPTION:平台：Netflix / 日期：2026-12-24（北京时间） / 艾
+ 米丽一边在办公室应付难缠的皇室人物，一边公私兼顾
+ ，在希腊办了一场酒意正浓、热闹非凡的单身派对。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-82596-emily-in-paris/
 END:VEVENT

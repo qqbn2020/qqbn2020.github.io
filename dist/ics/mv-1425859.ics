@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · 残留
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:mv-1425859@qqbn2020.github.io
+DTSTAMP:20261224T170557Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:[电影] 残留
+DESCRIPTION:平台：院线 / 日期：2027-02-05（北京时间） / 隐
+ 居的建筑师泰特·戈登来到一座海滨小镇，准备完成自己
+ 的最新项目。在那里，他遇到了一位迷人的年轻女子。
+ 她让他逐渐走出封闭的内心世界，却也将他卷入了一桩
+ 笼罩着整座小镇的致命谜团之中。
+CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1425859-remain/
+END:VEVENT
+END:VCALENDAR
