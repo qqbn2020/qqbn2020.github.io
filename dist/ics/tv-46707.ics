@@ -7,12 +7,12 @@ X-WR-CALNAME:追剧日历 · WWE Main Event
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-46707-2026-12-17@qqbn2020.github.io
-DTSTAMP:20261220T131112Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:[剧] WWE Main Event S15E51 第 51 集
-DESCRIPTION:平台：YouTube / 日期：2026-12-17（北京时间） / WWE 
+UID:tv-46707-2026-12-24@qqbn2020.github.io
+DTSTAMP:20261224T012438Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:[剧] WWE Main Event S15E52 第 52 集
+DESCRIPTION:平台：YouTube / 日期：2026-12-24（北京时间） / WWE 
  Main Event is an American professional wrestling program produced by WWE. 
  Currently\, episodes typically consist of two or three prerecorded matches
   that are filmed before Raw and Smackdown.

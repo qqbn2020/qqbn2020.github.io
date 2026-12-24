@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Oddity Archive
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-215920-2026-12-23@qqbn2020.github.io
+DTSTAMP:20261224T012438Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:[剧] Oddity Archive S15E09 第 9 集
+DESCRIPTION:平台：YouTube / 日期：2026-12-23（北京时间） / The 
+ Oddity Archive is a web series that revolves around the "cultural dustbin"
+ \, especially as it pertains to media. The Archive also functions as an ac
+ tual archive of sorts\, with a modest collection o
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-215920-oddity-archive/
+END:VEVENT
+END:VCALENDAR

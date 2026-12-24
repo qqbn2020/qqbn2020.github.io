@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-248830-2026-12-22@qqbn2020.github.io
-DTSTAMP:20261223T205712Z
+DTSTAMP:20261224T012438Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:[剧] Stick S02E09 放手一挥
@@ -20,15 +20,13 @@ URL:https://qqbn2020.github.io/title/tv-248830-stick/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-248830-2026-12-29@qqbn2020.github.io
-DTSTAMP:20261223T205712Z
+DTSTAMP:20261224T012438Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:[剧] Stick S02E10 第 10 集
-DESCRIPTION:平台：Apple TV / 日期：2026-12-29（北京时间） / 前
- 职业高尔夫球手普莱斯·卡希尔在职业生涯受挫、婚姻破
- 裂后，决定培养一名天赋出众却问题缠身的17岁少年桑提
- 。在高尔夫球场内外，两人逐渐建立起特殊的关系，也
- 各自寻找人生的新方向。
+SUMMARY:[剧] Stick S02E10 旁若无人
+DESCRIPTION:平台：Apple TV / 日期：2026-12-29（北京时间） / 桑
+ 提和普莱斯在决赛轮同组竞技，数百万奖金悬于一线，
+ 两人联手奉上精彩对决。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-248830-stick/
 END:VEVENT

@@ -8,15 +8,12 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-254630-2026-12-23@qqbn2020.github.io
-DTSTAMP:20261223T205712Z
+DTSTAMP:20261224T012438Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:[剧] 12 12 12 S01E08 第 8 集
-DESCRIPTION:平台：Apple TV / 日期：2026-12-23（北京时间） / 一
- 宗劫案，经历12个月密谋、12小时行动。盗贼若在12天内
- 逃过法网，就会从此逍遥法外。故事横跨三条惊心动魄
- 的时间线，一名联邦探员与一名职业罪犯在欧洲展开生
- 死追逐。
+SUMMARY:[剧] 12 12 12 S01E08 血债血偿
+DESCRIPTION:平台：Apple TV / 日期：2026-12-23（北京时间） / 保
+ 罗孤注一掷、放手一搏。杰克直面自己的心魔。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-254630-12-12-12/
 END:VEVENT
