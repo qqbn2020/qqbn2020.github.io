@@ -7,38 +7,25 @@ X-WR-CALNAME:追剧日历 · 烈酒私酿者
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-46268-2026-12-16@qqbn2020.github.io
-DTSTAMP:20261219T130706Z
-DTSTART:20261216T010000Z
-DTEND:20261216T020000Z
-SUMMARY:[剧] 烈酒私酿者 S16E11 第 11 集
-DESCRIPTION:平台：Discovery / 北京时间：2026-12-16 09:00 / 　　
- 讲述一群与众不同的人在肯塔基州阿巴拉契亚山脉、北
- 卡罗来纳州、南卡罗来纳州、田纳西州和弗吉尼亚州生
- 产酒类的生活。
-CATEGORIES:剧集
-URL:https://qqbn2020.github.io/title/tv-46268-moonshiners/
-END:VEVENT
-BEGIN:VEVENT
-UID:tv-46268-2026-12-23@qqbn2020.github.io
-DTSTAMP:20261219T130706Z
-DTSTART:20261223T010000Z
-DTEND:20261223T020000Z
-SUMMARY:[剧] 烈酒私酿者 S16E12 The Moonshine Triangle
-DESCRIPTION:平台：Discovery / 北京时间：2026-12-23 09:00 / 　　
- 讲述一群与众不同的人在肯塔基州阿巴拉契亚山脉、北
- 卡罗来纳州、南卡罗来纳州、田纳西州和弗吉尼亚州生
- 产酒类的生活。
-CATEGORIES:剧集
-URL:https://qqbn2020.github.io/title/tv-46268-moonshiners/
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-46268-2026-12-30@qqbn2020.github.io
-DTSTAMP:20261219T130706Z
+DTSTAMP:20261224T132312Z
 DTSTART:20261230T010000Z
 DTEND:20261230T020000Z
-SUMMARY:[剧] 烈酒私酿者 S16E13 Nuts Galore
+SUMMARY:[剧] 烈酒私酿者 S16E12 第 12 集
 DESCRIPTION:平台：Discovery / 北京时间：2026-12-30 09:00 / 　　
+ 讲述一群与众不同的人在肯塔基州阿巴拉契亚山脉、北
+ 卡罗来纳州、南卡罗来纳州、田纳西州和弗吉尼亚州生
+ 产酒类的生活。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-46268-moonshiners/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-46268-2027-01-06@qqbn2020.github.io
+DTSTAMP:20261224T132312Z
+DTSTART:20270106T010000Z
+DTEND:20270106T020000Z
+SUMMARY:[剧] 烈酒私酿者 S16E13 Bootlegging Beast
+DESCRIPTION:平台：Discovery / 北京时间：2027-01-06 09:00 / 　　
  讲述一群与众不同的人在肯塔基州阿巴拉契亚山脉、北
  卡罗来纳州、南卡罗来纳州、田纳西州和弗吉尼亚州生
  产酒类的生活。
