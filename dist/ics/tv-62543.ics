@@ -7,12 +7,12 @@ X-WR-CALNAME:追剧日历 · 小小强森一家亲
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-62543-2026-12-16@qqbn2020.github.io
-DTSTAMP:20261219T130706Z
-DTSTART:20261216T020000Z
-DTEND:20261216T030000Z
-SUMMARY:[剧] 小小强森一家亲 S18E05 第 5 集
-DESCRIPTION:平台：TLC / 北京时间：2026-12-16 10:00 / 强森家庭
+UID:tv-62543-2026-12-23@qqbn2020.github.io
+DTSTAMP:20261225T050459Z
+DTSTART:20261223T020000Z
+DTEND:20261223T030000Z
+SUMMARY:[剧] 小小强森一家亲 S18E06 第 6 集
+DESCRIPTION:平台：TLC / 北京时间：2026-12-23 10:00 / 强森家庭
  的7名成员很容易引人注目，因为他们都有软骨发育不全
  的侏儒症。爸爸特伦特、妈妈安珀有五个不到16岁的孩子
  。除了亲生的约拿和伊丽莎白，还有三个领养的孩子：
@@ -25,13 +25,12 @@ CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-62543-7-little-johnstons/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-62543-2026-12-23@qqbn2020.github.io
-DTSTAMP:20261219T130706Z
-DTSTART:20261223T020000Z
-DTEND:20261223T030000Z
-SUMMARY:[剧] 小小强森一家亲 S18E06 You're Not Leaving Dressed Like 
- That
-DESCRIPTION:平台：TLC / 北京时间：2026-12-23 10:00 / 强森家庭
+UID:tv-62543-2026-12-30@qqbn2020.github.io
+DTSTAMP:20261225T050459Z
+DTSTART:20261230T020000Z
+DTEND:20261230T030000Z
+SUMMARY:[剧] 小小强森一家亲 S18E07 I'm Not Going to Tell You Again
+DESCRIPTION:平台：TLC / 北京时间：2026-12-30 10:00 / 强森家庭
  的7名成员很容易引人注目，因为他们都有软骨发育不全
  的侏儒症。爸爸特伦特、妈妈安珀有五个不到16岁的孩子
  。除了亲生的约拿和伊丽莎白，还有三个领养的孩子：

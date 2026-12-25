@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Bad Girls Club
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-4940-2026-12-26@qqbn2020.github.io
+DTSTAMP:20261225T050459Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:[剧] Bad Girls Club S18E01 第 1 集
+DESCRIPTION:平台：Oxygen / 日期：2026-12-26（北京时间） / A cas
+ t of young women\, who recognize that their outrageous behavior has hinder
+ ed their relationships\, careers and lives\, are brought together in a bea
+ utiful mansion. They claim they want to change\, bu
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-4940-bad-girls-club/
+END:VEVENT
+END:VCALENDAR
