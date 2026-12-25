@@ -7,21 +7,8 @@ X-WR-CALNAME:追剧日历 · Let's Make a Deal
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-114439-2026-12-22@qqbn2020.github.io
-DTSTAMP:20261225T155205Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:[剧] Let's Make a Deal S18E65 第 65 集
-DESCRIPTION:平台：CBS / 日期：2026-12-22（北京时间） / Audience
-  members dress up in outlandish costumes to get host Wayne Brady's attenti
- on in an attempt to make deals for trips\, prizes\, cars or cash\, while t
- rying to avoid the dreaded Zonks.
-CATEGORIES:剧集
-URL:https://qqbn2020.github.io/title/tv-114439-lets-make-a-deal/
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-114439-2026-12-23@qqbn2020.github.io
-DTSTAMP:20261225T155205Z
+DTSTAMP:20261225T185104Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[剧] Let's Make a Deal S18E66 第 66 集
@@ -34,7 +21,7 @@ URL:https://qqbn2020.github.io/title/tv-114439-lets-make-a-deal/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-114439-2026-12-24@qqbn2020.github.io
-DTSTAMP:20261225T155205Z
+DTSTAMP:20261225T185104Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:[剧] Let's Make a Deal S18E67 第 67 集

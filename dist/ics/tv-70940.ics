@@ -7,21 +7,8 @@ X-WR-CALNAME:追剧日历 · The Boulet Brothers' Dragula
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-70940-2026-12-22@qqbn2020.github.io
-DTSTAMP:20261225T155205Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:[剧] The Boulet Brothers' Dragula S07E09 第 9 集
-DESCRIPTION:平台：Netflix / 日期：2026-12-22（北京时间） / Host
- ed by The Boulet Brothers\, this reality competition show features monster
-  drag artists from around the world competing for a chance to win $100\,00
- 0 and the title of "Dragula\, The World's Next Drag
-CATEGORIES:剧集
-URL:https://qqbn2020.github.io/title/tv-70940-the-boulet-brothers-dragula/
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-70940-2026-12-29@qqbn2020.github.io
-DTSTAMP:20261225T155205Z
+DTSTAMP:20261225T185104Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:[剧] The Boulet Brothers' Dragula S07E10 第 10 集

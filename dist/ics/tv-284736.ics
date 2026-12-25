@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-284736-2027-01-16@qqbn2020.github.io
-DTSTAMP:20261225T155205Z
+DTSTAMP:20261225T185104Z
 DTSTART:20270116T030000Z
 DTEND:20270116T040000Z
 SUMMARY:[剧] 警察世家：波士顿 S02E09 第 9 集
@@ -26,7 +26,7 @@ URL:https://qqbn2020.github.io/title/tv-284736-boston-blue/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-284736-2027-01-23@qqbn2020.github.io
-DTSTAMP:20261225T155205Z
+DTSTAMP:20261225T185104Z
 DTSTART:20270123T030000Z
 DTEND:20270123T040000Z
 SUMMARY:[剧] 警察世家：波士顿 S02E10 第 10 集
@@ -44,11 +44,29 @@ URL:https://qqbn2020.github.io/title/tv-284736-boston-blue/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-284736-2027-01-30@qqbn2020.github.io
-DTSTAMP:20261225T155205Z
+DTSTAMP:20261225T185104Z
 DTSTART:20270130T030000Z
 DTEND:20270130T040000Z
 SUMMARY:[剧] 警察世家：波士顿 S02E11
 DESCRIPTION:平台：CBS / 北京时间：2027-01-30 11:00 / 《警察世
+ 家：波士顿》是由CBS制作的制作的剧集，讲述前纽约警
+ 局探员丹尼·里根在一起涉及其小儿子肖恩的案件后，转
+ 而加入波士顿警局。他与莉娜·西尔弗搭档——她出身当
+ 地著名警察世家，是家中长女，也是前途无量的“明日
+ 之星”。她的祖父彼得斯牧师是波士顿一所历史悠久的
+ 浸信会教堂里颇具声望的宗教领袖；他同时是波士顿地
+ 区检察官梅·西尔弗的父亲，以及警局总监莎拉·西尔弗
+ （最初称为阿什莉）和新晋巡警乔纳·西尔弗（最初
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-284736-boston-blue/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-284736-2027-02-06@qqbn2020.github.io
+DTSTAMP:20261225T185104Z
+DTSTART:20270206T030000Z
+DTEND:20270206T040000Z
+SUMMARY:[剧] 警察世家：波士顿 S02E12
+DESCRIPTION:平台：CBS / 北京时间：2027-02-06 11:00 / 《警察世
  家：波士顿》是由CBS制作的制作的剧集，讲述前纽约警
  局探员丹尼·里根在一起涉及其小儿子肖恩的案件后，转
  而加入波士顿警局。他与莉娜·西尔弗搭档——她出身当

@@ -8,23 +8,8 @@ X-WR-CALNAME:追剧日历 · The Bald and the Beautiful with Trixie and Kat
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-328498-2026-12-22@qqbn2020.github.io
-DTSTAMP:20261225T155205Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:[剧] The Bald and the Beautiful with Trixie and Katya S07E50 第 5
- 0 集
-DESCRIPTION:平台：TV / 日期：2026-12-22（北京时间） / The Bald 
- and the Beautiful with Trixie and Katya features a pair of grizzled gay gh
- ouls sitting on chairs\, holding microphones\, and discussing their fabulo
- us lives in Tinseltown (featuring occasional 
-CATEGORIES:剧集
-URL:https://qqbn2020.github.io/title/tv-328498-the-bald-and-the-beautiful-w
- ith-trixie-a/
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-328498-2026-12-29@qqbn2020.github.io
-DTSTAMP:20261225T155205Z
+DTSTAMP:20261225T185104Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:[剧] The Bald and the Beautiful with Trixie and Katya S07E51 第 5
@@ -39,7 +24,7 @@ URL:https://qqbn2020.github.io/title/tv-328498-the-bald-and-the-beautiful-w
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-328498-2027-01-05@qqbn2020.github.io
-DTSTAMP:20261225T155205Z
+DTSTAMP:20261225T185104Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:[剧] The Bald and the Beautiful with Trixie and Katya S07E52 第 5

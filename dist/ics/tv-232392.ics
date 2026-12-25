@@ -7,21 +7,8 @@ X-WR-CALNAME:追剧日历 · Cutlers Court
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-232392-2026-12-22@qqbn2020.github.io
-DTSTAMP:20261225T155205Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:[剧] Cutlers Court S04E45 第 45 集
-DESCRIPTION:平台：Syndication / 日期：2026-12-22（北京时间） / 
- Dana and Keith Cutler\, the only married judges to preside over a TV court
-  show\, hear a range of relationship disputes from real litigants. When th
- e disagreement comes to a boiling point\, the Cutlers b
-CATEGORIES:剧集
-URL:https://qqbn2020.github.io/title/tv-232392-cutlers-court/
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-232392-2026-12-28@qqbn2020.github.io
-DTSTAMP:20261225T155205Z
+DTSTAMP:20261225T185104Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:[剧] Cutlers Court S04E46 第 46 集
