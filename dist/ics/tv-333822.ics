@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · JCW Lunacy
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-333822-2026-12-24@qqbn2020.github.io
+DTSTAMP:20261225T155205Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:[剧] JCW Lunacy S03E50 第 50 集
+DESCRIPTION:平台：TV / 日期：2026-12-24（北京时间） / JCW Lunac
+ y is a professional wrestling streaming television program produced by Jug
+ galo Championship Wrestling.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-333822-jcw-lunacy/
+END:VEVENT
+END:VCALENDAR

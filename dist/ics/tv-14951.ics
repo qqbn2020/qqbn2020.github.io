@@ -8,40 +8,43 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-14951-2027-01-14@qqbn2020.github.io
-DTSTAMP:20261225T050459Z
+DTSTAMP:20261225T155205Z
 DTSTART:20270114T010000Z
 DTEND:20270114T020000Z
-SUMMARY:[剧] 自然 S45E06 第 6 集
-DESCRIPTION:平台：PBS / 北京时间：2027-01-14 09:00 / 　　《自
- 然》是一部野生动物纪录片，自1982年以来就一直在PBS播
- 出。 《自然》赢得了无数艾美奖。 纪录片探索了许多不
- 同的动物，植物以及自然世界的其他方面。
+SUMMARY:[剧] 自然 S45E06 第 6 集 与大卫·爱登堡共探野性伦
+ 敦
+DESCRIPTION:平台：PBS / 北京时间：2027-01-14 09:00 / 伦敦是首
+ 个被授予国家公园地位的城市。从圣保罗大教堂上空捕
+ 猎的游隼，到里士满公园里发情争斗的马鹿，这座城市
+ 处处生机勃勃——只要你知道该去哪里寻找。而大卫·爱
+ 登堡爵士知道该去哪里寻找。他在伦敦生活了75年，如今
+ 担任向导，带你探索那些适应了伦敦繁忙街道、轰鸣的
+ 地下和蜿蜒水道的城市野生动物。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-14951-nature/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-14951-2027-01-21@qqbn2020.github.io
-DTSTAMP:20261225T050459Z
+DTSTAMP:20261225T155205Z
 DTSTART:20270121T010000Z
 DTEND:20270121T020000Z
-SUMMARY:[剧] 自然 S45E07 第 7 集
-DESCRIPTION:平台：PBS / 北京时间：2027-01-21 09:00 / 　　《自
- 然》是一部野生动物纪录片，自1982年以来就一直在PBS播
- 出。 《自然》赢得了无数艾美奖。 纪录片探索了许多不
- 同的动物，植物以及自然世界的其他方面。
+SUMMARY:[剧] 自然 S45E07 第 7 集 美国亚马逊：隐秘森林
+DESCRIPTION:平台：PBS / 北京时间：2027-01-21 09:00 / 一段旅程
+ ，揭示南部沼泽最深处的壮丽生命——从液体森林底部
+ 那些默默无闻的英雄，到统治树冠层的高飞杂技演员。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-14951-nature/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-14951-2027-01-28@qqbn2020.github.io
-DTSTAMP:20261225T050459Z
+DTSTAMP:20261225T155205Z
 DTSTART:20270128T010000Z
 DTEND:20270128T020000Z
-SUMMARY:[剧] 自然 S45E08 第 8 集
-DESCRIPTION:平台：PBS / 北京时间：2027-01-28 09:00 / 　　《自
- 然》是一部野生动物纪录片，自1982年以来就一直在PBS播
- 出。 《自然》赢得了无数艾美奖。 纪录片探索了许多不
- 同的动物，植物以及自然世界的其他方面。
+SUMMARY:[剧] 自然 S45E08 第 8 集 美国亚马逊：秘密河流
+DESCRIPTION:平台：PBS / 北京时间：2027-01-28 09:00 / 一段沿南
+ 方最狂野河流展开的探索之旅，沉浸式邂逅令人惊叹的
+ 野生动物，近距离观察自然历史，并从源头到大海揭示
+ 出人意料的发现。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-14951-nature/
 END:VEVENT

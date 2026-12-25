@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · 探长林尼
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-274479-2027-01-19@qqbn2020.github.io
+DTSTAMP:20261225T155205Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:[剧] 探长林尼 S02E01 第 1 集
+DESCRIPTION:平台：BritBox / 日期：2027-01-19（北京时间） / 剧
+ 情围绕英国侦探托马斯·林利警官及其搭档芭芭拉·哈弗
+ 斯警官展开，他们在解决与社会问题交织的犯罪案件的
+ 过程中合作。作为第八代阿舍顿伯爵，林利出身于英国
+ 王室之外的最高贵族阶层，而哈弗斯则是一位敏锐的女
+ 性，没有显赫的家世。他们的社会地位差异常常带来有
+ 趣的对话和不同的视角，从而探讨阶级与性别的主题。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-274479-lynley/
+END:VEVENT
+END:VCALENDAR

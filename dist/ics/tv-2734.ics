@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-2734-2027-01-08@qqbn2020.github.io
-DTSTAMP:20261225T050459Z
+DTSTAMP:20261225T155205Z
 DTSTART:20270108T020000Z
 DTEND:20270108T030000Z
 SUMMARY:[剧] 法律与秩序：特殊受害者 S28E08 越轨
@@ -21,27 +21,27 @@ URL:https://qqbn2020.github.io/title/tv-2734-law-order-special-victims-unit
  /
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-2734-2027-01-14@qqbn2020.github.io
-DTSTAMP:20261225T050459Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
+UID:tv-2734-2027-01-15@qqbn2020.github.io
+DTSTAMP:20261225T155205Z
+DTSTART:20270115T020000Z
+DTEND:20270115T030000Z
 SUMMARY:[剧] 法律与秩序：特殊受害者 S28E09 第 9 集
-DESCRIPTION:平台：NBC / 日期：2027-01-14（北京时间） / 被残
- 忍杀害的年轻女子、被虐的婴儿、被近亲性侵害的女童
- 、家暴阴影下手足无措的妇女、失调扭曲的家庭关系、
- 很想用心但每每力有未迨的父母、杵在社会家庭人际边
- 缘人性的灰色地带。SVU每回总是触动那块让人无从防备
- 的柔软地带，可爱的孩童，无辜的弱势个体（受性侵害
- 者、同性恋、精神病患），每个人都多少有些经验感触
- 的亲子、家庭关系。不见得得是多复杂的剧情，像今天
- ，忙于工作单亲母亲剧烈摇晃死自己的一岁多幼女(Shake
+DESCRIPTION:平台：NBC / 北京时间：2027-01-15 10:00 / 被残忍杀
+ 害的年轻女子、被虐的婴儿、被近亲性侵害的女童、家
+ 暴阴影下手足无措的妇女、失调扭曲的家庭关系、很想
+ 用心但每每力有未迨的父母、杵在社会家庭人际边缘人
+ 性的灰色地带。SVU每回总是触动那块让人无从防备的柔
+ 软地带，可爱的孩童，无辜的弱势个体（受性侵害者、
+ 同性恋、精神病患），每个人都多少有些经验感触的亲
+ 子、家庭关系。不见得得是多复杂的剧情，像今天，忙
+ 于工作单亲母亲剧烈摇晃死自己的一岁多幼女(Shake
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-2734-law-order-special-victims-unit
  /
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-2734-2027-01-21@qqbn2020.github.io
-DTSTAMP:20261225T050459Z
+DTSTAMP:20261225T155205Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:[剧] 法律与秩序：特殊受害者 S28E10 第 10 集
@@ -60,7 +60,7 @@ URL:https://qqbn2020.github.io/title/tv-2734-law-order-special-victims-unit
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-2734-2027-01-28@qqbn2020.github.io
-DTSTAMP:20261225T050459Z
+DTSTAMP:20261225T155205Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:[剧] 法律与秩序：特殊受害者 S28E11 第 11 集

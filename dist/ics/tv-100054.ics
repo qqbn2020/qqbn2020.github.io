@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · I Like to Watch
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-100054-2026-12-24@qqbn2020.github.io
+DTSTAMP:20261225T155205Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:[剧] I Like to Watch S08E12 第 12 集
+DESCRIPTION:平台：YouTube / 日期：2026-12-24（北京时间） / Trix
+ ie and Katya fans rejoice! The Drag Race All Stars have a new show 'I Like
+  to Watch' where they watch Netflix shows and give us their take.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-100054-i-like-to-watch/
+END:VEVENT
+END:VCALENDAR
