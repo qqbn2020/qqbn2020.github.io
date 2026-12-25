@@ -8,13 +8,13 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-1145110@qqbn2020.github.io
-DTSTAMP:20261224T205643Z
+DTSTAMP:20261225T012456Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[电影] 国王
-DESCRIPTION:平台：院线 / 日期：2026-12-23（北京时间） / 　
- 　导师和弟子踏上了危险的旅程，在压倒性的困难和无
- 情的环境中，将他们的生存技能推到了极限。
+DESCRIPTION:平台：院线 / 日期：2026-12-23（北京时间） / 导
+ 师和弟子踏上了危险的旅程，在压倒性的困难和无情的
+ 环境中，将他们的生存技能推到了极限。
 CATEGORIES:电影
 URL:https://qqbn2020.github.io/title/mv-1145110-x/
 END:VEVENT

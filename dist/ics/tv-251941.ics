@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-251941-2026-12-22@qqbn2020.github.io
-DTSTAMP:20261224T205643Z
+DTSTAMP:20261225T012456Z
 DTSTART:20261222T010000Z
 DTEND:20261222T012200Z
 SUMMARY:[剧] 圣丹尼斯医院 S03E07 这场派对最适合请圣诞老
@@ -22,7 +22,7 @@ URL:https://qqbn2020.github.io/title/tv-251941-st-denis-medical/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-251941-2027-01-05@qqbn2020.github.io
-DTSTAMP:20261224T205643Z
+DTSTAMP:20261225T012456Z
 DTSTART:20270105T010000Z
 DTEND:20270105T020000Z
 SUMMARY:[剧] 圣丹尼斯医院 S03E08 未选择的路
@@ -30,6 +30,19 @@ DESCRIPTION:平台：NBC / 北京时间：2027-01-05 09:00 / 亚历克斯
  和阿什莉在讲授新手父母课程时发生争执。乔伊斯回想
  起自己对舞台的热爱。布鲁斯考虑加入陆军预备役。塞
  雷娜鼓励罗恩重温当年当电台 DJ 的辉煌岁月。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-251941-st-denis-medical/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-251941-2027-01-26@qqbn2020.github.io
+DTSTAMP:20261225T012456Z
+DTSTART:20270126T010000Z
+DTEND:20270126T013000Z
+SUMMARY:[剧] 圣丹尼斯医院 S03E09
+DESCRIPTION:平台：NBC / 北京时间：2027-01-26 09:00 / 在俄勒冈
+ 州一家医院里，一群性格各异的医生和护士经费拮据却
+ 尽职尽责，一边照顾病患、彼此照应，一边努力撑住局
+ 面。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-251941-st-denis-medical/
 END:VEVENT

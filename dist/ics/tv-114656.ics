@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Celebrity Wheel of Fortune
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-114656-2027-01-08@qqbn2020.github.io
+DTSTAMP:20261225T012456Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:[剧] Celebrity Wheel of Fortune S07E18 第 18 集
+DESCRIPTION:平台：ABC / 日期：2027-01-08（北京时间） / Hosted b
+ y Pat Sajak and Vanna White\, celebrity contestants spin the wheel and sol
+ ve word puzzles for a chance to win up to one million dollars for charity.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-114656-celebrity-wheel-of-fortune/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-114656-2027-01-15@qqbn2020.github.io
+DTSTAMP:20261225T012456Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[剧] Celebrity Wheel of Fortune S07E19 第 19 集
+DESCRIPTION:平台：ABC / 日期：2027-01-15（北京时间） / Hosted b
+ y Pat Sajak and Vanna White\, celebrity contestants spin the wheel and sol
+ ve word puzzles for a chance to win up to one million dollars for charity.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-114656-celebrity-wheel-of-fortune/
+END:VEVENT
+END:VCALENDAR
