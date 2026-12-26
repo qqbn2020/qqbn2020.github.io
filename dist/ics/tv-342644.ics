@@ -3,19 +3,23 @@ VERSION:2.0
 PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:追剧日历 · My Favorite Murder
+X-WR-CALNAME:追剧日历 · 我最喜欢的谋杀案
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-342644-2026-12-24@qqbn2020.github.io
-DTSTAMP:20261226T150134Z
+DTSTAMP:20261226T174837Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-SUMMARY:[剧] My Favorite Murder S01E04 第 4 集
-DESCRIPTION:平台：HBO / 日期：2026-12-24（北京时间） / Karen Ki
- lgariff and Georgia Hardstark take their wildly popular podcast on tour ac
- ross the United States\, blending true crime\, comedy\, and deeply persona
- l storytelling from their passionate community 
+SUMMARY:[剧] 我最喜欢的谋杀案 S01E04 第 4 集
+DESCRIPTION:平台：HBO / 日期：2026-12-24（北京时间） / 真实
+ 犯罪喜剧播客《My Favorite Murder》的两位主持人 Karen Kilgari
+ ff 与 Georgia Hardstark 开启美国巡演，在芝加哥、帕萨迪纳
+ 、波士顿和纽约布鲁克林等地举办现场节目。她们在舞
+ 台上讲述离奇案件、悬案与真实犯罪故事，同时与忠实
+ 听众群体 Murderinos 交流，呈现这档播客如何从两位主持
+ 人的共同兴趣，发展成一个以犯罪故事、幽默表达和个
+ 人经历分享为纽带的
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-342644-my-favorite-murder/
 END:VEVENT

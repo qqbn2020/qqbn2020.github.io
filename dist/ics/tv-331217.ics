@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Adam's Law
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-331217-2026-12-24@qqbn2020.github.io
+DTSTAMP:20261226T174837Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:[剧] Adam's Law S01E111–E112 本日上线 2 集
+DESCRIPTION:平台：Syndication / 日期：2026-12-24（北京时间） / 
+ From Judge Judy Sheindlin and her award-winning team of producers comes th
+ e future of courtroom TV in "Adam's Law." In a landmark moment in TV histo
+ ry\, Judge Sheindlin passes the gavel to her son\, Ada
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-331217-adams-law/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-331217-2026-12-25@qqbn2020.github.io
+DTSTAMP:20261226T174837Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:[剧] Adam's Law S01E113–E114 本日上线 2 集
+DESCRIPTION:平台：Syndication / 日期：2026-12-25（北京时间） / 
+ From Judge Judy Sheindlin and her award-winning team of producers comes th
+ e future of courtroom TV in "Adam's Law." In a landmark moment in TV histo
+ ry\, Judge Sheindlin passes the gavel to her son\, Ada
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-331217-adams-law/
+END:VEVENT
+END:VCALENDAR

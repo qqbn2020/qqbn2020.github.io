@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Embassy
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-318274-2027-02-07@qqbn2020.github.io
+DTSTAMP:20261226T174837Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:[剧] Embassy S01E01 第 1 集
+DESCRIPTION:平台：MGM+ / 日期：2027-02-07（北京时间） / When th
+ e Embassy in London is attacked\, a U.S. diplomat faces an impossible choi
+ ce: protect the Ambassador or follow orders to extract a high-value asset.
+  As a deeper conspiracy unfolds\, she must team
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-318274-embassy/
+END:VEVENT
+END:VCALENDAR
