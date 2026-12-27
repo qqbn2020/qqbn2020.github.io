@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Smosh Reads Reddit Stories
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-342018-2026-12-26@qqbn2020.github.io
+DTSTAMP:20261227T181222Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:[剧] Smosh Reads Reddit Stories S2026E50 第 50 集
+DESCRIPTION:平台：YouTube / 日期：2026-12-26（北京时间） / Shay
+ ne Topp reads insane and interesting Reddit stories\, every week joined by
+  two guests.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-342018-smosh-reads-reddit-stories/
+END:VEVENT
+END:VCALENDAR

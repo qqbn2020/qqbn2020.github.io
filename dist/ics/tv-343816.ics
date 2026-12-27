@@ -8,27 +8,31 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-343816-2026-12-26@qqbn2020.github.io
-DTSTAMP:20261227T153015Z
+DTSTAMP:20261227T181222Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:[剧] 动物怪咖 S01E02 第 2 集
 DESCRIPTION:平台：National Geographic / 日期：2026-12-26（北京时
- 间） / Ryan Reynolds shines a spotlight on nature’s quirkiest creature
- s and their oddball behavior\, proving there’s more than one way to thri
- ve in the wild. From rock-sliding penguins to vegetarian spiders\, 
+ 间） / 　　摄制团队横跨五大洲，历时 700 多天拍摄，聚
+ 焦一群行为与众不同的野生动物：会滑岩的企鹅、素食
+ 蜘蛛、闹脾气的狒狒等。以幽默的视角讲解它们独特的
+ 生存策略与演化适应，展现 “与众不同” 也是野外生存
+ 的优势。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-343816-animal-oddballs/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-343816-2026-12-27@qqbn2020.github.io
-DTSTAMP:20261227T153015Z
+DTSTAMP:20261227T181222Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[剧] 动物怪咖 S01E01 等2集 本日上线 2 集
 DESCRIPTION:平台：National Geographic / 日期：2026-12-27（北京时
- 间） / Ryan Reynolds shines a spotlight on nature’s quirkiest creature
- s and their oddball behavior\, proving there’s more than one way to thri
- ve in the wild. From rock-sliding penguins to vegetarian spiders\, 
+ 间） / 　　摄制团队横跨五大洲，历时 700 多天拍摄，聚
+ 焦一群行为与众不同的野生动物：会滑岩的企鹅、素食
+ 蜘蛛、闹脾气的狒狒等。以幽默的视角讲解它们独特的
+ 生存策略与演化适应，展现 “与众不同” 也是野外生存
+ 的优势。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-343816-animal-oddballs/
 END:VEVENT

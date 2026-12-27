@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · The Olewnik Case: A Kidnapping Gone Wrong
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-346153-2027-01-20@qqbn2020.github.io
+DTSTAMP:20261227T181222Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:[剧] The Olewnik Case: A Kidnapping Gone Wrong S01E01 第 1 集
+DESCRIPTION:平台：Netflix / 日期：2027-01-20（北京时间） / This
+  gripping documentary shows how the 2001 kidnapping of Krzysztof Olewnik a
+ ffected his family and set off a years-long fight for justice and truth.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-346153-the-olewnik-case-a-kidnappin
+ g-gone-wrong/
+END:VEVENT
+END:VCALENDAR
