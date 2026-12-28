@@ -1037,8 +1037,6 @@ function buildTitles() {
       ${seasonsInRecord.map((s) => `<button class="chip${s === latestSeason ? ' is-on' : ''}" data-season-value="${s}" aria-pressed="${s === latestSeason ? 'true' : 'false'}">第${s}季</button>`).join('')}
     </div>` : '';
 
-    const overviewText = t.overview || '暂无简介。';
-    const overviewLong = overviewText.length > 120;
     const body = `
 <section class="title-hero">
   <div class="title-poster">${posterBlock(t, '../../', { eager: true })}</div>
@@ -1057,8 +1055,7 @@ function buildTitles() {
       ${t.status && !isMovie ? `<span class="tag">${esc(t.status)}</span>` : ''}
     </div>
     ${t.companies.length ? `<p class="companies">${t.companies.slice(0, 3).map(esc).join(' · ')}</p>` : ''}
-    <p class="overview${overviewLong ? ' overview-clamp' : ''}" data-overview>${esc(overviewText)}</p>
-    ${overviewLong ? `<button class="btn ghost overview-toggle" data-overview-toggle aria-expanded="false">展开全文</button>` : ''}
+    <p class="overview" data-overview>${esc(t.overview || '暂无简介。')}</p>
     <div class="actions">
       ${winList.length ? `<a class="btn" href="../../ics/${t.key}.ics" download>下载日历 (.ics)</a>` : ''}
       <button class="btn ghost star-btn" ${followAttrs} aria-pressed="false">☆ 收藏</button>

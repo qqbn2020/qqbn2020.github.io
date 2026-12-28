@@ -744,10 +744,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .origin { margin: -0.2rem 0 0; color: var(--muted); font-size: 0.875rem; letter-spacing: 0.01em; }
 .meta.big { gap: 0.35rem; margin: 0.1rem 0; }
 .overview { margin: 0.35rem 0 0.5rem; color: var(--text-2); font-size: 0.9rem; line-height: 1.8; max-width: 46rem; }
-.overview-clamp { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .companies { margin: 0.15rem 0 0.35rem; color: var(--muted); font-size: 0.75rem; line-height: 1.5; }
 .tag.pop { color: var(--text-2); background: var(--panel-2); }
-.overview-toggle { font-size: 0.75rem; padding: 0.2rem 0.65rem; margin: 0.1rem 0 0.4rem; }
 .actions { display: flex; gap: 0.55rem; flex-wrap: wrap; margin-top: 0.25rem; }
 
 .schedule { display: flex; flex-direction: column; gap: 0.35rem; }
