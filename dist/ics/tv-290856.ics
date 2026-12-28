@@ -8,25 +8,11 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-290856-2027-01-18@qqbn2020.github.io
-DTSTAMP:20261227T235820Z
+DTSTAMP:20261228T022252Z
 DTSTART:20270118T010000Z
 DTEND:20270118T020000Z
 SUMMARY:[剧] 法警小队 S02E10 第 10 集
 DESCRIPTION:平台：CBS / 北京时间：2027-01-18 09:00 / 《黄石》
- 衍生剧。凯西·达顿加入美国法警局精英小队，运用牛仔
- 与海豹突击队员的双重技能，打击蒙大拿州的暴力犯罪
- 。在守护家人与履行职责之间，他和队友必须面对执法
- 工作的沉重代价。
-CATEGORIES:剧集
-URL:https://qqbn2020.github.io/title/tv-290856-marshals/
-END:VEVENT
-BEGIN:VEVENT
-UID:tv-290856-2027-01-25@qqbn2020.github.io
-DTSTAMP:20261227T235820Z
-DTSTART:20270125T010000Z
-DTEND:20270125T020000Z
-SUMMARY:[剧] 法警小队 S02E11 Sidewinders
-DESCRIPTION:平台：CBS / 北京时间：2027-01-25 09:00 / 《黄石》
  衍生剧。凯西·达顿加入美国法警局精英小队，运用牛仔
  与海豹突击队员的双重技能，打击蒙大拿州的暴力犯罪
  。在守护家人与履行职责之间，他和队友必须面对执法
