@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Critics Choice Awards
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-60971-2027-01-03@qqbn2020.github.io
+DTSTAMP:20261228T224028Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:[剧] Critics Choice Awards S27E01 第 1 集
+DESCRIPTION:平台：USA Network / 日期：2027-01-03（北京时间） / 
+ The Critics' Choice Movie Awards are bestowed annually by the Broadcast Fi
+ lm Critics Association to honor the finest in cinematic achievement.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-60971-critics-choice-awards/
+END:VEVENT
+END:VCALENDAR
