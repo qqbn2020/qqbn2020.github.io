@@ -300,6 +300,40 @@ el.classList.add('show');
 clearTimeout(el._t);
 el._t = setTimeout(function () { el.classList.remove('show'); }, 1800);
 }
+function bindSeasonTabs() {
+var tabs = document.querySelectorAll('.season-tabs [data-season-value]');
+if (!tabs.length) return;
+var rows = document.querySelectorAll('.schedule .row');
+function apply(v) {
+rows.forEach(function (row) {
+row.hidden = v !== 'all' && row.getAttribute('data-season') !== v;
+});
+}
+tabs.forEach(function (tab) {
+tab.addEventListener('click', function () {
+var v = tab.getAttribute('data-season-value');
+tabs.forEach(function (c) {
+var on = c === tab;
+c.classList.toggle('is-on', on);
+c.setAttribute('aria-pressed', on ? 'true' : 'false');
+});
+apply(v);
+});
+});
+var active = document.querySelector('.season-tabs [data-season-value].is-on');
+if (active) apply(active.getAttribute('data-season-value'));
+}
+function bindOverviewToggle() {
+document.querySelectorAll('[data-overview-toggle]').forEach(function (btn) {
+btn.addEventListener('click', function () {
+var ov = document.querySelector('[data-overview]');
+if (!ov) return;
+var clamped = ov.classList.toggle('overview-clamp');
+btn.textContent = clamped ? '展开全文' : '收起';
+btn.setAttribute('aria-expanded', String(!clamped));
+});
+});
+}
 function bindShare() {
 document.querySelectorAll('[data-share]').forEach(function (btn) {
 btn.addEventListener('click', function () {
@@ -718,6 +752,8 @@ bindSearch();
 bindSort();
 bindMore();
 bindShare();
+bindSeasonTabs();
+bindOverviewToggle();
 restoreState();
 initFollowPage();
 initSearchPage();
