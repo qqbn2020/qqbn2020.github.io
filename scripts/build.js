@@ -162,7 +162,8 @@ for (const show of RAW.shows || []) {
   titles.set(key, {
     key, type: 'tv', id: show.id, title, original: show.original_name, titleAlt,
     poster: show.poster, backdrop: show.backdrop, overview: show.overview,
-    vote: show.vote, genres: show.genres || [], platform,
+    vote: show.vote, popularity: show.popularity || 0, genres: show.genres || [], platform,
+    imdb_id: show.imdb_id || '', companies: show.companies || [], language: show.original_language || '',
     networks: (show.networks || []).map((n) => n.name),
     status: show.status, first: show.first_air_date, url, seasons: show.seasons || 0,
     episodes: allEps,
@@ -182,6 +183,7 @@ for (const show of RAW.shows || []) {
       sub: epRangeLabel(sorted),
       epTitle: sorted.length > 1 ? `本日上线 ${sorted.length} 集` : (sorted[0].name || ''),
       time: sorted[0].time || '',
+      runtime: sorted[0].runtime || null,
       premiere: sorted.some((e) => e.premiere),
       finale: sorted.some((e) => e.finale),
       season: sorted[0].season, episode: sorted[0].episode,
@@ -227,7 +229,8 @@ for (const movie of (RAW.movies || []).filter((m) => inWindowDate(m.release_date
   titles.set(key, {
     key, type: 'movie', id: movie.id, title, original: movie.original_title, titleAlt,
     poster: movie.poster, backdrop: movie.backdrop, overview: movie.overview,
-    vote: movie.vote, genres: genreNames, platform: '院线',
+    vote: movie.vote, popularity: movie.popularity || 0, genres: genreNames, platform: '院线',
+    imdb_id: movie.imdb_id || '', companies: movie.companies || [], language: movie.original_language || '',
     status: '院线上映', first: movie.release_date, url, seasons: 0,
     episodes: [{ season: 0, episode: 0, name: '院线上映', date: movie.release_date, time: '', overview: movie.overview }],
     homepage: '',
@@ -1024,6 +1027,18 @@ function buildTitles() {
       `data-follow-poster="${esc(t.localPoster || t.poster || '')}"`,
     ].join(' ');
 
+    // distinct seasons present in the retained record (TV only); drive the
+    // per-season tab switcher so a multi-season title does not stretch the page.
+    const seasonsInRecord = [...new Set(list.map((e) => e.season))].filter((s) => s > 0).sort((a, b) => a - b);
+    const showSeasonTabs = !isMovie && seasonsInRecord.length > 1;
+    const latestSeason = seasonsInRecord[seasonsInRecord.length - 1];
+    const seasonTabs = showSeasonTabs ? `<div class="chips season-tabs" role="group" aria-label="按季筛选">
+      <button class="chip${latestSeason ? '' : ' is-on'}" data-season-value="all" aria-pressed="${latestSeason ? 'false' : 'true'}">全部</button>
+      ${seasonsInRecord.map((s) => `<button class="chip${s === latestSeason ? ' is-on' : ''}" data-season-value="${s}" aria-pressed="${s === latestSeason ? 'true' : 'false'}">第${s}季</button>`).join('')}
+    </div>` : '';
+
+    const overviewText = t.overview || '暂无简介。';
+    const overviewLong = overviewText.length > 120;
     const body = `
 <section class="title-hero">
   <div class="title-poster">${posterBlock(t, '../../', { eager: true })}</div>
@@ -1033,23 +1048,30 @@ function buildTitles() {
     ${t.titleAlt ? `<p class="origin">${esc(t.titleAlt)}</p>` : ''}
     <div class="meta big">
       ${t.vote ? `<span class="tag rate">★ ${Number(t.vote).toFixed(1)}</span>` : ''}
+      ${t.popularity ? `<span class="tag pop">热度 ${Math.round(t.popularity)}</span>` : ''}
       ${t.genres.map((g) => `<span class="tag">${esc(g)}</span>`).join('')}
       <span class="tag net">${esc(t.platform)}</span>
       ${!isMovie && t.seasons ? `<span class="tag">共 ${t.seasons} 季</span>` : ''}
+      ${t.language ? `<span class="tag">原声 ${esc(t.language.toUpperCase())}</span>` : ''}
       ${t.first ? `<span class="tag">${isMovie ? '上映' : '首播'} ${esc(t.first.slice(0, 4))}</span>` : ''}
       ${t.status && !isMovie ? `<span class="tag">${esc(t.status)}</span>` : ''}
     </div>
-    <p class="overview">${esc(t.overview || '暂无简介。')}</p>
+    ${t.companies.length ? `<p class="companies">${t.companies.slice(0, 3).map(esc).join(' · ')}</p>` : ''}
+    <p class="overview${overviewLong ? ' overview-clamp' : ''}" data-overview>${esc(overviewText)}</p>
+    ${overviewLong ? `<button class="btn ghost overview-toggle" data-overview-toggle aria-expanded="false">展开全文</button>` : ''}
     <div class="actions">
       ${winList.length ? `<a class="btn" href="../../ics/${t.key}.ics" download>下载日历 (.ics)</a>` : ''}
       <button class="btn ghost star-btn" ${followAttrs} aria-pressed="false">☆ 收藏</button>
       <button class="btn ghost" data-share data-url="${esc(shareUrl)}" data-title="${esc(t.title)}">分享</button>
+      ${t.homepage ? `<a class="btn ghost" href="${esc(t.homepage)}" target="_blank" rel="noopener nofollow">官网</a>` : ''}
+      ${t.imdb_id ? `<a class="btn ghost" href="https://www.imdb.com/title/${esc(t.imdb_id)}" target="_blank" rel="noopener nofollow">IMDB</a>` : ''}
       ${t.id ? `<a class="btn ghost" href="${esc(tmdbUrl)}" target="_blank" rel="noopener nofollow">TMDB</a>` : ''}
     </div>
   </div>
 </section>
 
 <h2 class="section-title">${isMovie ? '上映信息' : '播出记录'}<span class="section-note">北京时间</span></h2>
+${seasonTabs}
 <div class="schedule">
   ${list.length ? list.map((e) => {
     // Out-of-window records (retained past episodes) have no day page in this
@@ -1057,10 +1079,11 @@ function buildTitles() {
     const dayCell = byDate.has(e.date)
       ? `<a class="row-date" href="../../day/${e.date}/">${fmtShort(e.date)}<em>${weekdayOf(e.date)}</em></a>`
       : `<span class="row-date">${fmtShort(e.date)}<em>${weekdayOf(e.date)}</em></span>`;
-    return `<div class="row" data-item data-type="${e.type}" data-title="${esc((e.title + ' ' + (e.epTitle || '')).toLowerCase())}">
+    const isPast = e.date < TODAY;
+    return `<div class="row${isPast ? ' is-past' : ''}" data-item data-type="${e.type}" data-season="${e.season}" data-title="${esc((e.title + ' ' + (e.epTitle || '')).toLowerCase())}">
     ${dayCell}
     <div class="row-main">
-      <span class="row-sub">${esc(e.type === 'movie' ? '院线上映' : e.sub)}${e.time ? ` · ${e.time}` : ''}</span>
+      <span class="row-sub">${esc(e.type === 'movie' ? '院线上映' : e.sub)}${e.time ? ` · ${e.time}` : ''}${e.runtime ? ` · ${e.runtime}分钟` : ''}</span>
       ${e.type !== 'movie' && e.epTitle ? `<span class="row-ep">${esc(e.epTitle)}</span>` : ''}
     </div>
     <span class="row-status">${statusTags(e)}</span>

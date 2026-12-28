@@ -281,6 +281,9 @@ async function collectShows(candidates, imdbIndex = new Map()) {
         status: detail.status || '',
         vote: detail.vote_average || null,
         popularity: detail.popularity || c.popularity,
+        imdb_id: imdb || '',
+        original_language: detail.original_language || '',
+        companies: (detail.production_companies || []).map((p) => p.name).filter(Boolean),
         genres: (detail.genres || []).map((g) => g.name),
         networks: (detail.networks || []).map((n) => ({ id: n.id, name: n.name })),
         homepage: detail.homepage || '',
@@ -516,22 +519,45 @@ async function collectMovies() {
     }
   }
 
-  return [...seen.values()]
+  const picked = [...seen.values()]
     .sort((a, b) => (b.popularity || 0) - (a.popularity || 0))
-    .slice(0, 120)
-    .map((m) => ({
+    .slice(0, 120);
+
+  // discover results don't carry imdb id / production companies / language;
+  // fetch those per picked movie with the same concurrency budget as TV.
+  const MC = Math.max(1, Number(process.env.FETCH_CONCURRENCY || 4));
+  const details = new Map();
+  let mi = 0;
+  async function mworker() {
+    while (mi < picked.length) {
+      const m = picked[mi++];
+      try {
+        const d = await api(`/movie/${m.id}`, { append_to_response: 'external_ids' });
+        details.set(m.id, d);
+      } catch (e) { /* optional enrichment; fall back to discover fields */ }
+    }
+  }
+  await Promise.all(Array.from({ length: Math.min(MC, picked.length) }, mworker));
+
+  return picked.map((m) => {
+    const d = details.get(m.id) || {};
+    return {
       id: m.id,
       title: m.title,
       original_title: m.original_title,
-      overview: m.overview || '',
+      overview: m.overview || d.overview || '',
       poster: img(m.poster_path, 'w342'),
       backdrop: img(m.backdrop_path, 'w780'),
       release_date: m.release_date,
       vote: m.vote_average || null,
       popularity: m.popularity || 0,
+      imdb_id: d.external_ids?.imdb_id || '',
+      original_language: d.original_language || m.original_language || '',
+      companies: (d.production_companies || []).map((p) => p.name).filter(Boolean),
       genre_ids: m.genre_ids || [],
       adult: !!m.adult,
-    }));
+    };
+  });
 }
 
 /* ------------------------------------------------------------------ */
@@ -543,6 +569,8 @@ function demoRaw() {
     id, name, original_name: name, overview: extra.overview || '演示数据条目，用于检查页面布局，不代表真实播出安排。',
     poster: '', backdrop: '', first_air_date: '2023-01-01', status: 'Returning Series',
     vote: extra.vote ?? 7.6, popularity: extra.popularity ?? 100,
+    imdb_id: extra.imdb_id || '', original_language: extra.language || 'en',
+    companies: extra.companies || [],
     genres: extra.genres || ['剧情'], networks: net ? [{ id: 1, name: net }] : [],
     homepage: '', seasons: 3,
     // air_at is a real UTC instant and the only thing the site trusts:
@@ -558,7 +586,7 @@ function demoRaw() {
     })),
   });
   const shows = [
-    mk(1001, 'The Night Shift', 'NBC', [[9, 8, day(-1), 'Signal Lost'], [9, 9, day(2), 'Cold Open'], [9, 10, day(9), 'Blue Hour', 'finale']], { genres: ['剧情', '悬疑'] }),
+    mk(1001, 'The Night Shift', 'NBC', [[8, 4, day(-6), 'Old Timer'], [9, 8, day(-1), 'Signal Lost'], [9, 9, day(2), 'Cold Open'], [9, 10, day(9), 'Blue Hour', 'finale']], { genres: ['剧情', '悬疑'], imdb_id: 'tt0000001', companies: ['Demo Studios'], language: 'en' }),
     mk(1002, 'Harbor Lights', 'HBO', [[2, 1, day(0), 'Pilot'], [2, 2, day(7), 'The Ferry']], { genres: ['剧情'] }),
     mk(1003, 'Kitchen Wars', 'Fox', [[5, 12, day(1), 'Finale Night', 'finale'], [5, 13, day(8), 'Reunion']], { genres: ['真人秀'] }),
     mk(1004, 'Neon Precinct', 'CBS', [[1, 3, day(3), 'Third Rail'], [1, 4, day(10), 'Underpass']], { genres: ['犯罪'] }),
@@ -568,7 +596,7 @@ function demoRaw() {
     mk(1008, 'After School', 'Disney+', [[1, 8, day(12), 'Last Bell']], { genres: ['家庭'] }),
   ];
   const movies = [
-    { id: 2001, title: 'Silent Harbor', original_title: 'Silent Harbor', overview: '演示数据。', poster: '', backdrop: '', release_date: day(0), vote: 7.2, popularity: 500, genre_ids: [18] },
+    { id: 2001, title: 'Silent Harbor', original_title: 'Silent Harbor', overview: '演示数据，用于检查长简介的展开收起效果。'.repeat(12), poster: '', backdrop: '', release_date: day(0), vote: 7.2, popularity: 500, imdb_id: 'tt0000002', original_language: 'en', companies: ['Demo Pictures'], genre_ids: [18] },
     { id: 2002, title: 'Orbit 9', original_title: 'Orbit 9', overview: '演示数据。', poster: '', backdrop: '', release_date: day(4), vote: 6.8, popularity: 420, genre_ids: [878] },
     { id: 2003, title: 'Paper Tigers', original_title: 'Paper Tigers', overview: '演示数据。', poster: '', backdrop: '', release_date: day(6), vote: 7.9, popularity: 380, genre_ids: [35] },
     { id: 2004, title: 'The Quiet Year', original_title: 'The Quiet Year', overview: '演示数据。', poster: '', backdrop: '', release_date: day(13), vote: 8.1, popularity: 300, genre_ids: [18] },
