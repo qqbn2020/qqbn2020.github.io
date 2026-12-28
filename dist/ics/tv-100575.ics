@@ -7,14 +7,28 @@ X-WR-CALNAME:追剧日历 · 残酷无情
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-100575-2026-12-22@qqbn2020.github.io
-DTSTAMP:20261225T155205Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:[剧] 残酷无情 S06E15 欲望囚徒
-DESCRIPTION:平台：BET+ / 日期：2026-12-22（北京时间） / 奥巴
- 迪亚意识到，至尊在这位大人物面前恐怕要遇到麻烦了
- 。
+UID:tv-100575-2026-12-29@qqbn2020.github.io
+DTSTAMP:20261228T130453Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:[剧] 残酷无情 S06E16 第 16 集
+DESCRIPTION:平台：BET+ / 日期：2026-12-29（北京时间） / 本剧
+ 是《The Oval》的衍生剧，讲述露丝·特鲁塞戴尔被迫与一
+ 个声名狼藉、狂热纵欲的宗教团体周旋，以期解救自己
+ 和女儿。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-100575-tyler-perrys-ruthless/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-100575-2027-01-05@qqbn2020.github.io
+DTSTAMP:20261228T130453Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[剧] 残酷无情 S06E17 第 17 集
+DESCRIPTION:平台：BET+ / 日期：2027-01-05（北京时间） / 本剧
+ 是《The Oval》的衍生剧，讲述露丝·特鲁塞戴尔被迫与一
+ 个声名狼藉、狂热纵欲的宗教团体周旋，以期解救自己
+ 和女儿。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-100575-tyler-perrys-ruthless/
 END:VEVENT

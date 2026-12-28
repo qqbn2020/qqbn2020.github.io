@@ -8,31 +8,28 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-343816-2026-12-26@qqbn2020.github.io
-DTSTAMP:20261228T064756Z
+DTSTAMP:20261228T130453Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:[剧] 动物怪咖 S01E01–E02 本日上线 2 集
 DESCRIPTION:平台：National Geographic / 日期：2026-12-26（北京时
- 间） / 　　摄制团队横跨五大洲，历时 700 多天拍摄，聚
- 焦一群行为与众不同的野生动物：会滑岩的企鹅、素食
- 蜘蛛、闹脾气的狒狒等。以幽默的视角讲解它们独特的
- 生存策略与演化适应，展现 “与众不同” 也是野外生存
- 的优势。
+ 间） / 识这些特立独行的动物，它们有着与众不同的生
+ 存之道。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-343816-animal-oddballs/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-343816-2026-12-27@qqbn2020.github.io
-DTSTAMP:20261228T064756Z
+DTSTAMP:20261228T130453Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[剧] 动物怪咖 S01E03 第 3 集
 DESCRIPTION:平台：National Geographic / 日期：2026-12-27（北京时
- 间） / 　　摄制团队横跨五大洲，历时 700 多天拍摄，聚
- 焦一群行为与众不同的野生动物：会滑岩的企鹅、素食
- 蜘蛛、闹脾气的狒狒等。以幽默的视角讲解它们独特的
- 生存策略与演化适应，展现 “与众不同” 也是野外生存
- 的优势。
+ 间） / 一起来看看这些奇特动物，为了每日觅食要面对
+ 的极端挑战，以及它们各种匪夷所思的求生手段。认识
+ 处处碰壁的底层纽约老鼠、饥肠辘辘的巨龟，还有远赴
+ 岛屿艰难觅食的企鹅妈妈 —— 它们都在证明：每一口食
+ 物都来之不易。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-343816-animal-oddballs/
 END:VEVENT
