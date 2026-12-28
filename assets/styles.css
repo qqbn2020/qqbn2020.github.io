@@ -751,7 +751,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .schedule { display: flex; flex-direction: column; gap: 0.35rem; }
 .row {
   display: grid;
-  grid-template-columns: 5.75rem minmax(0, 1fr) auto 4rem;
+  grid-template-columns: 8.25rem minmax(0, 1fr) auto 4rem;
   align-items: center;
   gap: 1rem;
   background: var(--panel);

@@ -145,6 +145,12 @@ export function fmtShort(iso) {
   return `${Number(m)}月${Number(d)}日`;
 }
 
+// detail schedule rows: keep the year visible so older past episodes stay legible
+export function fmtShortYear(iso) {
+  const [y, m, d] = iso.split('-');
+  return `${y}年${Number(m)}月${Number(d)}日`;
+}
+
 export function relDay(today, iso) {
   const diff = daysBetween(today, iso);
   if (diff === 0) return '今天';

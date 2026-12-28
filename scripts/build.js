@@ -7,7 +7,7 @@ import crypto from 'node:crypto';
 import { loadEnv } from './tmdb.js';
 import {
   DISPLAY_TZ, dateInTZ, stampInTZ, episodeWhen, addDays, daysBetween,
-  monthOf, dayOf, weekdayOf, fmtCN, fmtShort, relDay as relDayIn, WEEK_CN,
+  monthOf, dayOf, weekdayOf, fmtCN, fmtShort, fmtShortYear, relDay as relDayIn, WEEK_CN,
 } from './time.js';
 import { icsCalendar } from './ics.js';
 
@@ -1074,8 +1074,8 @@ ${seasonTabs}
     // Out-of-window records (retained past episodes) have no day page in this
     // build; render their date as plain text instead of a 404-linked anchor.
     const dayCell = byDate.has(e.date)
-      ? `<a class="row-date" href="../../day/${e.date}/">${fmtShort(e.date)}<em>${weekdayOf(e.date)}</em></a>`
-      : `<span class="row-date">${fmtShort(e.date)}<em>${weekdayOf(e.date)}</em></span>`;
+      ? `<a class="row-date" href="../../day/${e.date}/">${fmtShortYear(e.date)}<em>${weekdayOf(e.date)}</em></a>`
+      : `<span class="row-date">${fmtShortYear(e.date)}<em>${weekdayOf(e.date)}</em></span>`;
     const isPast = e.date < TODAY;
     return `<div class="row${isPast ? ' is-past' : ''}" data-item data-type="${e.type}" data-season="${e.season}" data-title="${esc((e.title + ' ' + (e.epTitle || '')).toLowerCase())}">
     ${dayCell}
