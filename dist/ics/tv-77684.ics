@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · My Lottery Dream Home
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-77684-2027-01-01@qqbn2020.github.io
+DTSTAMP:20261228T064756Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[剧] My Lottery Dream Home S20E01 第 1 集
+DESCRIPTION:平台：HGTV / 日期：2027-01-01（北京时间） / David B
+ romstad takes recent lottery winners on over-the-top house hunts for their
+  new dream homes. Whether they win hundreds of thousands or hundreds of mi
+ llions\, lucky lottery winners everywhere are 
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-77684-my-lottery-dream-home/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-77684-2027-01-08@qqbn2020.github.io
+DTSTAMP:20261228T064756Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:[剧] My Lottery Dream Home S20E02 第 2 集
+DESCRIPTION:平台：HGTV / 日期：2027-01-08（北京时间） / David B
+ romstad takes recent lottery winners on over-the-top house hunts for their
+  new dream homes. Whether they win hundreds of thousands or hundreds of mi
+ llions\, lucky lottery winners everywhere are 
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-77684-my-lottery-dream-home/
+END:VEVENT
+END:VCALENDAR
