@@ -133,6 +133,8 @@ function cnWhen(ep) {
 
 const entries = [];
 const titles = new Map(); // key -> title object
+// detail-page schedule records (retain past episodes, not clipped to the window)
+const recordsByKey = new Map();
 
 for (const show of RAW.shows || []) {
   const key = `tv-${show.id}`;
@@ -140,7 +142,7 @@ for (const show of RAW.shows || []) {
   const titleAlt = show.original_name && show.original_name !== title ? show.original_name : '';
   const url = `title/${key}-${slugify(show.original_name || show.name)}/`;
   const platform = show.networks?.[0]?.name || 'TV';
-  const eps = (show.episodes || []).map((ep) => {
+  const allEps = (show.episodes || []).map((ep) => {
     const cn = cnWhen(ep);
     return {
       ...ep,
@@ -152,17 +154,40 @@ for (const show of RAW.shows || []) {
       premiere: !!ep.premiere,
       finale: !!ep.finale,
     };
-  }).filter((ep) => ep.date && inWindowDate(ep.date))
+  }).filter((ep) => ep.date)
     .sort((a, b) => a.date.localeCompare(b.date) || a.season - b.season || a.episode - b.episode);
+  // Calendar / feed / ICS stay clipped to the display window; the detail page
+  // record keeps past episodes retained by fetch.js.
+  const eps = allEps.filter((ep) => inWindowDate(ep.date));
   titles.set(key, {
     key, type: 'tv', id: show.id, title, original: show.original_name, titleAlt,
     poster: show.poster, backdrop: show.backdrop, overview: show.overview,
     vote: show.vote, genres: show.genres || [], platform,
     networks: (show.networks || []).map((n) => n.name),
     status: show.status, first: show.first_air_date, url, seasons: show.seasons || 0,
-    episodes: eps,
+    episodes: allEps,
     homepage: show.homepage,
   });
+  // one record per episode group per date — binge drops collapse into one row.
+  // Built from allEps so the detail page still lists previously aired episodes.
+  const recordMap = new Map();
+  for (const ep of allEps) {
+    if (!recordMap.has(ep.date)) recordMap.set(ep.date, []);
+    recordMap.get(ep.date).push(ep);
+  }
+  recordsByKey.set(key, [...recordMap.entries()].map(([date, epsOfDay]) => {
+    const sorted = epsOfDay.sort((a, b) => a.season - b.season || a.episode - b.episode);
+    return {
+      key, type: 'tv', title, titleAlt, date,
+      sub: epRangeLabel(sorted),
+      epTitle: sorted.length > 1 ? `本日上线 ${sorted.length} 集` : (sorted[0].name || ''),
+      time: sorted[0].time || '',
+      premiere: sorted.some((e) => e.premiere),
+      finale: sorted.some((e) => e.finale),
+      season: sorted[0].season, episode: sorted[0].episode,
+      count: sorted.length,
+    };
+  }).sort((a, b) => a.date.localeCompare(b.date)));
   // one entry per episode group per date — binge drops collapse into one card
   const byDateMap = new Map();
   for (const ep of eps) {
@@ -938,7 +963,7 @@ function buildTitles() {
     }
   }
   for (const t of titles.values()) {
-    const list = entriesByKey.get(t.key) || [];
+    const list = recordsByKey.get(t.key) || entriesByKey.get(t.key) || [];
     // Always emit a detail page, even when no episode survives the CN window.
     // fetch.js widens the US-date query window by a day on each side, while
     // build.js clips to the exact 北京时间 window — so a show can be fetched
@@ -948,6 +973,7 @@ function buildTitles() {
     // `check.js` fail on every later build (permanently, since archives persist).
     const next = nextByKey.get(t.key) || list[list.length - 1];
     const isMovie = t.type === 'movie';
+    const tmdbUrl = `https://www.themoviedb.org/${isMovie ? 'movie' : 'tv'}/${t.id}`;
     const jsonld = [{
       '@context': 'https://schema.org',
       '@type': isMovie ? 'Movie' : 'TVSeries',
@@ -959,7 +985,7 @@ function buildTitles() {
       ...(t.genres?.length ? { genre: t.genres } : {}),
       ...(t.first ? (isMovie ? { datePublished: t.first } : { startDate: t.first }) : {}),
       ...(!isMovie && t.seasons ? { numberOfSeasons: t.seasons } : {}),
-      ...(t.homepage ? { sameAs: t.homepage } : {}),
+      ...(t.id ? { sameAs: tmdbUrl } : {}),
     }, {
       '@context': 'https://schema.org', '@type': 'BreadcrumbList',
       itemListElement: [
@@ -1017,7 +1043,7 @@ function buildTitles() {
       ${list.length ? `<a class="btn" href="../../ics/${t.key}.ics" download>下载日历 (.ics)</a>` : ''}
       <button class="btn ghost star-btn" ${followAttrs} aria-pressed="false">☆ 收藏</button>
       <button class="btn ghost" data-share data-url="${esc(shareUrl)}" data-title="${esc(t.title)}">分享</button>
-      ${t.homepage ? `<a class="btn ghost" href="${esc(t.homepage)}" target="_blank" rel="noopener nofollow">TMDB</a>` : ''}
+      ${t.id ? `<a class="btn ghost" href="${esc(tmdbUrl)}" target="_blank" rel="noopener nofollow">TMDB</a>` : ''}
     </div>
   </div>
 </section>

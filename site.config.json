@@ -28,10 +28,10 @@
   },
   "promo": {
     "enabled": true,
-    "label": "扫码看今天更新",
-    "slogan": "剧集与院线新片，每天自动更新，时间均为北京时间。",
+    "label": "扫码关注 · 影视定档资讯",
+    "slogan": "剧集与电影的定档、上映消息，第一时间在这里更新。",
     "qr": "assets/wechat-qr.png",
-    "alt": "追剧日历二维码"
+    "alt": "影视定档资讯公众号二维码"
   },
   "attribution": {
     "tmdb": "This product uses the TMDB API but is not endorsed or certified by TMDB.",

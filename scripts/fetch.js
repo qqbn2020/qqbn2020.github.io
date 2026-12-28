@@ -225,6 +225,7 @@ async function collectShows(candidates, imdbIndex = new Map()) {
         .slice(0, 3);
 
       const episodes = [];
+      let inWindowCount = 0;
       for (const s of seasons) {
         let data;
         try {
@@ -242,7 +243,10 @@ async function collectShows(candidates, imdbIndex = new Map()) {
         const lastEpNo = seasonEps.reduce((m, x) => Math.max(m, x.episode_number || 0), 0);
         const totalEps = Math.max(Number(seasonMeta?.episode_count) || 0, lastEpNo);
         for (const ep of seasonEps) {
-          if (!inWindow(ep.air_date)) continue;
+          // Keep past episodes too (the detail page's 播出记录 needs them), but drop
+          // undated episodes and anything beyond the forward query horizon.
+          if (!ep.air_date || ep.air_date > Q_END) continue;
+          if (inWindow(ep.air_date)) inWindowCount++;
           episodes.push({
             season: ep.season_number,
             episode: ep.episode_number,
@@ -259,10 +263,11 @@ async function collectShows(candidates, imdbIndex = new Map()) {
           });
         }
       }
-      if (!episodes.length) { fail('no-episodes', `seasons checked: ${seasons.map((s) => s.season_number).join(',')}`); return; }
+      if (!inWindowCount) { fail('no-episodes', `seasons checked: ${seasons.map((s) => s.season_number).join(',')}`); return; }
       // daily strips (game shows, daytime soaps) would flood the calendar, but a
-      // full-season binge drop is legit — compare distinct days, not episode count
-      const occupiedDays = new Set(episodes.map((e) => e.air_date)).size;
+      // full-season binge drop is legit — compare distinct days inside the window,
+      // not raw episode count (past retained episodes must not inflate the count).
+      const occupiedDays = new Set(episodes.filter((e) => inWindow(e.air_date)).map((e) => e.air_date)).size;
       if (occupiedDays > STRIP_MAX_DAYS) { fail('strip-days', `${occupiedDays} distinct days`); return; }
 
       const show = {
