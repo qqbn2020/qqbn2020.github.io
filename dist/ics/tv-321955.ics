@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Sunset P.I.
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-321955-2027-02-09@qqbn2020.github.io
+DTSTAMP:20261228T191530Z
+DTSTART:20270209T013000Z
+DTEND:20270209T023000Z
+SUMMARY:[剧] Sunset P.I. S01E01 第 1 集
+DESCRIPTION:平台：NBC / 北京时间：2027-02-09 09:30 / Sunset P.I. co
+ ntinues the proud tradition of Los Angeles private eyes that began with Ph
+ ilip Marlowe and will end with this show.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-321955-sunset-p-i/
+END:VEVENT
+END:VCALENDAR

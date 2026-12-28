@@ -7,21 +7,8 @@ X-WR-CALNAME:追剧日历 · Svengoolie
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-124146-2026-12-25@qqbn2020.github.io
-DTSTAMP:20261228T130453Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:[剧] Svengoolie S32E58 第 58 集
-DESCRIPTION:平台：MeTV / 日期：2026-12-25（北京时间） / The hos
- t Svengoolie talks about various horror movies while showing the movies\, 
- one per episode\, and gives an introduction to them and performs an act du
- ring the commercial breaks. One of the constant
-CATEGORIES:剧集
-URL:https://qqbn2020.github.io/title/tv-124146-svengoolie/
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-124146-2026-12-26@qqbn2020.github.io
-DTSTAMP:20261228T130453Z
+DTSTAMP:20261228T191530Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:[剧] Svengoolie S32E59 第 59 集
