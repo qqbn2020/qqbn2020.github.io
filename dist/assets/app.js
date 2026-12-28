@@ -323,17 +323,6 @@ apply(v);
 var active = document.querySelector('.season-tabs [data-season-value].is-on');
 if (active) apply(active.getAttribute('data-season-value'));
 }
-function bindOverviewToggle() {
-document.querySelectorAll('[data-overview-toggle]').forEach(function (btn) {
-btn.addEventListener('click', function () {
-var ov = document.querySelector('[data-overview]');
-if (!ov) return;
-var clamped = ov.classList.toggle('overview-clamp');
-btn.textContent = clamped ? '展开全文' : '收起';
-btn.setAttribute('aria-expanded', String(!clamped));
-});
-});
-}
 function bindShare() {
 document.querySelectorAll('[data-share]').forEach(function (btn) {
 btn.addEventListener('click', function () {
@@ -753,7 +742,6 @@ bindSort();
 bindMore();
 bindShare();
 bindSeasonTabs();
-bindOverviewToggle();
 restoreState();
 initFollowPage();
 initSearchPage();
