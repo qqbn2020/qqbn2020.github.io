@@ -964,6 +964,7 @@ function buildTitles() {
   }
   for (const t of titles.values()) {
     const list = recordsByKey.get(t.key) || entriesByKey.get(t.key) || [];
+    const winList = entriesByKey.get(t.key) || []; // in-window entries; drives the per-title ICS
     // Always emit a detail page, even when no episode survives the CN window.
     // fetch.js widens the US-date query window by a day on each side, while
     // build.js clips to the exact 北京时间 window — so a show can be fetched
@@ -1040,7 +1041,7 @@ function buildTitles() {
     </div>
     <p class="overview">${esc(t.overview || '暂无简介。')}</p>
     <div class="actions">
-      ${list.length ? `<a class="btn" href="../../ics/${t.key}.ics" download>下载日历 (.ics)</a>` : ''}
+      ${winList.length ? `<a class="btn" href="../../ics/${t.key}.ics" download>下载日历 (.ics)</a>` : ''}
       <button class="btn ghost star-btn" ${followAttrs} aria-pressed="false">☆ 收藏</button>
       <button class="btn ghost" data-share data-url="${esc(shareUrl)}" data-title="${esc(t.title)}">分享</button>
       ${t.id ? `<a class="btn ghost" href="${esc(tmdbUrl)}" target="_blank" rel="noopener nofollow">TMDB</a>` : ''}
