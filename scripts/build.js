@@ -1050,15 +1050,22 @@ function buildTitles() {
 
 <h2 class="section-title">${isMovie ? '上映信息' : '播出记录'}<span class="section-note">北京时间</span></h2>
 <div class="schedule">
-  ${list.length ? list.map((e) => `<div class="row" data-item data-type="${e.type}" data-title="${esc((e.title + ' ' + (e.epTitle || '')).toLowerCase())}">
-    <a class="row-date" href="../../day/${e.date}/">${fmtShort(e.date)}<em>${weekdayOf(e.date)}</em></a>
+  ${list.length ? list.map((e) => {
+    // Out-of-window records (retained past episodes) have no day page in this
+    // build; render their date as plain text instead of a 404-linked anchor.
+    const dayCell = byDate.has(e.date)
+      ? `<a class="row-date" href="../../day/${e.date}/">${fmtShort(e.date)}<em>${weekdayOf(e.date)}</em></a>`
+      : `<span class="row-date">${fmtShort(e.date)}<em>${weekdayOf(e.date)}</em></span>`;
+    return `<div class="row" data-item data-type="${e.type}" data-title="${esc((e.title + ' ' + (e.epTitle || '')).toLowerCase())}">
+    ${dayCell}
     <div class="row-main">
       <span class="row-sub">${esc(e.type === 'movie' ? '院线上映' : e.sub)}${e.time ? ` · ${e.time}` : ''}</span>
       ${e.type !== 'movie' && e.epTitle ? `<span class="row-ep">${esc(e.epTitle)}</span>` : ''}
     </div>
     <span class="row-status">${statusTags(e)}</span>
     <span class="row-rel">${relDay(e.date)}</span>
-  </div>`).join('') : `<p class="muted">当前日历范围内暂无${isMovie ? '上映' : '播出'}安排，可先收藏并用日历订阅关注后续更新。</p>`}
+  </div>`;
+  }).join('') : `<p class="muted">当前日历范围内暂无${isMovie ? '上映' : '播出'}安排，可先收藏并用日历订阅关注后续更新。</p>`}
 </div>
 ${next ? `<p class="next-hint">${next.date >= TODAY ? '下一次：' : '最近一次：'}${fmtCN(next.date)}（${weekdayOf(next.date)}${next.time ? ' ' + next.time : ''}）</p>` : ''}
 ${related.length ? `<h2 class="section-title">更多${isMovie ? '电影' : '剧集'}</h2>
