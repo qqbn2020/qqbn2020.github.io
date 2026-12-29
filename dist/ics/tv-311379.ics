@@ -3,50 +3,44 @@ VERSION:2.0
 PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:追剧日历 · Fallout Shelter: The Experiment
+X-WR-CALNAME:追剧日历 · 辐射避难所：实验
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-311379-2027-01-13@qqbn2020.github.io
-DTSTAMP:20261229T071754Z
+DTSTAMP:20261229T123044Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:[剧] Fallout Shelter: The Experiment S01E01–E04 本日上线 4 
- 集
+SUMMARY:[剧] 辐射避难所：实验 S01E01–E04 本日上线 4 集
 DESCRIPTION:平台：Prime Video / 日期：2027-01-13（北京时间） / 
- Inside Vault-Tec's bomb-proof vaults\,  group of contestants take part in 
- escalating challenges\, strategic dilemmas\, and moral crossroads as they 
- chase a cash prize.
+ 在 Vault-Tec 的避难所内，一群参赛者为了赢得现金奖励，
+ 将面临不断升级的挑战、战略困境和道德抉择。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-311379-fallout-shelter-the-experime
  nt/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-311379-2027-01-20@qqbn2020.github.io
-DTSTAMP:20261229T071754Z
+DTSTAMP:20261229T123044Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-SUMMARY:[剧] Fallout Shelter: The Experiment S01E05–E07 本日上线 3 
- 集
+SUMMARY:[剧] 辐射避难所：实验 S01E05–E07 本日上线 3 集
 DESCRIPTION:平台：Prime Video / 日期：2027-01-20（北京时间） / 
- Inside Vault-Tec's bomb-proof vaults\,  group of contestants take part in 
- escalating challenges\, strategic dilemmas\, and moral crossroads as they 
- chase a cash prize.
+ 在 Vault-Tec 的避难所内，一群参赛者为了赢得现金奖励，
+ 将面临不断升级的挑战、战略困境和道德抉择。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-311379-fallout-shelter-the-experime
  nt/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-311379-2027-01-27@qqbn2020.github.io
-DTSTAMP:20261229T071754Z
+DTSTAMP:20261229T123044Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-SUMMARY:[剧] Fallout Shelter: The Experiment S01E08–E10 本日上线 3 
- 集
+SUMMARY:[剧] 辐射避难所：实验 S01E08–E10 本日上线 3 集
 DESCRIPTION:平台：Prime Video / 日期：2027-01-27（北京时间） / 
- Inside Vault-Tec's bomb-proof vaults\,  group of contestants take part in 
- escalating challenges\, strategic dilemmas\, and moral crossroads as they 
- chase a cash prize.
+ 在 Vault-Tec 的避难所内，一群参赛者为了赢得现金奖励，
+ 将面临不断升级的挑战、战略困境和道德抉择。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-311379-fallout-shelter-the-experime
  nt/
