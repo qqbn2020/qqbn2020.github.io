@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Barbershop
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-291377-2027-02-10@qqbn2020.github.io
+DTSTAMP:20261229T164130Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:[剧] Barbershop S01E01–E08 本日上线 8 集
+DESCRIPTION:平台：Prime Video / 日期：2027-02-10（北京时间） / 
+ Travis 'Trav' Porter endeavors to follow in the footsteps of his grandfath
+ er\, a legendary barber at the Calvin's barbershop in Chicago. And while t
+ he barbers are new\, the shop remains just as lively\, 
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-291377-barbershop/
+END:VEVENT
+END:VCALENDAR

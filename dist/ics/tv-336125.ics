@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · The Interrogator
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-336125-2027-02-10@qqbn2020.github.io
+DTSTAMP:20261229T164130Z
+DTSTART:20270210T010000Z
+DTEND:20270210T020000Z
+SUMMARY:[剧] The Interrogator S01E01 第 1 集
+DESCRIPTION:平台：FOX / 北京时间：2027-02-10 09:00 / Follows former
+  MI6 agent Conrad Henry and his elite team. When conventional methods fail
+ \, his quirky charm\, intellect\, and behavioral tactics lockpick the mind
+ s of dangerous criminals.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-336125-the-interrogator/
+END:VEVENT
+END:VCALENDAR
