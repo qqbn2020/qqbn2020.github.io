@@ -7,12 +7,12 @@ X-WR-CALNAME:追剧日历 · Adam's Law
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-331217-2026-12-25@qqbn2020.github.io
-DTSTAMP:20261228T130453Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:[剧] Adam's Law S01E113–E114 本日上线 2 集
-DESCRIPTION:平台：Syndication / 日期：2026-12-25（北京时间） / 
+UID:tv-331217-2026-12-28@qqbn2020.github.io
+DTSTAMP:20261229T004425Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:[剧] Adam's Law S01E115 第 115 集
+DESCRIPTION:平台：Syndication / 日期：2026-12-28（北京时间） / 
  From Judge Judy Sheindlin and her award-winning team of producers comes th
  e future of courtroom TV in "Adam's Law." In a landmark moment in TV histo
  ry\, Judge Sheindlin passes the gavel to her son\, Ada

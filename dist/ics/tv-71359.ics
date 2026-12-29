@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Home Town
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-71359-2026-12-28@qqbn2020.github.io
+DTSTAMP:20261229T004425Z
+DTSTART:20261228T010000Z
+DTEND:20261228T014400Z
+SUMMARY:[剧] Home Town S11E01 第 1 集
+DESCRIPTION:平台：HGTV / 北京时间：2026-12-28 09:00 / Erin and Ben 
+ Napier\, a small town Mississippi couple\, renovate neighborhood historica
+ l houses giving them modern and affordable updates. From Erin's imaginativ
+ e hand sketches to Ben's custom handiwork
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-71359-home-town/
+END:VEVENT
+END:VCALENDAR
