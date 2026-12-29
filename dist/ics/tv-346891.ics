@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:追剧日历 · Making Magic
+X-WR-CALNAME:追剧日历 · 打造魔法
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-346891-2026-12-28@qqbn2020.github.io
-DTSTAMP:20261229T004425Z
+DTSTAMP:20261229T030347Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:[剧] Making Magic S01E01–E02 本日上线 2 集
+SUMMARY:[剧] 打造魔法 S01E01–E02 本日上线 2 集
 DESCRIPTION:平台：HBO / 日期：2026-12-28（北京时间） / An exclu
  sive look behind the scenes at the making of the HBO Original series Harry
   Potter and the Philosopher’s Stone\, showcasing the scale\, craftsmansh
@@ -21,10 +21,10 @@ URL:https://qqbn2020.github.io/title/tv-346891-making-magic/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-346891-2027-01-04@qqbn2020.github.io
-DTSTAMP:20261229T004425Z
+DTSTAMP:20261229T030347Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:[剧] Making Magic S01E03 第 3 集
+SUMMARY:[剧] 打造魔法 S01E03 第 3 集
 DESCRIPTION:平台：HBO / 日期：2027-01-04（北京时间） / An exclu
  sive look behind the scenes at the making of the HBO Original series Harry
   Potter and the Philosopher’s Stone\, showcasing the scale\, craftsmansh

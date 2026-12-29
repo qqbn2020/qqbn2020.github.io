@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · 无名之辈：意义非凡
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:mv-1357301@qqbn2020.github.io
+DTSTAMP:20261229T030347Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[电影] 无名之辈：意义非凡
+DESCRIPTION:平台：院线 / 日期：2027-01-15（北京时间） / 一
+ 笔回不来的账，即将燃尽小老板工厂里摇摇欲坠的灯火
+ ，更要熄灭工人们回家的希望。 一根断指，紧紧扼住了
+ 意大利龙王帮老江湖们残破的咽喉，更戳碎了年轻人辞
+ 旧迎新的幻想。 隔着半个地球，两桩倒霉事，在年末的
+ 寒风里撞了个满怀。生路还没找着，麻烦已经成团。新
+ 年的钟声就要敲响，谁能给这一地烂摊子指条明路?
+CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1357301-x/
+END:VEVENT
+END:VCALENDAR
