@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · NPR Tiny Desk Concerts
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-70558-2026-12-28@qqbn2020.github.io
+DTSTAMP:20261230T221643Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:[剧] NPR Tiny Desk Concerts S19E102 第 102 集
+DESCRIPTION:平台：NPR / 日期：2026-12-28（北京时间） / Intimate
+  musical performances\, recorded live at the desk of All Songs Considered 
+ host Bob Boilen.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-70558-npr-tiny-desk-concerts/
+END:VEVENT
+END:VCALENDAR
