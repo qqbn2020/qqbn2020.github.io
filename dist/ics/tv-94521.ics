@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Fixer to Fabulous
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-94521-2026-12-30@qqbn2020.github.io
+DTSTAMP:20261230T012631Z
+DTSTART:20261230T010000Z
+DTEND:20261230T020000Z
+SUMMARY:[剧] Fixer to Fabulous S08E01 第 1 集
+DESCRIPTION:平台：HGTV / 北京时间：2026-12-30 09:00 / Dave and Jenn
+ y Marrs are a couple who renovate and sell historic houses in their hometo
+ wn of Bentonville\, Arkansas.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-94521-fixer-to-fabulous/
+END:VEVENT
+END:VCALENDAR
