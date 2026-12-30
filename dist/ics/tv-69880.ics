@@ -7,51 +7,12 @@ X-WR-CALNAME:追剧日历 · My Big Fat Fabulous Life
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-69880-2026-12-23@qqbn2020.github.io
-DTSTAMP:20261226T150134Z
-DTSTART:20261223T030000Z
-DTEND:20261223T040000Z
-SUMMARY:[剧] My Big Fat Fabulous Life S14E07 第 7 集
-DESCRIPTION:平台：TLC / 北京时间：2026-12-23 11:00 / Dancing her wa
- y through the haters\, Whitney Way Thore is embracing her body in a world 
- that judges people by their size. She navigates both career challenges and
-  relationship snafus with her vivacious
-CATEGORIES:剧集
-URL:https://qqbn2020.github.io/title/tv-69880-my-big-fat-fabulous-life/
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-69880-2026-12-30@qqbn2020.github.io
-DTSTAMP:20261226T150134Z
+DTSTAMP:20261230T162004Z
 DTSTART:20261230T030000Z
 DTEND:20261230T040000Z
-SUMMARY:[剧] My Big Fat Fabulous Life S14E08 Not a Clue What I Am Doing
+SUMMARY:[剧] My Big Fat Fabulous Life S14E08 第 8 集
 DESCRIPTION:平台：TLC / 北京时间：2026-12-30 11:00 / Dancing her wa
- y through the haters\, Whitney Way Thore is embracing her body in a world 
- that judges people by their size. She navigates both career challenges and
-  relationship snafus with her vivacious
-CATEGORIES:剧集
-URL:https://qqbn2020.github.io/title/tv-69880-my-big-fat-fabulous-life/
-END:VEVENT
-BEGIN:VEVENT
-UID:tv-69880-2027-01-06@qqbn2020.github.io
-DTSTAMP:20261226T150134Z
-DTSTART:20270106T030000Z
-DTEND:20270106T040000Z
-SUMMARY:[剧] My Big Fat Fabulous Life S14E09 Pre-Panic Attack
-DESCRIPTION:平台：TLC / 北京时间：2027-01-06 11:00 / Dancing her wa
- y through the haters\, Whitney Way Thore is embracing her body in a world 
- that judges people by their size. She navigates both career challenges and
-  relationship snafus with her vivacious
-CATEGORIES:剧集
-URL:https://qqbn2020.github.io/title/tv-69880-my-big-fat-fabulous-life/
-END:VEVENT
-BEGIN:VEVENT
-UID:tv-69880-2027-01-13@qqbn2020.github.io
-DTSTAMP:20261226T150134Z
-DTSTART:20270113T030000Z
-DTEND:20270113T040000Z
-SUMMARY:[剧] My Big Fat Fabulous Life S14E10 The Tide Can Turn Real Quick
-DESCRIPTION:平台：TLC / 北京时间：2027-01-13 11:00 / Dancing her wa
  y through the haters\, Whitney Way Thore is embracing her body in a world 
  that judges people by their size. She navigates both career challenges and
   relationship snafus with her vivacious

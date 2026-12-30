@@ -7,36 +7,36 @@ X-WR-CALNAME:追剧日历 · Contraband: Seized at the Border
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-227144-2026-12-29@qqbn2020.github.io
-DTSTAMP:20261230T115406Z
-DTSTART:20261229T010000Z
-DTEND:20261229T020000Z
+UID:tv-227144-2026-12-28@qqbn2020.github.io
+DTSTAMP:20261230T162004Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
 SUMMARY:[剧] Contraband: Seized at the Border S10E01 第 1 集
-DESCRIPTION:平台：Discovery / 北京时间：2026-12-29 09:00 / The bord
- er between the USA and Mexico is the busiest in the world. This series fol
- lows the work of America's Customs and Border Protection agency\, whose jo
- b is to defend the border and stop terrorists
+DESCRIPTION:平台：Discovery / 日期：2026-12-28（北京时间） / Th
+ e border between the USA and Mexico is the busiest in the world. This seri
+ es follows the work of America's Customs and Border Protection agency\, wh
+ ose job is to defend the border and stop terrorists
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-227144-contraband-seized-at-the-bor
  der/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-227144-2027-01-05@qqbn2020.github.io
-DTSTAMP:20261230T115406Z
-DTSTART:20270105T010000Z
-DTEND:20270105T020000Z
+UID:tv-227144-2027-01-04@qqbn2020.github.io
+DTSTAMP:20261230T162004Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
 SUMMARY:[剧] Contraband: Seized at the Border S10E02 第 2 集
-DESCRIPTION:平台：Discovery / 北京时间：2027-01-05 09:00 / The bord
- er between the USA and Mexico is the busiest in the world. This series fol
- lows the work of America's Customs and Border Protection agency\, whose jo
- b is to defend the border and stop terrorists
+DESCRIPTION:平台：Discovery / 日期：2027-01-04（北京时间） / Th
+ e border between the USA and Mexico is the busiest in the world. This seri
+ es follows the work of America's Customs and Border Protection agency\, wh
+ ose job is to defend the border and stop terrorists
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-227144-contraband-seized-at-the-bor
  der/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-227144-2027-01-11@qqbn2020.github.io
-DTSTAMP:20261230T115406Z
+DTSTAMP:20261230T162004Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[剧] Contraband: Seized at the Border S10E03 第 3 集
