@@ -3,32 +3,34 @@ VERSION:2.0
 PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:追剧日历 · The Day
+X-WR-CALNAME:追剧日历 · 一日危机
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-339650-2026-12-31@qqbn2020.github.io
-DTSTAMP:20261231T063211Z
+DTSTAMP:20261231T121920Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:[剧] The Day S01E01–E04 本日上线 4 集
-DESCRIPTION:平台：Paramount+ / 日期：2026-12-31（北京时间） / P
- olice stumble upon a bank robbery mid-heist\, and the criminals barricade 
- themselves inside. A hostage negotiator battles time and mounting pressure
-  to save the hostages during a tense siege.
+SUMMARY:[剧] 一日危机 S01E01–E04 本日上线 4 集
+DESCRIPTION:平台：Paramount+ / 日期：2026-12-31（北京时间） / 
+ 在一场紧张刺激的一日劫案中，首席谈判专家沃克斯利
+ 警探与劫持人质的卢克结成了意想不到的联盟。故事采
+ 用双视角叙述，沃克斯利决心确保人质安全，而卢克则
+ 在与其他个人动机作斗争。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-339650-the-day/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-339650-2027-01-07@qqbn2020.github.io
-DTSTAMP:20261231T063211Z
+DTSTAMP:20261231T121920Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:[剧] The Day S01E05–E08 本日上线 4 集
-DESCRIPTION:平台：Paramount+ / 日期：2027-01-07（北京时间） / P
- olice stumble upon a bank robbery mid-heist\, and the criminals barricade 
- themselves inside. A hostage negotiator battles time and mounting pressure
-  to save the hostages during a tense siege.
+SUMMARY:[剧] 一日危机 S01E05–E08 本日上线 4 集
+DESCRIPTION:平台：Paramount+ / 日期：2027-01-07（北京时间） / 
+ 在一场紧张刺激的一日劫案中，首席谈判专家沃克斯利
+ 警探与劫持人质的卢克结成了意想不到的联盟。故事采
+ 用双视角叙述，沃克斯利决心确保人质安全，而卢克则
+ 在与其他个人动机作斗争。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-339650-the-day/
 END:VEVENT

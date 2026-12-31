@@ -3,16 +3,19 @@ VERSION:2.0
 PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:追剧日历 · Drag
+X-WR-CALNAME:追剧日历 · 拽
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-1451238@qqbn2020.github.io
-DTSTAMP:20261231T063211Z
+DTSTAMP:20261231T121920Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
-SUMMARY:[电影] Drag
-DESCRIPTION:平台：院线 / 日期：2027-01-29（北京时间）
+SUMMARY:[电影] 拽
+DESCRIPTION:平台：院线 / 日期：2027-01-29（北京时间） / 两
+ 名窃贼在一次简单的入室盗窃中遭遇了灾难，其中一人
+ 背部受伤。随着时间一分一秒过去，疼痛袭来，在屋主
+ 回来之前，他们的逃跑变得越来越混乱。
 CATEGORIES:电影
 URL:https://qqbn2020.github.io/title/mv-1451238-drag/
 END:VEVENT

@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · 缅因州小屋大师
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-69898-2026-12-29@qqbn2020.github.io
+DTSTAMP:20261231T121920Z
+DTSTART:20261229T020000Z
+DTEND:20261229T030000Z
+SUMMARY:[剧] 缅因州小屋大师 S14E01 第 1 集
+DESCRIPTION:平台：DIY Network / 北京时间：2026-12-29 10:00 / Builde
+ r Chase Morrill is teaming up with his brother\, sister and best friend to
+  save and transform abandoned cabins buried deep in the remote woods of Ma
+ ine. From historic cottages nearly a century ol
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-69898-maine-cabin-masters/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-69898-2027-01-05@qqbn2020.github.io
+DTSTAMP:20261231T121920Z
+DTSTART:20270105T020000Z
+DTEND:20270105T030000Z
+SUMMARY:[剧] 缅因州小屋大师 S14E02 Concrete to Cozy
+DESCRIPTION:平台：DIY Network / 北京时间：2027-01-05 10:00 / Builde
+ r Chase Morrill is teaming up with his brother\, sister and best friend to
+  save and transform abandoned cabins buried deep in the remote woods of Ma
+ ine. From historic cottages nearly a century ol
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-69898-maine-cabin-masters/
+END:VEVENT
+END:VCALENDAR
