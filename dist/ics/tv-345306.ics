@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Calvin Klein: Inside Out
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-345306-2027-02-12@qqbn2020.github.io
+DTSTAMP:20261231T163441Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:[剧] Calvin Klein: Inside Out S01E01–E04 本日上线 4 集
+DESCRIPTION:平台：Hulu / 日期：2027-02-12（北京时间） / Directo
+ r Andrew Rossi weaves together interviews\, recreations and exclusive arch
+ ival elements to unpack Calvin Klein's obsessive ambition and reveal a tur
+ bulent journey that reflects a fascinating cul
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-345306-calvin-klein-inside-out/
+END:VEVENT
+END:VCALENDAR

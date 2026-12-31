@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · 纳尼亚传奇：魔法师的外甥
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:mv-1147572@qqbn2020.github.io
+DTSTAMP:20261231T163441Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:[电影] 纳尼亚传奇：魔法师的外甥
+DESCRIPTION:平台：院线 / 日期：2027-02-12（北京时间） / 剧
+ 情溯源至纳尼亚世界的诞生，讲述两个孩子因安德鲁舅
+ 舅对魔法的痴迷，意外开启了通往异世界的大门，并将
+ 邪恶势力带回了20世纪初的伦敦。
+CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-1147572-narnia-the-magicians-nephew
+ /
+END:VEVENT
+END:VCALENDAR

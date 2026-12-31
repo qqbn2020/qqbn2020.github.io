@@ -8,19 +8,14 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-277010-2026-12-30@qqbn2020.github.io
-DTSTAMP:20261231T121920Z
+DTSTAMP:20261231T163441Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:[剧] 银色约会 S02E01–E06 本日上线 6 集
-DESCRIPTION:平台：Netflix / 日期：2026-12-30（北京时间） / 六
- 位婴儿潮时期出生的人士在成年子女、亲密朋友和著名
- 关系专家的帮助下，重新获得了追求爱情的机会。在哈
- 佛大学受训过的行为科学家洛根·尤里的指导下，他们将
- 踏入一个全新的约会世界，探索其中的不同规则和网络
- 礼仪（例如，茄子表情符号的真正含义可能与他们认为
- 的不一样）。无论是离婚、丧偶还是长期单身，他们最
- 终不仅与家人和潜在伴侣建立了更深的联系，也与自己
- 产生了更加深刻的联系。
+DESCRIPTION:平台：Netflix / 日期：2026-12-30（北京时间） / 第
+ 一次赴约前，克莉丝蒂·布林克莉、薇薇卡·福克斯和卡
+ 罗琳·雷亚向洛根讲起过去的感情，也说出了各自最担心
+ 的事。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-277010-the-later-daters/
 END:VEVENT
