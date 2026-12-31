@@ -7,30 +7,11 @@ X-WR-CALNAME:追剧日历 · 急救精英
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-268-2026-12-17@qqbn2020.github.io
-DTSTAMP:20261220T131112Z
-DTSTART:20261217T020000Z
-DTEND:20261217T030000Z
-SUMMARY:[剧] 急救精英 S16E09 第 9 集
-DESCRIPTION:平台：TLC / 北京时间：2026-12-17 10:00 / 医院的急
- 救室一直是一个神秘的场所，一般人是无法进入的。许
- 多频临死亡的生命都是在这里起死回生。医生用他们最
- 专业的专业治疗知识和最快速的治疗手段抢救了一个又
- 一个病人。可以说他们是这个世界上工作最累的人。这
- 部纪录片用最真实的案例和真实的场景向人们展示了医
- 生在面对突发情况的时候如何做出最准确的选择和最专
- 业的治疗。体现出了医生对生命的重视和工作的热情。
- 本片主要讲述了救治病人的方法，如何选用药物治疗，
- 医生在不
-CATEGORIES:剧集
-URL:https://qqbn2020.github.io/title/tv-268-untold-stories-of-the-er/
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-268-2026-12-31@qqbn2020.github.io
-DTSTAMP:20261220T131112Z
+DTSTAMP:20261231T200216Z
 DTSTART:20261231T020000Z
-DTEND:20261231T030000Z
-SUMMARY:[剧] 急救精英 S16E10 Gut Feeling
+DTEND:20261231T024200Z
+SUMMARY:[剧] 急救精英 S16E10 第 10 集
 DESCRIPTION:平台：TLC / 北京时间：2026-12-31 10:00 / 医院的急
  救室一直是一个神秘的场所，一般人是无法进入的。许
  多频临死亡的生命都是在这里起死回生。医生用他们最

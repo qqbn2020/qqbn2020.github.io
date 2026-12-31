@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Tuttle Twins
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-135805-2027-01-05@qqbn2020.github.io
+DTSTAMP:20261231T200216Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[剧] Tuttle Twins S05E03 第 3 集
+DESCRIPTION:平台：Angel / 日期：2027-01-05（北京时间） / The Tu
+ ttle Twins show\, based on the best-selling books\, is the first of its ki
+ nd cartoon series that aims to instruct while entertaining.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-135805-tuttle-twins/
+END:VEVENT
+END:VCALENDAR
