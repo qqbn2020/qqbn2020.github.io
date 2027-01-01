@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · 大师与玛格丽特
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:mv-586353@qqbn2020.github.io
+DTSTAMP:20270101T124824Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:[电影] 大师与玛格丽特
+DESCRIPTION:平台：院线 / 日期：2027-01-29（北京时间） / 　
+ 　20世纪30年代，莫斯科。这位著名的作家在职业生涯的
+ 起步中突然发现自己处于文学丑闻的中心。他的戏剧被
+ 从剧目中移开，同事们公然避免见面，在几天内，他变
+ 成了一个被人爱的人。不久之后，他遇到了玛格丽塔，
+ 玛格丽塔成为他的情人和音乐爱好者。在她的爱和支持
+ 的鼓舞下，作者开始写一部新 小说，其中人物是来自他
+ 周围的人，主角是神秘的沃兰德，他成为最近认识的外
+ 国人的主角。作者带着他的头进入他的小说世界，逐渐
+ 不再注
+CATEGORIES:电影
+URL:https://qqbn2020.github.io/title/mv-586353-x/
+END:VEVENT
+END:VCALENDAR

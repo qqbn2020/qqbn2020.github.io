@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-87017-2027-01-02@qqbn2020.github.io
-DTSTAMP:20270101T070428Z
+DTSTAMP:20270101T124824Z
 DTSTART:20270102T010000Z
 DTEND:20270102T022100Z
 SUMMARY:[剧] 脱衣舞俱乐部 S03E06 第 6 集
@@ -20,41 +20,41 @@ CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-87017-p-valley/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-87017-2027-01-08@qqbn2020.github.io
-DTSTAMP:20270101T070428Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
+UID:tv-87017-2027-01-23@qqbn2020.github.io
+DTSTAMP:20270101T124824Z
+DTSTART:20270123T010000Z
+DTEND:20270123T020000Z
 SUMMARY:[剧] 脱衣舞俱乐部 S03E07 第 7 集
-DESCRIPTION:平台：STARZ / 日期：2027-01-08（北京时间） / 《P-V
- alley》（前名Pussy Valley）由Katori Hall主创﹑Peter Chernin当执
- 行制片，背景设定在密西西比一间脱衣舞俱乐部，这部
- 南部剧将探索在当地俱乐部中形形色色的人。
+DESCRIPTION:平台：STARZ / 北京时间：2027-01-23 09:00 / 《P-Valley
+ 》（前名Pussy Valley）由Katori Hall主创﹑Peter Chernin当执行
+ 制片，背景设定在密西西比一间脱衣舞俱乐部，这部南
+ 部剧将探索在当地俱乐部中形形色色的人。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-87017-p-valley/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-87017-2027-01-15@qqbn2020.github.io
-DTSTAMP:20270101T070428Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
+UID:tv-87017-2027-01-30@qqbn2020.github.io
+DTSTAMP:20270101T124824Z
+DTSTART:20270130T010000Z
+DTEND:20270130T020000Z
 SUMMARY:[剧] 脱衣舞俱乐部 S03E08 第 8 集
-DESCRIPTION:平台：STARZ / 日期：2027-01-15（北京时间） / 《P-V
- alley》（前名Pussy Valley）由Katori Hall主创﹑Peter Chernin当执
- 行制片，背景设定在密西西比一间脱衣舞俱乐部，这部
- 南部剧将探索在当地俱乐部中形形色色的人。
+DESCRIPTION:平台：STARZ / 北京时间：2027-01-30 09:00 / 《P-Valley
+ 》（前名Pussy Valley）由Katori Hall主创﹑Peter Chernin当执行
+ 制片，背景设定在密西西比一间脱衣舞俱乐部，这部南
+ 部剧将探索在当地俱乐部中形形色色的人。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-87017-p-valley/
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-87017-2027-01-22@qqbn2020.github.io
-DTSTAMP:20270101T070428Z
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
+UID:tv-87017-2027-02-06@qqbn2020.github.io
+DTSTAMP:20270101T124824Z
+DTSTART:20270206T010000Z
+DTEND:20270206T020000Z
 SUMMARY:[剧] 脱衣舞俱乐部 S03E09 第 9 集
-DESCRIPTION:平台：STARZ / 日期：2027-01-22（北京时间） / 《P-V
- alley》（前名Pussy Valley）由Katori Hall主创﹑Peter Chernin当执
- 行制片，背景设定在密西西比一间脱衣舞俱乐部，这部
- 南部剧将探索在当地俱乐部中形形色色的人。
+DESCRIPTION:平台：STARZ / 北京时间：2027-02-06 09:00 / 《P-Valley
+ 》（前名Pussy Valley）由Katori Hall主创﹑Peter Chernin当执行
+ 制片，背景设定在密西西比一间脱衣舞俱乐部，这部南
+ 部剧将探索在当地俱乐部中形形色色的人。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-87017-p-valley/
 END:VEVENT

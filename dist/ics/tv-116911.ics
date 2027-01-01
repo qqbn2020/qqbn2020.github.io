@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Belle Collective
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-116911-2027-01-02@qqbn2020.github.io
+DTSTAMP:20270101T124824Z
+DTSTART:20270102T010000Z
+DTEND:20270102T020000Z
+SUMMARY:[剧] Belle Collective S09E01 第 1 集
+DESCRIPTION:平台：OWN / 北京时间：2027-01-02 09:00 / Five of Missis
+ sippi's Black female entrepreneurs work together to redevelop a struggling
+  mid-20th century historic district.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-116911-belle-collective/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-116911-2027-01-08@qqbn2020.github.io
+DTSTAMP:20270101T124824Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:[剧] Belle Collective S09E02 第 2 集
+DESCRIPTION:平台：OWN / 日期：2027-01-08（北京时间） / Five of 
+ Mississippi's Black female entrepreneurs work together to redevelop a stru
+ ggling mid-20th century historic district.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-116911-belle-collective/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-116911-2027-01-15@qqbn2020.github.io
+DTSTAMP:20270101T124824Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[剧] Belle Collective S09E03 第 3 集
+DESCRIPTION:平台：OWN / 日期：2027-01-15（北京时间） / Five of 
+ Mississippi's Black female entrepreneurs work together to redevelop a stru
+ ggling mid-20th century historic district.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-116911-belle-collective/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-116911-2027-01-22@qqbn2020.github.io
+DTSTAMP:20270101T124824Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:[剧] Belle Collective S09E04 第 4 集
+DESCRIPTION:平台：OWN / 日期：2027-01-22（北京时间） / Five of 
+ Mississippi's Black female entrepreneurs work together to redevelop a stru
+ ggling mid-20th century historic district.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-116911-belle-collective/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-116911-2027-01-29@qqbn2020.github.io
+DTSTAMP:20270101T124824Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:[剧] Belle Collective S09E05 第 5 集
+DESCRIPTION:平台：OWN / 日期：2027-01-29（北京时间） / Five of 
+ Mississippi's Black female entrepreneurs work together to redevelop a stru
+ ggling mid-20th century historic district.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-116911-belle-collective/
+END:VEVENT
+END:VCALENDAR
