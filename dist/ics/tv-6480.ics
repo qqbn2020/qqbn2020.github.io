@@ -7,12 +7,57 @@ X-WR-CALNAME:追剧日历 · 房屋猎人
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-6480-2026-12-30@qqbn2020.github.io
-DTSTAMP:20270101T124824Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
+UID:tv-6480-2027-01-08@qqbn2020.github.io
+DTSTAMP:20270101T165136Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:[剧] 房屋猎人 S282E04 第 4 集
+DESCRIPTION:平台：HGTV / 日期：2027-01-08（北京时间） / 由苏
+ 珊·黄主持，节目带观众一探究竟：个人、情侣与家庭如
+ 何挑选心仪房屋，并判断这套房子是否适合自己。每集
+ 聚焦一位意向购房者与房产经纪人，跟随他们走完从选
+ 房到成交的完整购房过程，记录寻找和购置新居的心路
+ 历程。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-6480-house-hunters/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-6480-2027-01-15@qqbn2020.github.io
+DTSTAMP:20270101T165136Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[剧] 房屋猎人 S282E13 第 13 集
+DESCRIPTION:平台：HGTV / 日期：2027-01-15（北京时间） / 由苏
+ 珊·黄主持，节目带观众一探究竟：个人、情侣与家庭如
+ 何挑选心仪房屋，并判断这套房子是否适合自己。每集
+ 聚焦一位意向购房者与房产经纪人，跟随他们走完从选
+ 房到成交的完整购房过程，记录寻找和购置新居的心路
+ 历程。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-6480-house-hunters/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-6480-2027-01-22@qqbn2020.github.io
+DTSTAMP:20270101T165136Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
 SUMMARY:[剧] 房屋猎人 S282E12 裸居考验
-DESCRIPTION:平台：HGTV / 日期：2026-12-30（北京时间） / 由苏
+DESCRIPTION:平台：HGTV / 日期：2027-01-22（北京时间） / 由苏
+ 珊·黄主持，节目带观众一探究竟：个人、情侣与家庭如
+ 何挑选心仪房屋，并判断这套房子是否适合自己。每集
+ 聚焦一位意向购房者与房产经纪人，跟随他们走完从选
+ 房到成交的完整购房过程，记录寻找和购置新居的心路
+ 历程。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-6480-house-hunters/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-6480-2027-01-29@qqbn2020.github.io
+DTSTAMP:20270101T165136Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:[剧] 房屋猎人 S282E11 第 11 集
+DESCRIPTION:平台：HGTV / 日期：2027-01-29（北京时间） / 由苏
  珊·黄主持，节目带观众一探究竟：个人、情侣与家庭如
  何挑选心仪房屋，并判断这套房子是否适合自己。每集
  聚焦一位意向购房者与房产经纪人，跟随他们走完从选
