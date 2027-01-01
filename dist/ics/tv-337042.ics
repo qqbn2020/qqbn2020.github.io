@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · 夢幻島爭奪戰
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-337042-2027-01-01@qqbn2020.github.io
+DTSTAMP:20270101T200206Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[剧] 夢幻島爭奪戰 S07E01 第 1 集
+DESCRIPTION:平台：YouTube / 日期：2027-01-01（北京时间） / A my
+ sterious speaker box falls from the sky\, tempts the contestants with an i
+ sland of luxury\, and recruits them to the Battle for Dream Island.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-337042-battle-for-dream-island/
+END:VEVENT
+END:VCALENDAR
