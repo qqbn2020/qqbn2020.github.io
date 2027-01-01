@@ -7,15 +7,15 @@ X-WR-CALNAME:追剧日历 · Antiques Roadshow
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tv-33739-2027-01-04@qqbn2020.github.io
-DTSTAMP:20261231T215307Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
+UID:tv-33739-2027-01-12@qqbn2020.github.io
+DTSTAMP:20270101T013009Z
+DTSTART:20270112T010000Z
+DTEND:20270112T020000Z
 SUMMARY:[剧] Antiques Roadshow S31E01 第 1 集
-DESCRIPTION:平台：PBS / 日期：2027-01-04（北京时间） / Based on
-  the popular BBC series running since 1979\, the PBS Antiques Roadshow com
- bines history with discovery. Each year\, the show visits a handful of cit
- ies to appraise items brought in by viewers. A
+DESCRIPTION:平台：PBS / 北京时间：2027-01-12 09:00 / Based on the p
+ opular BBC series running since 1979\, the PBS Antiques Roadshow combines 
+ history with discovery. Each year\, the show visits a handful of cities to
+  appraise items brought in by viewers. A
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-33739-antiques-roadshow/
 END:VEVENT
