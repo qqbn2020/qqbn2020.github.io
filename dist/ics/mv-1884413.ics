@@ -3,16 +3,20 @@ VERSION:2.0
 PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:追剧日历 · Missing Mikelle
+X-WR-CALNAME:追剧日历 · 失踪的米凯尔
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-1884413@qqbn2020.github.io
-DTSTAMP:20270102T112929Z
+DTSTAMP:20270102T152947Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-SUMMARY:[电影] Missing Mikelle
-DESCRIPTION:平台：院线 / 日期：2027-01-09（北京时间）
+SUMMARY:[电影] 失踪的米凯尔
+DESCRIPTION:平台：院线 / 日期：2027-01-09（北京时间） / 1999
+ 年，11岁的米凯尔·比格斯在亚利桑那州梅萨市离家附近
+ 等候冰淇淋车时突然失踪。多年过去，家人、邻居与参
+ 与调查的警探重新回顾这起悬案，寻找失踪真相，并坚
+ 持让案件继续受到关注。
 CATEGORIES:电影
 URL:https://qqbn2020.github.io/title/mv-1884413-missing-mikelle/
 END:VEVENT

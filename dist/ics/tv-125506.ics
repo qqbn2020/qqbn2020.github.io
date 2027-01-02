@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · 甲板之下：澳洲
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-125506-2027-02-01@qqbn2020.github.io
+DTSTAMP:20270102T152947Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[剧] 甲板之下：澳洲 S05E01 第 1 集
+DESCRIPTION:平台：Bravo / 日期：2027-02-01（北京时间） / 探索
+ 了澳大利亚东北部一艘游艇上船员与一群轮换入住、要
+ 求苛刻的包租客人之间复杂且时常充满冲突的动态关系
+ 。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-125506-below-deck-down-under/
+END:VEVENT
+END:VCALENDAR

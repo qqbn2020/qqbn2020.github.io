@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · Abilene
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-309327-2027-01-03@qqbn2020.github.io
+DTSTAMP:20270102T152947Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:[剧] Abilene S01E01 第 1 集
+DESCRIPTION:平台：Great American Family / 日期：2027-01-03（北京
+ 时间） / A young woman with a mysterious past lands in a small midwest 
+ town where her bond with the locals inspires her to confront the traumatic
+  events that sent her on the run.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-309327-abilene/
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-309327-2027-01-10@qqbn2020.github.io
+DTSTAMP:20270102T152947Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:[剧] Abilene S01E02 第 2 集
+DESCRIPTION:平台：Great American Family / 日期：2027-01-10（北京
+ 时间） / A young woman with a mysterious past lands in a small midwest 
+ town where her bond with the locals inspires her to confront the traumatic
+  events that sent her on the run.
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-309327-abilene/
+END:VEVENT
+END:VCALENDAR

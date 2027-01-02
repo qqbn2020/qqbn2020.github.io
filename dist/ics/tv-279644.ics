@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · 贝伦的喧嚣生活
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-279644-2027-01-27@qqbn2020.github.io
+DTSTAMP:20270102T152947Z
+DTSTART:20270127T020000Z
+DTEND:20270127T030000Z
+SUMMARY:[剧] 贝伦的喧嚣生活 S04E01 第 1 集
+DESCRIPTION:平台：TLC / 北京时间：2027-01-27 10:00 / 本剧记录
+ 了互联网红人、“恶作剧之王”贝伦·莱文 (Baylen Levine) 
+ 及其死党团队的疯狂生活。不再局限于短视频平台，这
+ 群自称“青春之王”(King of the Youth) 的年轻人走出家门，
+ 踏上了一场充满混乱与欢笑的公路旅行。 从佛罗里达的
+ 阳光海滩到美国的各个角落，贝伦带着他的兄弟们——
+ 包括忠实的伙伴 Seabass、Kyle 和 Peej——通过一系列精心
+ 策划（或完全即兴）的恶作剧
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-279644-baylen-out-loud/
+END:VEVENT
+END:VCALENDAR
