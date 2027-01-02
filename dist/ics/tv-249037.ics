@@ -8,13 +8,13 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-249037-2027-01-01@qqbn2020.github.io
-DTSTAMP:20270101T222414Z
+DTSTAMP:20270102T011928Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:[剧] 双生杀机 S01E01–E06 本日上线 6 集
-DESCRIPTION:平台：Netflix / 日期：2027-01-01（北京时间） / 在
- 一场险些丧命的事故中失去家园和所有家当后，李搭便
- 车前往天空岛，向关系疏远的孪生兄弟亚当求助。
+DESCRIPTION:平台：Netflix / 日期：2027-01-01（北京时间） / 李
+ 在一场险些丧命的意外中失去家园与所有家当后，搭便
+ 车前往天空岛，向疏远已久的双胞胎哥哥亚当求助。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-249037-the-twin/
 END:VEVENT
