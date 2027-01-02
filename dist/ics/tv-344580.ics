@@ -3,30 +3,32 @@ VERSION:2.0
 PRODID:-//tv-date//TV & Movie Calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:追剧日历 · Mark Rober's SCHOOLED!
+X-WR-CALNAME:追剧日历 · 马克·罗伯：校园发明挑战赛
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:tv-344580-2027-01-01@qqbn2020.github.io
-DTSTAMP:20270102T011928Z
+DTSTAMP:20270102T062902Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:[剧] Mark Rober's SCHOOLED! S01E01–E04 本日上线 4 集
-DESCRIPTION:平台：Netflix / 日期：2027-01-01（北京时间） / Mark
-  Rober welcomes bright young minds to the ultimate school of imagination a
- nd invention to compete for college money and a CrunchLabs apprenticeship.
+SUMMARY:[剧] 马克·罗伯：校园发明挑战赛 S01E01–E04 本日上
+ 线 4 集
+DESCRIPTION:平台：Netflix / 日期：2027-01-01（北京时间） / 马
+ 克·罗伯邀请年轻才俊来到这所充满想象力与创造力的顶
+ 尖学府，通过比拼赢取大学学费和 CrunchLabs 实习机会。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-344580-mark-robers-schooled/
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-344580-2027-01-08@qqbn2020.github.io
-DTSTAMP:20270102T011928Z
+DTSTAMP:20270102T062902Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:[剧] Mark Rober's SCHOOLED! S01E05–E09 本日上线 5 集
-DESCRIPTION:平台：Netflix / 日期：2027-01-08（北京时间） / Mark
-  Rober welcomes bright young minds to the ultimate school of imagination a
- nd invention to compete for college money and a CrunchLabs apprenticeship.
+SUMMARY:[剧] 马克·罗伯：校园发明挑战赛 S01E05–E09 本日上
+ 线 5 集
+DESCRIPTION:平台：Netflix / 日期：2027-01-08（北京时间） / 马
+ 克·罗伯邀请年轻才俊来到这所充满想象力与创造力的顶
+ 尖学府，通过比拼赢取大学学费和 CrunchLabs 实习机会。
 CATEGORIES:剧集
 URL:https://qqbn2020.github.io/title/tv-344580-mark-robers-schooled/
 END:VEVENT
