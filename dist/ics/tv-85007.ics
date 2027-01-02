@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-date//TV & Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追剧日历 · 希望之路
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tv-85007-2027-02-14@qqbn2020.github.io
+DTSTAMP:20270102T183545Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:[剧] 希望之路 S04E01 第 1 集
+DESCRIPTION:平台：Great American Pure Flix / 日期：2027-02-14（北
+ 京时间） / 幼年被迫分离的一对姐妹，于 1916 年在一座
+ 西部小镇重逢并共同创办了一所孤儿院。在融入小镇大
+ 家庭并赢得镇民接纳的过程中，她们也各自寻觅着属于
+ 自己的真爱与幸福。
+CATEGORIES:剧集
+URL:https://qqbn2020.github.io/title/tv-85007-when-hope-calls/
+END:VEVENT
+END:VCALENDAR
