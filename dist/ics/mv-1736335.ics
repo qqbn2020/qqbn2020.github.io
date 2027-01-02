@@ -8,11 +8,16 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mv-1736335@qqbn2020.github.io
-DTSTAMP:20270102T062902Z
+DTSTAMP:20270102T112929Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:[电影] Gods Don't Give Gifts
-DESCRIPTION:平台：院线 / 日期：2027-01-22（北京时间）
+DESCRIPTION:平台：院线 / 日期：2027-01-22（北京时间） / 在
+ 未来世界尼罗摇篮，意识可以转移至不同躯体，记忆成
+ 为可交易的商品，死亡也不再是终点。四段相互交织的
+ 故事，分别围绕追求物种进化的科学家、寻找温暖记忆
+ 的仿生人、陷入操纵竞赛的斗士，以及渴望重拾敬畏之
+ 心的贵族展开。
 CATEGORIES:电影
 URL:https://qqbn2020.github.io/title/mv-1736335-gods-dont-give-gifts/
 END:VEVENT
